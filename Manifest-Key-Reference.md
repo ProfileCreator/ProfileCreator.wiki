@@ -4,10 +4,10 @@ This file is a reference for all keys used in a profile manifest.
 For instructions on how to create a profile manifest, read here: Link 
 
 ## Index
-* [Manifest anatomy](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Key-Reference/_edit#manifest-anatomy)
-* [Key Reference](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Key-Reference/_edit#key-reference)
-* [Key Description](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Key-Reference/_edit#key-description)
-* [Example Manifest](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Key-Reference/_edit#example-manifest)
+* [Manifest anatomy](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Key-Reference#manifest-anatomy)
+* [Key Reference](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Key-Reference#key-reference)
+* [Key Description](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Key-Reference#key-description)
+* [Example Manifest](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Key-Reference#example-manifest)
 
 ## Manifest anatomy
 The manifest file is a property list that describes to ProfileCreator what settings are available for a certain profile type.
