@@ -1,2 +1,2 @@
 ### Profile Manifests
-*[Manifest Key Reference]()
+* [Manifest Key Reference]()
