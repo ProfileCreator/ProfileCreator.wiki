@@ -1,7 +1,7 @@
 ## Manifest Key Reference
 This file is a reference for all keys used in a profile manifest. 
 
-For instructions on how to create a profile manifest, read here: Link 
+For detailed instructions on how to create a profile manifest, read here: Link 
 
 ## Index
 * [Manifest anatomy](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Key-Reference#manifest-anatomy)
@@ -20,9 +20,17 @@ The key `DomainKeys` is an array that contains all settings for the profile, whe
 
 ## Key Reference 
 
+### Menu
+These are all keys available when defining the menu part of the manifest
+
 | Key         | Type       | Description |
 |:------------|:-----------|:------------|
-| | | |
+| Required    | Boolean    |             |
+| Enabled     | Boolean    |             |
+| Title       | String     |             |
+| Description | String     |             |
+| Domain      | String     |             |
+| CellType    | String     | The only value available is `Menu` |
 
 ## Key Description
 
