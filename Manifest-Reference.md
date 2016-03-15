@@ -756,13 +756,15 @@ It's a PopUpButton with multiple selections, but only: `None`, `Password` and `M
 
 # Availability
 
-Array of dictionaries that describes the availability of a specific key or an entire payload from and/or to an os or os version.
+`Availability` is a special key that may be used in any dictionary inside the manifest. Each dictionary in the array describes additional information, or an "override" to the manifest key and value it's targeting.
+
+The `Availability` array has to be added to the same dictionary as the key it's overriding.
 
 This is used to handle the multiple cases where a payload behaves differently on iOS and OS X, and where payloads or keys were introduced in a specific OS Version.
 
 ## Availability Keys
 
-The following keys are available to all `Availaibility` dictionaries:
+The following keys are available to all availability dictionaries:
 
 | Key                | Type    | Req | Description |
 |:-------------------|:--------|:----|:------------|
@@ -840,7 +842,7 @@ If for example a `PayloadKey` is `Required` in OS X, but not in iOS you remove t
 
 # Runtime Keys (Developer)
 
-The following keys might be added to the manifest in memory by the application to keep track of certain internal states for the manifest. 
+The following keys might be added to the manifest in memory by the application to keep track of certain internal states. 
 
 **These keys will never be saved, and will be overwritten if found in a manifest file.**
 
