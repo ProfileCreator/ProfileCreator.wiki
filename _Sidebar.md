@@ -1,2 +1,2 @@
-# Development
-* [Manifest Reference]
+## Development
+* [Manifest Reference](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference)
