@@ -1,2 +1,3 @@
 ## Development
 * [Manifest Reference](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference)
+* [Manifest Linting](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Linting)
