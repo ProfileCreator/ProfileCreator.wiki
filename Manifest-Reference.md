@@ -469,7 +469,7 @@ Key `PayloadValueType`: *Ignored* ( defaults to `String` )
 
 ## Manifest Content Example
 
-This is the manifest content array for the [calendar manifest](https://github.com/ProfileCreator/ProfileCreator/blob/master/ProfileCreator/Supporting%20Files/ProfileManifests/Apple/com.apple.caldav.account.plist)
+This is the manifest content array for the [Calendar](https://github.com/ProfileCreator/ProfileCreator/blob/master/ProfileCreator/Supporting%20Files/ProfileManifests/Apple/com.apple.caldav.account.plist) manifest
 
 ``` xml
 <key>ManifestContent</key>
@@ -638,7 +638,7 @@ It holds the sub-keys that will be shown depending on the current selection in t
 
 ### Value Keys Example
 
-This is the `ValueKeys` dict for the `PayloadKey`: `EmailAccountType` in the [email manifest](https://github.com/ProfileCreator/ProfileCreator/blob/master/ProfileCreator/Supporting%20Files/ProfileManifests/Apple/com.apple.mail.managed.plist) 
+This is the `ValueKeys` dict for the `PayloadKey`: `EmailAccountType` in the [Email](https://github.com/ProfileCreator/ProfileCreator/blob/master/ProfileCreator/Supporting%20Files/ProfileManifests/Apple/com.apple.mail.managed.plist) manifest
 
 It's a PopUpButton with two available selections: `POP` and `IMAP`
 
@@ -692,7 +692,7 @@ The key used for a dictionary inside `ValueKeysShared` can be referenced inside 
 
 ### Value Keys Shared Example
 
-This is part of the `ValueKeys` and `ValueKeysShared` dict for the `PayloadKey`: `IncomingMailServerAuthentication` in the [email manifest](https://github.com/ProfileCreator/ProfileCreator/blob/master/ProfileCreator/Supporting%20Files/ProfileManifests/Apple/com.apple.mail.managed.plist) 
+This is part of the `ValueKeys` and `ValueKeysShared` dict for the `PayloadKey`: `IncomingMailServerAuthentication` in the [Email](https://github.com/ProfileCreator/ProfileCreator/blob/master/ProfileCreator/Supporting%20Files/ProfileManifests/Apple/com.apple.mail.managed.plist) manifest
 
 It's a PopUpButton with multiple selections, but only: `None`, `Password` and `MD5 Challenge-Response` is included below.
 
@@ -770,7 +770,7 @@ The following keys are available to all `Availaibility` dictionaries:
 |:-------------------|:--------|:----|:------------|
 | [AvailabilityKey](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#availabilitykey) | String | YES | Sets what key or type this availability dict targets |
 | [AvailabilityOS](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#availabilityos) | String | YES | Sets what Operating System this availability dict targets |
-| [AvailabilityValue](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#availabilityvalue) | * | NO | If overriding a value, set the new value for the selected ``|
+| [AvailabilityValue](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#availabilityvalue) | * | NO | Overrides the value of the key set in the `AvailabilityKey`|
 | [AvailableFrom](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#availablefrom) | String | NO | Version number of `AvailabilityOS` from which the availability dict applies. Default: `0` |
 | [AvailableTo](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#availableto) | String | NO | Version number of `AvailabilityOS` to which the availability dict applies. Default: `999` |
 
@@ -819,7 +819,7 @@ If no `AvailableTo` key is set, it defaults to `Latest Version (999)`.
 
 #### Override the value of a manifest key for a specific OS Version.
 
-If for example a PayloadKey is `Required` in OS X, but not in iOS you remove the `Required` key from that PayloadKey's [Manifest Content Dict](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#manifest-content-dictionary-types) and add an availability dict that looks like this:
+If for example a `PayloadKey` is `Required` in OS X, but not in iOS you remove the `Required` key from that `PayloadKey`'s [Manifest Content Dict](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#manifest-content-dictionary-types) and add an availability dict that looks like this:
 
 ``` xml
 <key>Availability</key>
