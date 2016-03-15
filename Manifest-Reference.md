@@ -636,7 +636,7 @@ It holds the sub-keys that will be shown depending on the current selection in t
 
 ### Value Keys Example
 
-This is the `ValueKeys` dict for the `PayloadKey`: `EmailAccountType` in the [Email](https://github.com/ProfileCreator/ProfileCreator/blob/master/ProfileCreator/Supporting%20Files/ProfileManifests/Apple/com.apple.mail.managed.plist) manifest
+This is the `ValueKeys` dict in the `EmailAccountType` content dict from the [Email](https://github.com/ProfileCreator/ProfileCreator/blob/master/ProfileCreator/Supporting%20Files/ProfileManifests/Apple/com.apple.mail.managed.plist) manifest
 
 It's a PopUpButton with two available selections: `POP` and `IMAP`
 
@@ -690,7 +690,7 @@ The key used for a dictionary inside `ValueKeysShared` can be referenced inside 
 
 ### Value Keys Shared Example
 
-This is part of the `ValueKeys` and `ValueKeysShared` dict for the `PayloadKey`: `IncomingMailServerAuthentication` in the [Email](https://github.com/ProfileCreator/ProfileCreator/blob/master/ProfileCreator/Supporting%20Files/ProfileManifests/Apple/com.apple.mail.managed.plist) manifest
+This is part of the `ValueKeys` and `ValueKeysShared` dicts in the `IncomingMailServerAuthentication` content dict from the [Email](https://github.com/ProfileCreator/ProfileCreator/blob/master/ProfileCreator/Supporting%20Files/ProfileManifests/Apple/com.apple.mail.managed.plist) manifest
 
 It's a PopUpButton with multiple selections, but only: `None`, `Password` and `MD5 Challenge-Response` is included below.
 
