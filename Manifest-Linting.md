@@ -19,3 +19,16 @@ The `Manifest Linter` analyzes all selected manifests for everything from requir
 
 # Linter Dictionary Reference
 
+The following keys are available in a lint dictionary:
+
+| Key                            | Type       | Req |Description  |
+|:-------------------------------|:-----------|:----|:------------|
+| [ManifestDomain]()             | String     |     | |
+| [ManifestKey]()                | String     |     | |
+| [ManifestKeyPath]()            | String     |     | |
+| [ManifestKeyValue]()           | *          |     | |
+| [ManifestPath]()               | String     |     | |
+| [LintErrorCode]()              | Number     |     | |
+| [LintErrorMessage]()           | String     |     | |
+| [LintErrorSeverity]()          | Number     |     | |
+| [LintErrorSuggestedRecovery]() | String     |     | |
