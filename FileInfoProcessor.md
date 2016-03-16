@@ -9,7 +9,7 @@ FileInfoProcessors are internal functions or external scripts that return inform
 
 * [FileInfoProcessor Development]()
     * [FileInfoProcessor Input]()
-    * [FileInfoProcessor Expected Output]()
+    * [FileInfoProcessor Output]()
     * [FileInfoProcessor Key Reference]()
 
 # Available FileInfoProcessors
@@ -21,5 +21,16 @@ FileInfoProcessors are internal functions or external scripts that return inform
 # FileInfoProcessor Development
 
 ## FileInfoProcessor Input
-## FileInfoProcessor Expected Output
+## FileInfoProcessor Output
 ## FileInfoProcessor Key Reference
+The following keys are available in every FileInfoProcessor return dict:
+
+| Key               | Type    | Req | Description                    |
+|:------------------|:--------|:----|:-------------------------------|
+| Title             | String  | YES | Title |
+| LabelTop          | String  | YES | LabelTop |
+| DescriptionTop    | String  | YES | DescriptionTop |
+| LabelMiddle       | String  | YES | LabelMiddle |
+| DescriptionMiddle | String  | YES | DescriptionMiddle |
+| LabelBottom       | String  | YES | LabelBottom |
+| DescriptionBottom | String  | YES | DescriptionBottom |
