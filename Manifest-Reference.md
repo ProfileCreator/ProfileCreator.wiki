@@ -43,19 +43,19 @@ It also requires a `ManifestContent` array to describe what payload types and ke
 ## Root Keys
 The following keys are available in the root of the manifest:
 
-| Key                   | Type       | Req | Description |
-|:----------------------|:-----------|:----|:------------|
-| [AllowMultiplePayloads](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#allowmultiplepayloads---boolean) | Boolean    | NO  | If adding multiple payloads is supported |
-| [Availability](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#availability) | Array | NO | See [Availability]() |
-| [CellType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#celltype-manifest-root---string)              | String     | YES | The only supported value is `Menu` |
-| [Domain](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#domain---string)                | String     | YES | A globally unique reverse-DNS style identifier that identifies the manifest|
-| [IconName](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#iconname---string)              | String     | NO  | Name of an image included in the application bundle to use as icon |
-| [IconPath](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#iconpath---string)              | String     | NO  | Local path to an image to use as icon |
-| [IconPathBundle](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#iconpathbundle---string)        | String     | NO  | Local path to a bundle with an icon to copy and use as icon |
-| [ManifestContent](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#manifestcontent---array)       | Array      | YES | Array of manifest content dictionaries |
-| [PayloadTabTitle](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#payloadtabtitle---string)       | String      | NO* | *Required if `AllowMultiplePayloads` is set to `YES`. Holds the `Identifier` of a [Manifest Content Dict](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#manifest-content) whose value will be set as title.
-| [PayloadTypes](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#payloadtypes---array) | Array  | YES | All PayloadTypes defined in [Manifest Content](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#manifest-content).
-| [Title](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#title-manifest-root---string)                 | String     | YES | Title shown in the payload library |
+| Key                   | Type    | Req | Description                    |
+|:----------------------|:--------|:----|:-------------------------------|
+| AllowMultiplePayloads | Boolean | NO  | If adding multiple payloads is supported |
+| Availability          | Array   | NO  | See [Availability]() |
+| CellType              | String  | YES | The only supported value is `Menu` |
+| Domain                | String  | YES | A globally unique reverse-DNS style identifier that identifies the manifest|
+| IconName              | String  | NO  | Name of an image included in the application bundle to use as icon |
+| IconPath              | String  | NO  | Local path to an image to use as icon |
+| IconPathBundle        | String  | NO  | Local path to a bundle with an icon to copy and use as icon |
+| ManifestContent       | Array   | YES | Array of manifest content dictionaries |
+| PayloadTabTitle       | String  | NO* | *Required if `AllowMultiplePayloads` is set to `YES`. Holds the `Identifier` of a [Manifest Content Dict](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#manifest-content) whose value will be set as title.
+| PayloadTypes          | Array   | YES | All PayloadTypes defined in [Manifest Content](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#manifest-content).
+| Title                 | String  | YES | Title shown in the payload library |
 
 ## Root Keys Example
 
@@ -125,12 +125,12 @@ The following keys are available to all `ManifestContent` dictionaries:
 
 | Key                | Type    | Req | Description |
 |:-------------------|:--------|:----|:------------|
-| [Availability](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#availability) | Array | NO | See [Availability]() |
-| [Identifier](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#identifier)         | String  | YES | A globally unique identifier within the manifest |
-| [CellType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#celltype-manifest-content)           | String  | YES | See [CellType Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#celltype-keys) for available cell types and keys |
-| [Optional](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#optional)           | Boolean | NO  | If `YES`, excludes `PayloadKey` from payload if value is empty |
-| [Required](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#required)           | Boolean | NO  | If `YES`, cannot be excluded and requires a (correct) value |
-| [ToolTipDescription](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tooltipdescription) | String  | NO  | Additional description of the manifest content dictionary |
+| Availability       | Array | NO | See [Availability](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#availability) |
+| Identifier         | String  | YES | A globally unique identifier within the manifest. Using a UUID is suggested. |
+| CellType           | String  | YES | See [CellType Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#celltype-keys) for available cell types and keys |
+| Optional           | Boolean | NO  | If `YES`, excludes `PayloadKey` from payload if value is empty |
+| Required           | Boolean | NO  | If `YES`, cannot be excluded and requires a (correct) value |
+| ToolTipDescription | String  | NO  | Additional description of the manifest content dictionary |
 
 Depending on the value of `CellType`, additional keys and requirement become available. Please see that specific [CellType Key](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#celltype-keys) for more information.
 
@@ -142,12 +142,12 @@ The following keys are available to all payload type `ManifestContent` dictionar
 
 | Key                    | Type    | Req | Description |
 |:-----------------------|:--------|:----|:------------|
-| [PayloadKey](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#payloadkey)             | String  | YES | This is the property list key this setting defines |
-| [PayloadParentKey](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#payloadparentkey)       | String  | NO* | *Required if `PayloadKey` is not at the root of the `PayloadContent`. This is the parent `PayloadKey` this key is a child of |
-| [PayloadParentValueType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#payloadparentvaluetype) | String  | NO* | *Required if `PayloadKey` is not at the root of the `PayloadContent`. See [PayloadParentValueTypes](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#payloadparentvaluetype) for list of available values |
-| [PayloadType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#payloadtype)            | String  | YES | For custom profiles, the `PayloadType` is `com.apple.ManagedClient.preferences`. For apple defined payloads, see [Known Payload Types]() |
-| [PayloadValueType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#payloadvaluetype)       | String  | NO* | *Required for `CellType` with multiple possible values. See each `CellType` for info on available values and if it's required. See [PayloadValueTypes](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#payloadvaluetype) for list of all available values |
-| [SupervisedOnly](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#supervisedonly) | Boolean | NO | If `YES` marks payload to only be available to supervised devices |
+| PayloadKey | String  | YES | This is the property list key this setting defines |
+| PayloadParentKey | String  | NO* | \*Required if `PayloadKey` is not at the root of the `PayloadContent`. This is the parent `PayloadKey` this key is a child of |
+| PayloadParentValueType | String  | NO\* | \*Required if `PayloadKey` is not at the root of the `PayloadContent`|
+| PayloadType | String  | YES | For custom profiles, the `PayloadType` is `com.apple.ManagedClient.preferences`. For apple defined payloads, see [Known Payload Types]() |
+| PayloadValueType | String  | NO\* | \*Required for `CellType` with multiple possible values. See each `CellType` for info on available values and if it's required |
+| SupervisedOnly | Boolean | NO | If `YES` marks payload to only be available to supervised devices |
 
 ### CellType Keys
 Depending on what `CellType` is chosen for a manifest content dictionary, new keys become available and required within that manifest content dictionary. 
@@ -486,7 +486,7 @@ This is the manifest content array for the [Calendar](https://github.com/Profile
 			<key>Description</key>
 			<string>The display name of the account</string>
 			<key>CellType</key>
-			<string>TextField</string>
+			<string>Menu</string>
 			<key>ToolTipDescription</key>
 			<string>The description of the account</string>
 		</dict>
@@ -843,6 +843,28 @@ If for example a `PayloadKey` is `Required` in OS X, but not in iOS you remove t
 		<!-- The new value for the key set in AvailabilityKey under the targeted os -->
 		<key>AvailabilityValue</key>
 		<true/>
+	</dict>
+</array>
+```
+
+#### Disable a PayloadKey or manifest for a specific OS.
+If an entire manifest or a key inside the manifest isn't available in all operating systems, then the ones that doesn't support it have to be disabled using an availability dict that looks like this:
+
+``` xml
+<key>Availability</key>
+<array>
+	<dict>
+		<!-- What key should be modified -->
+		<key>AvailabilityKey</key>
+		<string>Self</string>
+		
+		<!-- What os the modification targets -->
+		<key>AvailabilityOS</key>
+		<string>OSX</string>
+
+		<!-- Set 'Available' to false to disable the 'AvailabilityKey' target for the targeted os -->
+		<key>Available</key>
+		<false/>
 	</dict>
 </array>
 ```
