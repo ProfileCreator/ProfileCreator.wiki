@@ -2,6 +2,24 @@ FileInfoProcessors are internal functions or external scripts that return inform
 
 # Index
 
-* [FileInfoProcessorCertificate]()
-* [FileInfoProcessorFallback]()
-* [FileInfoProcessorFont]()
+* [Available FileInfoProcessors]()
+    * [FileInfoProcessorCertificate]()
+    * [FileInfoProcessorFallback]()
+    * [FileInfoProcessorFont]()
+
+* [FileInfoProcessor Development]()
+    * [FileInfoProcessor Input]()
+    * [FileInfoProcessor Expected Output]()
+    * [FileInfoProcessor Key Reference]()
+
+# Available FileInfoProcessors
+
+## FileInfoProcessorCertificate
+## FileInfoProcessorFallback
+## FileInfoProcessorFont
+
+# FileInfoProcessor Development
+
+## FileInfoProcessor Input
+## FileInfoProcessor Expected Output
+## FileInfoProcessor Key Reference
