@@ -6,4 +6,4 @@
 * [Manifest Linting](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Linting)
 
 ## Other Resources
-* [Documentation]
+* [Documentation](https://github.com/ProfileCreator/ProfileCreator/wiki/Profile-Documentation)
