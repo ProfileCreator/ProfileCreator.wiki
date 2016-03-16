@@ -771,6 +771,7 @@ The following keys are available to all availability dictionaries:
 | [AvailabilityKey](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#availabilitykey) | String | YES | Sets what key or type this availability dict targets |
 | [AvailabilityOS](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#availabilityos) | String | YES | Sets what Operating System this availability dict targets |
 | [AvailabilityValue](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#availabilityvalue) | * | NO | Overrides the value of the key set in the `AvailabilityKey`|
+| [Available](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#available) | String | NO | Sets if the target of this availability dict is available or not for the selected `AvailabilityOS` |
 | [AvailableFrom](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#availablefrom) | String | NO | Version number of `AvailabilityOS` from which the availability dict applies. Default: `0` |
 | [AvailableTo](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#availableto) | String | NO | Version number of `AvailabilityOS` to which the availability dict applies. Default: `999` |
 
@@ -801,6 +802,12 @@ This key set what OS this availability dict handles. Supported values are:
 This key acts as an override and will set the value of the `AvailabilityKey` to the defined value.
 
 Common use case is if a payload key is required in one OS and not in the other.
+
+### Available
+
+Sets if the target of this availability dict is available or not for the selected `AvailabilityOS`
+
+Only used when a key or manifest isn't available in one or more operating systems.
 
 ### AvailableFrom
 
