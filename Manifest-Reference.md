@@ -406,6 +406,8 @@ _No additional keys_
 | DefaultValueHost     | String  | NO  | String pre-populated in the host text field                |
 | DefaultValuePort     | String  | YES | String pre-populated in the port text field                |
 | Description          | String  | NO  | Description for the `PayloadKey`                           |
+| OptionalHost         | String  | NO  | |
+| OptionalPort         | String  | NO  | |
 | PayloadKeyHost       | String  | NO  | |
 | PayloadKeyPort       | String  | NO  | |
 | PayloadParentKeyHost | String  | NO  | |
@@ -889,7 +891,6 @@ The following keys might be added to the manifest in memory by the application t
 
 | Key              | Type    | Description                                                        | 
 |:-----------------|:--------|:-------------------------------------------------------------------|
-| PlistPath        | String  | Local path to the source plist. Added to generated manifest files. |
-| Path             | String  | Local path to the template file.                                   |
+| Path             | String  | Local path to the source file                                      |
 | ProfileEditor    | *       | Pointer to a currently open ProfileEditor window                   |
 | ProfileExporter  | *       | Pointer to a currently open ProfileExport window                   |
