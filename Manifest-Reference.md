@@ -172,6 +172,7 @@ Below is a list of all available `CellType`s and their additional content keys.
 * [TextFieldNoTitle](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#textfieldnotitle)
 * [TextFieldNumber](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#textfieldnumber)
 * [TextFieldNumberLeft](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#textfieldnumberleft)
+* [TextView](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#textview)
 
 #### Checkbox
 
@@ -260,10 +261,10 @@ Key `IndentLeft` - If you want a popUpButton for Left, use PopUpButtonLeft inste
 | Key              | Type    | Req | Description                                                      | 
 |:-----------------|:--------|:----|:-----------------------------------------------------------------|
 | AvailableValues  | Array   | YES | Array of titles (strings) for the items in the pop up button     |
-| IndentLevel      | Integer | NO  | Set indentation level. Available values `1 - 5`                  |
-| Title            | String  | NO  | Title for the `PayloadKey`. If empty, `PayloadKey` is used       |
 | DefaultValue     | String  | NO  | Title from `AvailableValues` that should be selected by default  |
 | Description      | String  | NO  | Description for the `PayloadKey`                                 |
+| IndentLevel      | Integer | NO  | Set indentation level. Available values `1 - 5`                  |
+| Title            | String  | NO  | Title for the `PayloadKey`. If empty, `PayloadKey` is used       |
 | ValueKeys        | Dict    | YES | Dict with keys matching items in `AvailableValues` array         |
 | ValueKeysShared  | Dict    | NO  | Dict with shared dicts useable in `ValueKeys`                    |
 
@@ -275,9 +276,9 @@ Key `IndentLevel` - If you want a PopUpButton with variable indentation, use any
 | Key              | Type    | Req | Description                                                      | 
 |:-----------------|:--------|:----|:-----------------------------------------------------------------|
 | AvailableValues  | Array   | YES | Array of titles (strings) for the items in the pop up button     |
-| Title            | String  | NO  | Title for the `PayloadKey`. If empty, `PayloadKey` is used       |
 | DefaultValue     | String  | NO  | Title from `AvailableValues` that should be selected by default  |
 | Description      | String  | NO  | Description for the `PayloadKey`                                 |
+| Title            | String  | NO  | Title for the `PayloadKey`. If empty, `PayloadKey` is used       |
 | ValueKeys        | Dict    | YES | Dict with keys matching items in `AvailableValues` array         |
 | ValueKeysShared  | Dict    | NO  | Dict with shared dicts useable in `ValueKeys`                    |
 
@@ -289,9 +290,9 @@ Key `IndentLeft` - If you want a popUpButton for Left, use PopUpButtonLeft inste
 | Key              | Type    | Req | Description                                                      | 
 |:-----------------|:--------|:----|:-----------------------------------------------------------------|
 | AvailableValues  | Array   | YES | Array of titles (strings) for the items in the pop up button     |
-| IndentLevel      | Integer | NO  | Set indentation level. Available values `1 - 5`                  |
 | DefaultValue     | String  | NO  | Title from `AvailableValues` that should be selected by default  |
 | Description      | String  | NO  | Description for the `PayloadKey`                                 |
+| IndentLevel      | Integer | NO  | Set indentation level. Available values `1 - 5`                  |
 | ValueKeys        | Dict    | YES | Dict with keys matching items in `AvailableValues` array         |
 | ValueKeysShared  | Dict    | NO  | Dict with shared dicts useable in `ValueKeys`                    |
 
@@ -324,9 +325,9 @@ Key `IndentLevel`: *Ignored*
 
 | Key              | Type    | Req | Description                                                      | 
 |:-----------------|:--------|:----|:-----------------------------------------------------------------|
-| Title            | String  | NO  | Title for the `PayloadKey`. If empty, `PayloadKey` is used       |
-| TableViewColumns | Array   | YES | Array of table view column dictionaries. See [TableViewColumn Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumn-keys) |
 | Description      | String  | NO  | Description for the `PayloadKey`                                 |
+| TableViewColumns | Array   | YES | Array of table view column dictionaries. See [TableViewColumn Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumn-keys) |
+| Title            | String  | NO  | Title for the `PayloadKey`. If empty, `PayloadKey` is used       |
 
 ##### TableViewColumn Keys
 
@@ -369,16 +370,15 @@ Key `PayloadValueType`: *Ignored* ( defaults to `String` )
 
 | Key              | Type    | Req | Description                                                |
 |:-----------------|:--------|:----|:-----------------------------------------------------------|
-| Title            | String  | NO  | Title for the `PayloadKey`. If empty, `PayloadKey` is used |
 | DefaultValue     | String  | NO  | String pre-populated in the text field                     |
 | Description      | String  | NO  | Description for the `PayloadKey`                           |
 | PlaceholderValue | String  | NO  | String shown if nothing is entered in the text field       |
+| Title            | String  | NO  | Title for the `PayloadKey`. If empty, `PayloadKey` is used |
 
 #### TextFieldCheckbox
 
 | Key                       | Type    | Req | Description                                                |
 |:--------------------------|:--------|:----|:-----------------------------------------------------------|
-| Title                     | String  | NO  | Title for the `PayloadKey`. If empty, `PayloadKey` is used |
 | DefaultValueCheckbox      | Boolean | NO  | Default state of the checkbox                              |
 | DefaultValueTextField     | String  | NO  | String pre-populated in the text field                     |
 | Description               | String  | NO  | Description for the `PayloadKey`                           |
@@ -389,6 +389,7 @@ Key `PayloadValueType`: *Ignored* ( defaults to `String` )
 | PayloadTypeCheckbox       | String  | NO  | |
 | PayloadTypeTextField      | String  | NO  | |
 | PlaceholderValueTextField | String  | NO  | String shown if nothing is entered in the text field       |
+| Title                     | String  | NO  | Title for the `PayloadKey`. If empty, `PayloadKey` is used |
 
 #### TextFieldDaysHoursNoTitle
 
@@ -402,7 +403,6 @@ _No additional keys_
 
 | Key                  | Type    | Req | Description                                                |
 |:---------------------|:--------|:----|:-----------------------------------------------------------|
-| Title                | String  | NO  | Title for the `PayloadKey`. If empty, `PayloadKey` is used |
 | DefaultValueHost     | String  | NO  | String pre-populated in the host text field                |
 | DefaultValuePort     | String  | YES | String pre-populated in the port text field                |
 | Description          | String  | NO  | Description for the `PayloadKey`                           |
@@ -414,12 +414,12 @@ _No additional keys_
 | PlaceholderValuePort | String  | NO  | String shown if nothing is entered in the port text field  |
 | RequiredHost         | Boolean | NO  | If set, overrides `Enabled` and `Required` and requires a (correct) value |
 | RequiredPort         | Boolean | NO  | If set, overrides `Enabled` and `Required` and requires a (correct) value |
+| Title                | String  | NO  | Title for the `PayloadKey`. If empty, `PayloadKey` is used |
 
 #### TextFieldHostPortCheckbox
 
 | Key                  | Type    | Req | Description                                                |
 |:---------------------|:--------|:----|:-----------------------------------------------------------|
-| Title                | String  | NO  | Title for the `PayloadKey`. If empty, `PayloadKey` is used |
 | DefaultValueCheckbox | Boolean | NO  | Default state of the checkbox                              |
 | DefaultValueHost     | String  | NO  | String pre-populated in the host text field                |
 | DefaultValuePort     | String  | YES | String pre-populated in the port text field                |
@@ -428,6 +428,7 @@ _No additional keys_
 | PlaceholderValuePort | String  | NO  | String shown if nothing is entered in the port text field  |
 | RequiredHost         | Boolean | NO  | If set, overrides `Enabled` and `Required` and requires a (correct) value |
 | RequiredPort         | Boolean | NO  | If set, overrides `Enabled` and `Required` and requires a (correct) value |
+| Title                | String  | NO  | Title for the `PayloadKey`. If empty, `PayloadKey` is used |
 
 #### TextFieldNoTitle
 
@@ -444,12 +445,12 @@ Key `PayloadValueType`: *Ignored* ( defaults to `String` )
 
 | Key              | Type    | Req | Description                                                        |
 |:-----------------|:--------|:----|:-------------------------------------------------------------------|
-| Title            | String  | NO  | Title for the `PayloadKey`. If empty, `PayloadKey` is used         |
 | DefaultValue     | *       | NO  | Number pre-populated in the text field                             |
 | Description      | String  | NO  | Description for the `PayloadKey`                                   |
 | MinValue         | *       | NO  | Minimum accepted value. If undefined, `0` is used.                 |
 | MaxValue         | *       | NO  | Maximum accepted value. If undefined, `99999` is used.             |
 | Unit             | String  | NO  | String to explain what unit (MB, kB, cm etc.) the value represents |
+| Title            | String  | NO  | Title for the `PayloadKey`. If empty, `PayloadKey` is used         |
 
 \* Value can be either Integer or Float.
 
@@ -457,13 +458,24 @@ Key `PayloadValueType`: *Ignored* ( defaults to `String` )
 
 | Key              | Type    | Req | Description                                                        |
 |:-----------------|:--------|:----|:-------------------------------------------------------------------|
-| Title            | String  | NO  | Title for the `PayloadKey`. If empty, `PayloadKey` is used         |
 | DefaultValue     | *       | NO  | Number pre-populated in the text field                             |
 | Description      | String  | NO  | Description for the `PayloadKey`                                   |
 | MinValue         | *       | NO  | Minimum accepted value. If undefined, `0` is used.                 |
 | MaxValue         | *       | NO  | Maximum accepted value. If undefined, `99999` is used.             |
+| Title            | String  | NO  | Title for the `PayloadKey`. If empty, `PayloadKey` is used         |
 
 \* Value can be either Integer or Float.
+
+#### TextView
+
+Key `PayloadValueType`: *Ignored* ( defaults to `String` )
+
+| Key              | Type    | Req | Description                                                |
+|:-----------------|:--------|:----|:-----------------------------------------------------------|
+| DefaultValue     | String  | NO  | String pre-populated in the text field                     |
+| Description      | String  | NO  | Description for the `PayloadKey`                           |
+| PlaceholderValue | String  | NO  | String shown if nothing is entered in the text field       |
+| Title            | String  | NO  | Title for the `PayloadKey`. If empty, `PayloadKey` is used |
 
 ## Manifest Content Example
 
