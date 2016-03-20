@@ -162,26 +162,20 @@ Any [CellType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Re
 
 * Define a payload key and value for each possible entry. 
 
-It's not possible to mix single- and multiple payload keys in a manifest content dictionary.
+**_It's not possible to mix single- and multiple payload keys in a manifest content dictionary._**
+
+#### Multiple Payload Variations
 
 The multiple payload keys are equal to the single payload keys except that they are tied to a single element in the cell type.
 
 All available key variations:
 
-| Optional          | PayloadKey          | PayloadKeyPath          | PayloadType          | PayloadValueType          |
-|:------------------|:--------------------|:------------------------|:---------------------|:--------------------------|
-| OptionalCheckbox  | PayloadKeyCheckbox  | PayloadKeyPathCheckbox  | PayloadTypeCheckbox  | PayloadValueTypeCheckbox  |
-| OptionalHost      | PayloadKeyHost      | PayloadKeyPathHost      | PayloadTypeHost      | PayloadValueTypeHost      |
-| OptionalPort      | PayloadKeyPort      | PayloadKeyPathPort      | PayloadTypePort      | PayloadValueTypePort      |
-| OptionalTextField | PayloadKeyTextField | PayloadKeyPathTextField | PayloadTypeTextField | PayloadValueTypeTextField |
-
-`Required` key variations:
-
-* RequiredCheckbox
-* RequiredHost
-* RequiredPort
-* RequiredTextField
-
+| Optional          | PayloadKey          | PayloadKeyPath          | PayloadType          | PayloadValueType          | Required          |
+|:------------------|:--------------------|:------------------------|:---------------------|:--------------------------|:------------------|
+| OptionalCheckbox  | PayloadKeyCheckbox  | PayloadKeyPathCheckbox  | PayloadTypeCheckbox  | PayloadValueTypeCheckbox  | RequiredCheckbox  |
+| OptionalHost      | PayloadKeyHost      | PayloadKeyPathHost      | PayloadTypeHost      | PayloadValueTypeHost      | RequiredHost      |
+| OptionalPort      | PayloadKeyPort      | PayloadKeyPathPort      | PayloadTypePort      | PayloadValueTypePort      | RequiredPort      |
+| OptionalTextField | PayloadKeyTextField | PayloadKeyPathTextField | PayloadTypeTextField | PayloadValueTypeTextField | RequiredTextField |
 
 ### CellType Keys
 Depending on what `CellType` is chosen for a manifest content dictionary, new keys become available and required within that manifest content dictionary. 
