@@ -376,7 +376,7 @@ Content Keys:
 
 Payload Keys:
 
-_No Payload information can be used with this type._
+_No Payload information can be used with this cell type._
 
 Content Keys:
 
@@ -438,9 +438,15 @@ Below is a list of all available table view `CellType`s and their additional con
 | ValueKeys        | Dict    | YES | Dict with keys matching items in `AvailableValues` array         |
 | ValueKeysShared  | Dict    | NO  | Dict with shared dicts useable in `ValueKeys`                    |
 
+---
 #### TextField
 
-Key `PayloadValueType`: *Ignored* ( defaults to `String` )
+Payload Keys:
+
+* [Single Payload CellType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#single-payload-celltype)
+* AvailablePayloadValueTypes: [`String`]
+
+Content Keys:
 
 | Key              | Type    | Req | Description                                                |
 |:-----------------|:--------|:----|:-----------------------------------------------------------|
@@ -449,19 +455,28 @@ Key `PayloadValueType`: *Ignored* ( defaults to `String` )
 | PlaceholderValue | String  | NO  | String shown if nothing is entered in the text field       |
 | Title            | String  | NO  | Title for the `PayloadKey`. If empty, `PayloadKey` is used |
 
+---
 #### TextFieldCheckbox
+
+Payload Keys:
+
+* [Single Payload CellType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#single-payload-celltype) or [Multiple Payload CellType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#multiple-payload-celltype)
+
+**Checkbox**  
+    * PayloadKeySuffix: Checkbox  
+    * AvailablePayloadValueTypesCheckbox: [`Boolean`]
+
+**TextField**  
+    * PayloadKeySuffix: TextField  
+    * AvailablePayloadValueTypesTextField: [`String`]
+
+Content Keys:
 
 | Key                       | Type    | Req | Description                                                |
 |:--------------------------|:--------|:----|:-----------------------------------------------------------|
 | DefaultValueCheckbox      | Boolean | NO  | Default state of the checkbox                              |
 | DefaultValueTextField     | String  | NO  | String pre-populated in the text field                     |
 | Description               | String  | NO  | Description for the `PayloadKey`                           |
-| PayloadKeyCheckbox        | String  | NO  | |
-| PayloadKeyTextField       | String  | NO  | |
-| PayloadParentKeyCheckbox  | String  | NO  | |
-| PayloadParentKeyTextField | String  | NO  | |
-| PayloadTypeCheckbox       | String  | NO  | |
-| PayloadTypeTextField      | String  | NO  | |
 | PlaceholderValueTextField | String  | NO  | String shown if nothing is entered in the text field       |
 | Title                     | String  | NO  | Title for the `PayloadKey`. If empty, `PayloadKey` is used |
 
