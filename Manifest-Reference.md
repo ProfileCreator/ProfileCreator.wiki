@@ -206,8 +206,8 @@ Below is a list of all available cell types and their additional content keys.
 * [TextFieldNumberLeft](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#textfieldnumberleft)
 * [TextView](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#textview)
 
-#### Checkbox  
 ---
+#### Checkbox  
 
 Payload Keys:
 
@@ -227,8 +227,8 @@ Content Keys:
 
 \* For any checkbox, the only available keys are `True` and `False`. See [Value Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#value-keys) for more info.
 
-#### CheckboxNoDescription
 ---
+#### CheckboxNoDescription
 
 Payload Keys:
 
@@ -248,8 +248,8 @@ Content Keys:
 
 \* For any checkbox, the only available keys are `True` and `False`. See [Value Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#value-keys) for more info.
 
-#### DatePicker
 ---
+#### DatePicker
 
 Payload Keys:
 
@@ -271,8 +271,8 @@ Content Keys:
 | ShowDateTime          | Boolean | NO  | If `YES`, shows and allows editing of the hour, minute and seconds |
 | Title                 | String  | NO  | Title for the `PayloadKey`. If empty, `PayloadKey` is used       |
 
-#### DatePickerNoTitle
 ---
+#### DatePickerNoTitle
 
 Payload Keys:
 
@@ -292,8 +292,8 @@ Content Keys:
 | ShowDateInterval      | Boolean | NO  | If `YES`, shows date interval between now and selection in text  |
 | ShowDateTime          | Boolean | NO  | If `YES`, shows and allows editing of the hour, minute and seconds |
 
-#### File
 ---
+#### File
 
 Payload Keys:
 
