@@ -108,11 +108,11 @@ The `Checkbox` and `PopUpButton` types can also simultaneously conform to the [p
 
 ##### Payload
 
-The payload type defines one or more payload keys and enables the user to select or enter a value for that key, as well as describing how that input should be presented to the user.
+The payload type define one or more payload keys and also describe how the payload value input should be presented to the user.
 
 ##### Payload Value
 
-The payload value type is only available in selection type manifest dictionaries. It's used under the `ValueKeys` key when the selection itself defines a `PayloadKey` and it's state determine the value of that key.
+The payload value type is only available in selection type manifest dictionaries. It's only allowed in the `ValueKeys` array when the selection itself defines a `PayloadKey` and it's state determine the value of that key.
 
 The payload value content dictionary may only contain one key-value pair:
 
@@ -143,14 +143,18 @@ The payload keys are used to define a single key-value pair that will be part of
 
 A [CellType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#celltype-keys) that only include _one_ possible payload key and value have to use the following keys to define the payload:
 
-| Key             | Type    | Req | Description |
-|:----------------|:--------|:----|:------------|
-| Optional        | Boolean | NO  | If `YES`, excludes `PayloadKey` from payload if value is empty |
-| PayloadKey      | String  | YES |  |
-| PayloadKeyPath  | String  | NO* | \*Required if `PayloadKey` is not at the root of the `PayloadContent` |
-| PayloadType     | String  | YES |  |
-| Required        | Boolean | NO  | If `YES`, cannot be excluded and requires a (correct) value |
-| SupervisedOnly  | Boolean | NO  | If `YES`, marks payload to only be available to [supervised]() devices |
+| Key              | Type    | Req  | Description |
+|:-----------------|:--------|:-----|:------------|
+| Optional         | Boolean | NO   | If `YES`, excludes `PayloadKey` from payload if value is empty |
+| PayloadKey       | String  | YES  |  |
+| PayloadKeyPath   | String  | NO*  |  |
+| PayloadType      | String  | YES  |  |
+| PayloadValueType | String  | NO** | Determines what type the |
+| Required         | Boolean | NO   | If `YES`, cannot be excluded and requires a (correct) value |
+| SupervisedOnly   | Boolean | NO   | If `YES`, marks payload to only be available to [supervised]() devices |
+
+\*Required if `PayloadKey` is not at the root of the `PayloadContent`  
+\**Required if [CellType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#celltype-keys) _AvailablePayloadValueTypes_ has more than one option
 
 #### Multiple Payload CellType
 
@@ -164,11 +168,11 @@ Any [CellType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Re
 
 **_It's not possible to mix single- and multiple payload keys in a manifest content dictionary._**
 
-#### Multiple Payload Variations
+#### Multiple Payload Keys Variations
 
-The multiple payload keys are equal to the single payload keys except that they are tied to a single element in the cell type.
+The multiple payload keys are equal to the single payload keys except they are tied to a single UI element in the cell type.
 
-All available key variations:
+Theser are all available key variations:
 
 | Optional          | PayloadKey          | PayloadKeyPath          | PayloadType          | PayloadValueType          | Required          |
 |:------------------|:--------------------|:------------------------|:---------------------|:--------------------------|:------------------|
@@ -202,11 +206,13 @@ Below is a list of all available cell types and their additional content keys.
 * [TextFieldNumberLeft](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#textfieldnumberleft)
 * [TextView](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#textview)
 
-#### Checkbox
+#### Checkbox  
+---
 
 Payload Keys:
 
-* [Single Payload CellType]()
+* [Single Payload CellType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#single-payload-celltype)
+* AvailablePayloadValueTypes: [`Boolean`]
 
 Content Keys:
 
@@ -222,8 +228,14 @@ Content Keys:
 \* For any checkbox, the only available keys are `True` and `False`. See [Value Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#value-keys) for more info.
 
 #### CheckboxNoDescription
+---
 
-Key `PayloadValueType`: *Ignored* ( defaults to `Boolean` )
+Payload Keys:
+
+* [Single Payload CellType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#single-payload-celltype)
+* AvailablePayloadValueTypes: [`Boolean`]
+
+Content Keys:
 
 | Key              | Type    | Req | Description                                                      | 
 |:-----------------|:--------|:----|:-----------------------------------------------------------------|
@@ -237,8 +249,14 @@ Key `PayloadValueType`: *Ignored* ( defaults to `Boolean` )
 \* For any checkbox, the only available keys are `True` and `False`. See [Value Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#value-keys) for more info.
 
 #### DatePicker
+---
 
-Key `PayloadValueType`: *Ignored* ( defaults to `Date` )
+Payload Keys:
+
+* [Single Payload CellType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#single-payload-celltype)
+* AvailablePayloadValueTypes: [`Date`]
+
+Content Keys:
 
 | Key                   | Type    | Req | Description                                                      | 
 |:----------------------|:--------|:----|:-----------------------------------------------------------------|
@@ -254,8 +272,14 @@ Key `PayloadValueType`: *Ignored* ( defaults to `Date` )
 | Title                 | String  | NO  | Title for the `PayloadKey`. If empty, `PayloadKey` is used       |
 
 #### DatePickerNoTitle
+---
 
-Key `PayloadValueType`: *Ignored* ( defaults to `Date` )
+Payload Keys:
+
+* [Single Payload CellType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#single-payload-celltype)
+* AvailablePayloadValueTypes: [`Date`]
+
+Content Keys:
 
 | Key                   | Type    | Req | Description                                                      | 
 |:----------------------|:--------|:----|:-----------------------------------------------------------------|
@@ -269,8 +293,14 @@ Key `PayloadValueType`: *Ignored* ( defaults to `Date` )
 | ShowDateTime          | Boolean | NO  | If `YES`, shows and allows editing of the hour, minute and seconds |
 
 #### File
+---
 
-Key `PayloadValueType`: *Ignored* ( defaults to `Data` )
+Payload Keys:
+
+* [Single Payload CellType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#single-payload-celltype)
+* AvailablePayloadValueTypes: [`Data`]
+
+Content Keys:
 
 | Key                   | Type    | Req | Description                                                      | 
 |:----------------------|:--------|:----|:-----------------------------------------------------------------|
