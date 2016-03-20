@@ -142,7 +142,7 @@ These keys help the application turn the manifest into a valid profile.
 
 #### Single Payload CellType
 
-A [CellType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#celltype-keys) that only include _one_ possible payload key and value have to use the following keys to define the payload:
+A [CellType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#celltype-keys) that only include _one_ possible payload key-value have to use the following keys to define the payload:
 
 | Key              | Type    | Req  | Description |
 |:-----------------|:--------|:-----|:------------|
@@ -161,7 +161,7 @@ A [CellType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Refe
 
 Any [CellType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#celltype-keys) with the possiblility to define multiple payload keys and values may choose:
 
-* Use the [single payload](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#single-payload-celltype) key and value approach.
+* Use the [single payload](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#single-payload-celltype) key-value approach.
 
 **OR** 
 
@@ -333,10 +333,15 @@ Content Keys:
 | ValueKeys        | Dict    | YES | Dict with keys matching items in `AvailableValues` array         |
 | ValueKeysShared  | Dict    | NO  | Dict with shared dicts useable in `ValueKeys`                    |
 
+---
 #### PopUpButtonLeft
 
-Key `PayloadValueType` : `Boolean`, `String`
-Key `IndentLevel` - If you want a PopUpButton with variable indentation, use any of the other.
+Payload Keys:
+
+* [Single Payload CellType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#single-payload-celltype) or [Multiple Payload CellType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#multiple-payload-celltype)
+* AvailablePayloadValueTypes: [`Boolean`, `String`]
+
+Content Keys:
 
 | Key              | Type    | Req | Description                                                      | 
 |:-----------------|:--------|:----|:-----------------------------------------------------------------|
@@ -347,10 +352,15 @@ Key `IndentLevel` - If you want a PopUpButton with variable indentation, use any
 | ValueKeys        | Dict    | YES | Dict with keys matching items in `AvailableValues` array         |
 | ValueKeysShared  | Dict    | NO  | Dict with shared dicts useable in `ValueKeys`                    |
 
+---
 #### PopUpButtonNoTitle
 
-Key `PayloadValueType` : `Boolean`, `String`  
-Key `IndentLeft` - If you want a popUpButton for Left, use PopUpButtonLeft instead of this.
+Payload Keys:
+
+* [Single Payload CellType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#single-payload-celltype) or [Multiple Payload CellType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#multiple-payload-celltype)
+* AvailablePayloadValueTypes: [`Boolean`, `String`]
+
+Content Keys:
 
 | Key              | Type    | Req | Description                                                      | 
 |:-----------------|:--------|:----|:-----------------------------------------------------------------|
@@ -361,15 +371,14 @@ Key `IndentLeft` - If you want a popUpButton for Left, use PopUpButtonLeft inste
 | ValueKeys        | Dict    | YES | Dict with keys matching items in `AvailableValues` array         |
 | ValueKeysShared  | Dict    | NO  | Dict with shared dicts useable in `ValueKeys`                    |
 
+---
 #### SegmentedControl
 
-The CellType `SegmentedControl` can only be used to select different set of sub-keys.
+Payload Keys:
 
-No Payload information can be stored or used with this type.
+_No Payload information can be used with this type._
 
-Key `PayloadValueType`: *Ignored*  
-Key `IndentLeft`: *Ignored*  
-Key `IndentLevel`: *Ignored*
+Content Keys:
 
 | Key              | Type    | Req | Description                                                      | 
 |:-----------------|:--------|:----|:-----------------------------------------------------------------|
