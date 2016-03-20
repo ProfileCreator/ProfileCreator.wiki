@@ -24,6 +24,8 @@ _No user settings are saved in the manifest, these are stored in the profile con
     * [Manifest Content Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#manifest-content-keys)
         * [General Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#general-keys)
         * [Payload Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#payload-keys)
+            * [Single Payload CellType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#single-payload-celltype)
+            * [Multiple Payload CellType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#multiple-payload-celltype)
         * [CellType Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#celltype-keys)
         * [Value Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#value-keys)
         * [Value Keys Example](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#value-keys-example)
@@ -34,6 +36,7 @@ _No user settings are saved in the manifest, these are stored in the profile con
         * [Availability Examples](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#availability-examples)
 
 * [Runtime Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#runtime-keys-developer) (Developer)
+* [Manifest Linter](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#manifest-linter)
 
 # Manifest Root
 The manifest is defined at the root level of the property list by setting a `Title` and a (unique) `Domain` to uniquely identify the manifest. 
@@ -46,7 +49,7 @@ The following keys are available in the root of the manifest:
 | Key                   | Type    | Req | Description                    |
 |:----------------------|:--------|:----|:-------------------------------|
 | AllowMultiplePayloads | Boolean | NO  | If adding multiple payloads is supported |
-| Availability          | Array   | NO  | See [Availability]() |
+| Availability          | Array   | NO  | See [Availability](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#availability) |
 | CellType              | String  | YES | The only supported value is `Menu` |
 | Domain                | String  | YES | A globally unique reverse-DNS style identifier that identifies the manifest|
 | IconName              | String  | NO  | Name of an image included in the application bundle to use as icon |
@@ -105,7 +108,7 @@ The `Checkbox` and `PopUpButton` types can also simultaneously conform to the [p
 
 ##### Payload
 
-The payload type defines a `PayloadKey` and enables the user to select or enter a value for that key, as well as describing how that input should be presented to the user.
+The payload type defines one or more payload keys and enables the user to select or enter a value for that key, as well as describing how that input should be presented to the user.
 
 ##### Payload Value
 
@@ -123,14 +126,12 @@ The payload value content dictionary may only contain one key-value pair:
 
 The following keys are available to all `ManifestContent` dictionaries: 
 
-| Key                | Type    | Req | Description |
-|:-------------------|:--------|:----|:------------|
-| Availability       | Array | NO | See [Availability](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#availability) |
-| Identifier         | String  | YES | A globally unique identifier within the manifest. Using a UUID is suggested. |
-| CellType           | String  | YES | See [CellType Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#celltype-keys) for available cell types and keys |
-| Optional           | Boolean | NO  | If `YES`, excludes `PayloadKey` from payload if value is empty |
-| Required           | Boolean | NO  | If `YES`, cannot be excluded and requires a (correct) value |
-| ToolTipDescription | String  | NO  | Additional description of the manifest content dictionary |
+| Key                | Type   | Req | Description |
+|:-------------------|:-------|:----|:------------|
+| Availability       | Array  | NO  | See [Availability](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#availability) |
+| Identifier         | String | YES | A globally unique identifier within the manifest. Using a UUID is suggested. |
+| CellType           | String | YES | See [CellType Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#celltype-keys) for available cell types and keys |
+| ToolTipDescription | String | NO  | Additional description of the manifest content dictionary |
 
 Depending on the value of `CellType`, additional keys and requirement become available. Please see that specific [CellType Key](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#celltype-keys) for more information.
 
@@ -138,21 +139,54 @@ Depending on the value of `CellType`, additional keys and requirement become ava
 
 The payload keys are used to define a single key-value pair that will be part of the profile. These keys help the application turn the manifest into a valid profile.
 
-The following keys are available to all payload type `ManifestContent` dictionaries:
+#### Single Payload CellType
 
-| Key                    | Type    | Req | Description |
-|:-----------------------|:--------|:----|:------------|
-| PayloadKey | String  | YES | This is the property list key this setting defines |
-| PayloadParentKey | String  | NO* | \*Required if `PayloadKey` is not at the root of the `PayloadContent`. This is the parent `PayloadKey` this key is a child of |
-| PayloadParentValueType | String  | NO\* | \*Required if `PayloadKey` is not at the root of the `PayloadContent`|
-| PayloadType | String  | YES | For custom profiles, the `PayloadType` is `com.apple.ManagedClient.preferences`. For apple defined payloads, see [Known Payload Types]() |
-| PayloadValueType | String  | NO\* | \*Required for `CellType` with multiple possible values. See each `CellType` for info on available values and if it's required |
-| SupervisedOnly | Boolean | NO | If `YES` marks payload to only be available to supervised devices |
+A [CellType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#celltype-keys) that only include _one_ possible payload key and value have to use the following keys to define the payload:
+
+| Key             | Type    | Req | Description |
+|:----------------|:--------|:----|:------------|
+| Optional        | Boolean | NO  | If `YES`, excludes `PayloadKey` from payload if value is empty |
+| PayloadKey      | String  | YES |  |
+| PayloadKeyPath  | String  | NO* | \*Required if `PayloadKey` is not at the root of the `PayloadContent` |
+| PayloadType     | String  | YES |  |
+| Required        | Boolean | NO  | If `YES`, cannot be excluded and requires a (correct) value |
+| SupervisedOnly  | Boolean | NO  | If `YES`, marks payload to only be available to [supervised]() devices |
+
+#### Multiple Payload CellType
+
+Any [CellType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#celltype-keys) that has the option to define multiple payload keys and values may choose to either use:
+
+* Use the [single payload](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#single-payload-celltype) key and value approach
+
+**OR** 
+
+* Define a payload key and value for each possible entry. 
+
+It's not possible to mix single- and multiple payload keys in a manifest content dictionary.
+
+The multiple payload keys are equal to the single payload keys except that they are tied to a single element in the cell type.
+
+All available key variations:
+
+| Optional          | PayloadKey          | PayloadKeyPath          | PayloadType          | PayloadValueType          |
+|:------------------|:--------------------|:------------------------|:---------------------|:--------------------------|
+| OptionalCheckbox  | PayloadKeyCheckbox  | PayloadKeyPathCheckbox  | PayloadTypeCheckbox  | PayloadValueTypeCheckbox  |
+| OptionalHost      | PayloadKeyHost      | PayloadKeyPathHost      | PayloadTypeHost      | PayloadValueTypeHost      |
+| OptionalPort      | PayloadKeyPort      | PayloadKeyPathPort      | PayloadTypePort      | PayloadValueTypePort      |
+| OptionalTextField | PayloadKeyTextField | PayloadKeyPathTextField | PayloadTypeTextField | PayloadValueTypeTextField |
+
+`Required` key variations:
+
+* RequiredCheckbox
+* RequiredHost
+* RequiredPort
+* RequiredTextField
+
 
 ### CellType Keys
 Depending on what `CellType` is chosen for a manifest content dictionary, new keys become available and required within that manifest content dictionary. 
 
-Below is a list of all available `CellType`s and their additional content keys.
+Below is a list of all available cell types and their additional content keys.
 
 * [Checkbox](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#checkbox)
 * [CheckboxNoDescription](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#checkboxnodescription)
@@ -176,10 +210,11 @@ Below is a list of all available `CellType`s and their additional content keys.
 
 #### Checkbox
 
-Ignored and non-definable Keys:  
-* `PayloadValueType`: *Ignored* ( defaults to `Boolean` )
+Payload Keys:
 
-Available Keys:
+* [Single Payload CellType]()
+
+Content Keys:
 
 | Key              | Type    | Req | Description                                                      | 
 |:-----------------|:--------|:----|:-----------------------------------------------------------------|
@@ -190,7 +225,7 @@ Available Keys:
 | Title            | String  | NO  | Title for the `PayloadKey`. If empty, `PayloadKey` is used       |
 | ValueKeys        | Dict    | NO  | Dict with all keys matching available values*                    |
 
-\* For checkbox, the only available keys are `True` and `False`. See [Value Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#value-keys) for more info.
+\* For any checkbox, the only available keys are `True` and `False`. See [Value Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#value-keys) for more info.
 
 #### CheckboxNoDescription
 
@@ -205,7 +240,7 @@ Key `PayloadValueType`: *Ignored* ( defaults to `Boolean` )
 | Title            | String  | NO  | Title for the `PayloadKey`. If empty, `PayloadKey` is used       |
 | ValueKeys        | Dict    | NO  | Dict with all keys matching available values*                    |
 
-\* For checkbox, the only available keys are `True` and `False`. See [Value Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#value-keys) for more info.
+\* For any checkbox, the only available keys are `True` and `False`. See [Value Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#value-keys) for more info.
 
 #### DatePicker
 
@@ -894,3 +929,11 @@ The following keys might be added to the manifest in memory by the application t
 | Path             | String  | Local path to the source file                                      |
 | ProfileEditor    | *       | Pointer to a currently open ProfileEditor window                   |
 | ProfileExporter  | *       | Pointer to a currently open ProfileExport window                   |
+
+# Manifest Linter
+
+There is a built-in linter inside the ProfileCreator application that can scan all manifests and display a detailed report for manifests that isn't configured correctly or is missing suggested or recommended settings for example.
+
+Read more about manifest linting here:
+
+* [Manifest Linter]()
