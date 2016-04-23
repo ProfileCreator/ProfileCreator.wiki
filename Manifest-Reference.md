@@ -419,24 +419,39 @@ The following keys are also available to all `TableViewColumns` dictionaries:
 ##### TableViewColumn CellType Keys
 Depending on what `CellType` is chosen for a table view column dictionary, new keys become available and required within that table view column dict. 
 
-Below is a list of all available table view `CellType`s and their additional content keys.
+Below is a list of all available table view cell types and their additional content keys.
 
-* [(TableViewColumn) TextField](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumn-textfield)
-* [(TableViewColumn) PopUpButton](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumn-popupbutton)
+* [(TableViewColumn) TableViewCheckbox](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumn-tableviewcheckbox)
+* [(TableViewColumn) TableViewPopUpButton](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumn-tableviewpopupbutton)
+* [(TableViewColumn) TableViewTextField](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumn-tableviewtextfield)
+* [(TableViewColumn) TableViewTextFieldNumber](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumn-tableviewtextfieldnumber)
 
-###### (TableViewColumn) TextField
+###### (TableViewColumn) TableViewCheckbox
 
 | Key              | Type    | Req | Description                                                      | 
 |:-----------------|:--------|:----|:-----------------------------------------------------------------|
-| DefaultValue     | String  | NO  | String pre-populated in the text field                           |
+| DefaultValue     | Boolean | NO  |                                                                  |
 
-###### (TableViewColumn) PopUpButton
+###### (TableViewColumn) TableViewPopUpButton
 
 | Key              | Type    | Req | Description                                                      | 
 |:-----------------|:--------|:----|:-----------------------------------------------------------------|
 | AvailableValues  | Array   | YES | Array of titles (strings) for the items in the pop up button     |
 | ValueKeys        | Dict    | YES | Dict with keys matching items in `AvailableValues` array         |
 | ValueKeysShared  | Dict    | NO  | Dict with shared dicts useable in `ValueKeys`                    |
+
+###### (TableViewColumn) TableViewTextField
+
+| Key              | Type    | Req | Description                                                      | 
+|:-----------------|:--------|:----|:-----------------------------------------------------------------|
+| DefaultValue     | String  | NO  | String pre-populated in the text field                           |
+
+###### (TableViewColumn) TableViewTextFieldNumber
+
+| Key              | Type    | Req | Description                                                      | 
+|:-----------------|:--------|:----|:-----------------------------------------------------------------|
+| DefaultValue     | String  | NO  | String pre-populated in the text field                           |
+
 
 ---
 #### TextField
