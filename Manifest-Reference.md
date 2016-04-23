@@ -388,20 +388,23 @@ Content Keys:
 
 #### TableView
 
-This `CellType` define it's own cell types (and respective keys). Therefore, this section will also contain the `TableView` `CellType` keys.
+Payload Keys:
 
-Key `PayloadValueType` : FIXME  
-Key `IndentLeft`: *Ignored*  
-Key `IndentLevel`: *Ignored*
+* [Single Payload CellType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#single-payload-celltype)
+* AvailablePayloadValueTypes: [`Array`]
 
-* [TableViewColumn Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumn-keys)
-* [TableViewColumn CellType Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumn-celltype-keys)
+Content Keys:
 
 | Key              | Type    | Req | Description                                                      | 
 |:-----------------|:--------|:----|:-----------------------------------------------------------------|
 | Description      | String  | NO  | Description for the `PayloadKey`                                 |
 | TableViewColumns | Array   | YES | Array of table view column dictionaries. See [TableViewColumn Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumn-keys) |
 | Title            | String  | NO  | Title for the `PayloadKey`. If empty, `PayloadKey` is used       |
+
+
+
+* [TableViewColumn Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumn-keys)
+* [TableViewColumn CellType Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumn-celltype-keys)
 
 ##### TableViewColumn Keys
 
