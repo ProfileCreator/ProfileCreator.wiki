@@ -27,6 +27,10 @@ _No user settings are saved in the manifest, these are stored in the profile con
             * [Single Payload CellType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#single-payload-celltype)
             * [Multiple Payload CellType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#multiple-payload-celltype)
         * [CellType Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#celltype-keys)
+            * [TableView Columns](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableview-columns)
+            * [TableViewColumn General Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumn-general-keys)
+            * [TableViewColumn CellType Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumn-celltype-keys)
+            * [TableView Column Example](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableview-column-example)
         * [Value Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#value-keys)
         * [Value Keys Example](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#value-keys-example)
     * [Manifest Content Example](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#manifest-content-example)
@@ -386,7 +390,10 @@ Content Keys:
 | ValueKeys        | Dict    | YES | Dict with keys matching items in `AvailableValues` array         |
 | ValueKeysShared  | Dict    | NO  | Dict with shared dicts useable in `ValueKeys`                    |
 
+---
 #### TableView
+
+A TableView represents a payload key containing an array of dictionaries or just an array of any other property list type.
 
 Payload Keys:
 
@@ -401,12 +408,11 @@ Content Keys:
 | TableViewColumns | Array   | YES | Array of table view column dictionaries. See [TableViewColumn Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumn-keys) |
 | Title            | String  | NO  | Title for the `PayloadKey`. If empty, `PayloadKey` is used       |
 
+#### TableView Columns
 
+The table view colums and it's values are defined in a column dictionary which resembles the manifest content dictionaries.
 
-* [TableViewColumn Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumn-keys)
-* [TableViewColumn CellType Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumn-celltype-keys)
-
-##### TableViewColumn Keys
+##### TableViewColumn General Keys
 
 All [Payload Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#payload-keys) are available in a `TableViewColumns` dictionary.
 
@@ -419,23 +425,26 @@ The following keys are also available to all `TableViewColumns` dictionaries:
 
 \* If only one table view column dictionary is defined, `Title` is not required and the table view header will be hidden.
 
+Depending on the value of `CellType`, additional keys and requirement become available. Please see that specific [TableViewColumn CellType Key]() for more information
+
 ##### TableViewColumn CellType Keys
-Depending on what `CellType` is chosen for a table view column dictionary, new keys become available and required within that table view column dict. 
+
+Depending on what `CellType` is chosen for a table view column dictionary, new keys become available and required within that manifest content dictionary.
 
 Below is a list of all available table view cell types and their additional content keys.
 
-* [(TableViewColumn) TableViewCheckbox](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumn-tableviewcheckbox)
-* [(TableViewColumn) TableViewPopUpButton](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumn-tableviewpopupbutton)
-* [(TableViewColumn) TableViewTextField](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumn-tableviewtextfield)
-* [(TableViewColumn) TableViewTextFieldNumber](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumn-tableviewtextfieldnumber)
+* [TableViewCheckbox](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcheckbox)
+* [TableViewPopUpButton](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewpopupbutton)
+* [TableViewTextField](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewtextfield)
+* [TableViewTextFieldNumber](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewtextfieldnumber)
 
-###### (TableViewColumn) TableViewCheckbox
+##### TableViewCheckbox
 
 | Key              | Type    | Req | Description                                                      | 
 |:-----------------|:--------|:----|:-----------------------------------------------------------------|
 | DefaultValue     | Boolean | NO  |                                                                  |
 
-###### (TableViewColumn) TableViewPopUpButton
+##### TableViewPopUpButton
 
 | Key              | Type    | Req | Description                                                      | 
 |:-----------------|:--------|:----|:-----------------------------------------------------------------|
@@ -443,18 +452,54 @@ Below is a list of all available table view cell types and their additional cont
 | ValueKeys        | Dict    | YES | Dict with keys matching items in `AvailableValues` array         |
 | ValueKeysShared  | Dict    | NO  | Dict with shared dicts useable in `ValueKeys`                    |
 
-###### (TableViewColumn) TableViewTextField
+##### TableViewTextField
 
 | Key              | Type    | Req | Description                                                      | 
 |:-----------------|:--------|:----|:-----------------------------------------------------------------|
 | DefaultValue     | String  | NO  | String pre-populated in the text field                           |
+| PlaceholderValue | String  | NO  | String shown if nothing is entered in the text field. Defaults to column title |
 
-###### (TableViewColumn) TableViewTextFieldNumber
+##### TableViewTextFieldNumber
 
 | Key              | Type    | Req | Description                                                      | 
 |:-----------------|:--------|:----|:-----------------------------------------------------------------|
 | DefaultValue     | String  | NO  | String pre-populated in the text field                           |
+| PlaceholderValue | String  | NO  | String shown if nothing is entered in the text field. Defaults to column title |
 
+#### TableView Column Example
+
+This is the table view column array for the AirPlay manifest:
+
+```xml
+<key>TableViewColumns</key>
+    <array>
+        <dict>
+            <key>Availability</key>
+            <array>
+                <dict>
+                    <key>AvailabilityKey</key>
+                    <string>Self</string>
+                    <key>AvailabilityOS</key>
+                    <string>OSX</string>
+                    <key>Available</key>
+                    <false/>
+                </dict>
+            </array>
+            <key>Title</key>
+            <string>Device Name (iOS)</string>
+            <key>PlaceholderValue</key>
+            <string>Device Name</string>
+            <key>PayloadType</key>
+            <string>com.apple.airplay</string>
+            <key>PayloadKey</key>
+            <string>DeviceName</string>
+            <key>PayloadValueType</key>
+            <string>String</string>
+            <key>CellType</key>
+            <string>TableViewTextField</string>
+        </dict>
+        ...
+```
 
 ---
 #### TextField
@@ -588,7 +633,7 @@ Key `PayloadValueType`: *Ignored* ( defaults to `String` )
 
 ## Manifest Content Example
 
-This is the manifest content array for the [Calendar](https://github.com/ProfileCreator/ProfileCreator/blob/master/ProfileCreator/Supporting%20Files/ProfileManifests/Apple/com.apple.caldav.account.plist) manifest
+This is the manifest content array for the [Calendar](https://github.com/ProfileCreator/ProfileCreator/blob/master/ProfileCreator/Supporting%20Files/ProfileManifests/Apple/com.apple.caldav.account.plist) manifest:
 
 ``` xml
 <key>ManifestContent</key>
