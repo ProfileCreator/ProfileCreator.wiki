@@ -877,7 +877,7 @@ It's a PopUpButton with multiple selections, but only: `None`, `Password` and `M
             <string>EmailAuthPassword</string>
         </dict>
         
-        <!-- This dict defines that the shared manifest content dict 'Password' should be inserted here-->
+        <!-- This dict defines that the shared manifest content dict 'Password' should be inserted here -->
         <dict>
             <key>SharedKey</key>
             <string>Password</string>
@@ -890,7 +890,7 @@ It's a PopUpButton with multiple selections, but only: `None`, `Password` and `M
             <string>EmailAuthCRAMMD5</string>
         </dict>
         
-        <!-- This dict defines that the shared manifest content dict 'Password' should be inserted here-->
+        <!-- This dict defines that the shared manifest content dict 'Password' should be inserted here -->
         <dict>
             <key>SharedKey</key>
             <string>Password</string>
@@ -927,6 +927,8 @@ It's a PopUpButton with multiple selections, but only: `None`, `Password` and `M
 The `Availability` array has to be added to the same dictionary as the key it's overriding.
 
 This is used to handle the multiple cases where a payload behaves differently on iOS and OS X, and where payloads or keys were introduced in a specific OS Version.
+
+Best practice is to _disable_ keys and manifests and leave the manifest content dict setting available to everyone. The opposite would be to make the manifest content dict settings as restrictive as possible and then use the availability dict to enable for the os and version it applies to.
 
 ## Availability Keys
 
