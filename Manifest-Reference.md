@@ -1049,8 +1049,8 @@ The following keys might be added to the manifest in memory by the application t
 
 # Manifest Linter
 
-There is a built-in linter inside the ProfileCreator application that can scan all manifests and display a detailed report for manifests that isn't configured correctly or is missing suggested or recommended settings for example.
+There is a built-in linter inside the ProfileCreator application that can scan all manifests and display a detailed report for manifests that haven't been configured correctly or are missing suggested or recommended settings.
 
 Read more about manifest linting here:
 
-* [Manifest Linter]()
+* [Manifest Linting](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Linting)
