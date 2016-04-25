@@ -393,12 +393,12 @@ Content Keys:
 ---
 #### TableView
 
-A TableView represents a payload key containing an array of dictionaries or just an array of any other property list type.
+A TableView can either represents a payload key containing an array of dictionaries or just an array of any other property list type or a payload key containing a dictionary. 
 
 Payload Keys:
 
 * [Single Payload CellType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#single-payload-celltype)
-* AvailablePayloadValueTypes: [`Array`]
+* AvailablePayloadValueTypes: [`Array`, `Dict`] *
 
 Content Keys:
 
@@ -407,6 +407,8 @@ Content Keys:
 | Description      | String  | NO  | Description for the `PayloadKey`                                 |
 | TableViewColumns | Array   | YES | Array of table view column dictionaries. See [TableViewColumn Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumn-keys) |
 | Title            | String  | NO  | Title for the `PayloadKey`. If empty, `PayloadKey` is used       |
+
+\* If `Dict` is set as the [PayloadValueType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#single-payload-celltype), the only supported table view column count is 2. This setting also requires the table view column dictionaries to be defined as either the `Key` or the `Value` in the dict.
 
 #### TableView Columns
 
@@ -418,12 +420,15 @@ All [Payload Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifes
 
 The following keys are also available to all `TableViewColumns` dictionaries:
 
-| Key              | Type    | Req | Description                                                      | 
+| Key              | Type    | Req | Description                                                      |
 |:-----------------|:--------|:----|:-----------------------------------------------------------------|
-| Title            | String  | YES*| Title of the table view column                                   |
 | CellType         | String  | YES | See [TableViewColumn CellType Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumn-celltype-keys) for available cell types and keys |
+| Identifier       | String  | YES | A globally unique identifier within the manifest content dict. Using a UUID is suggested. |
+| Title            | String  | YES\*| Title of the table view column                                   |
+| DictConf         | String  | NO\** | Only supported values are: `Key` or `Value`|
 
-\* If only one table view column dictionary is defined, `Title` is not required and the table view header will be hidden.
+\* If only one table view column dictionary is defined, `Title` is not required and the table view header will be hidden.  
+\** If `PayloadValueType` is set to `Dict`, this key is Required.
 
 Depending on the value of `CellType`, additional keys and requirement become available. Please see that specific [TableViewColumn CellType Key]() for more information
 
