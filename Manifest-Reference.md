@@ -27,10 +27,10 @@ _No user settings are saved in the manifest, these are stored in the profile con
             * [Single Payload CellType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#single-payload-celltype)
             * [Multiple Payload CellType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#multiple-payload-celltype)
         * [CellType Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#celltype-keys)
-            * [TableView Columns](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableview-columns)
+            * [TableViewColumns](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumns)
             * [TableViewColumn General Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumn-general-keys)
             * [TableViewColumn CellType Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumn-celltype-keys)
-            * [TableView Column Example](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableview-column-example)
+            * [TableViewColumn Example](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumn-example)
         * [Value Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#value-keys)
         * [Value Keys Example](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#value-keys-example)
     * [Manifest Content Example](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#manifest-content-example)
@@ -201,6 +201,10 @@ Below is a list of all available cell types and their additional content keys.
 * [PopUpButtonNoTitle](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#popupbuttonnotitle)
 * [SegmentedControl](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#segmentedcontrol)
 * [TableView](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableview)
+    * [TableViewColumns](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumns)
+    * [TableViewColumn General Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumn-general-keys)
+    * [TableViewColumn CellType Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumn-celltype-keys)
+    * [TableViewColumn Example](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumn-example)
 * [TextField](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#textfield)
 * [TextFieldCheckbox](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#textfieldcheckbox)
 * [TextFieldDaysHoursNoTitle](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#textfielddayshoursnotitle)
@@ -410,7 +414,7 @@ Content Keys:
 
 \* If `Dict` is set as the [PayloadValueType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#single-payload-celltype), the only supported table view column count is 2. This setting also requires the table view column dictionaries to be defined as either the `Key` or the `Value` in the dict.
 
-#### TableView Columns
+#### TableViewColumns
 
 The table view colums and it's values are defined in a column dictionary which resembles the manifest content dictionaries.
 
@@ -420,17 +424,17 @@ All [Payload Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifes
 
 The following keys are also available to all `TableViewColumns` dictionaries:
 
-| Key              | Type    | Req | Description                                                      |
-|:-----------------|:--------|:----|:-----------------------------------------------------------------|
-| CellType         | String  | YES | See [TableViewColumn CellType Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumn-celltype-keys) for available cell types and keys |
-| Identifier       | String  | YES | A globally unique identifier within the manifest content dict. Using a UUID is suggested. |
-| Title            | String  | YES\*| Title of the table view column                                   |
-| DictConf         | String  | NO\** | Only supported values are: `Key` or `Value`|
+| Key              | Type    | Req   | Description                                                      |
+|:-----------------|:--------|:------|:-----------------------------------------------------------------|
+| CellType         | String  | YES   | See [TableViewColumn CellType Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumn-celltype-keys) for available cell types and keys |
+| Identifier       | String  | YES   | A globally unique identifier within the manifest content dict. Using a UUID is suggested. |
+| Title            | String  | YES\* | Title of the table view column                                   |
+| DictKey          | Boolean | NO\** | Only supported values are: `Key` or `Value`|
 
 \* If only one table view column dictionary is defined, `Title` is not required and the table view header will be hidden.  
 \** If `PayloadValueType` is set to `Dict`, this key is Required.
 
-Depending on the value of `CellType`, additional keys and requirement become available. Please see that specific [TableViewColumn CellType Key]() for more information
+Depending on the value of `CellType`, additional keys and requirement become available. Please see that specific [TableViewColumn CellType Key](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumn-celltype-keys) for more information
 
 ##### TableViewColumn CellType Keys
 
@@ -471,14 +475,18 @@ Below is a list of all available table view cell types and their additional cont
 | DefaultValue     | String  | NO  | String pre-populated in the text field                           |
 | PlaceholderValue | String  | NO  | String shown if nothing is entered in the text field. Defaults to column title |
 
-#### TableView Column Example
+#### TableViewColumn Example
 
-This is the table view column array for the AirPlay manifest:
+This is the table view column array for the [AirPlay](https://github.com/ProfileCreator/ProfileCreator/blob/master/ProfileCreator/Supporting%20Files/ProfileManifests/Apple/com.apple.airplay.plist) manifest:
 
 ```xml
 <key>TableViewColumns</key>
     <array>
+    
+        <!-- First Column -->
         <dict>
+            <key>Identifier</key>
+            <string>2E8D9BBF-D019-4C61-AEE5-7DFC1019CBAE</string>
             <key>Availability</key>
             <array>
                 <dict>
@@ -503,7 +511,50 @@ This is the table view column array for the AirPlay manifest:
             <key>CellType</key>
             <string>TableViewTextField</string>
         </dict>
-        ...
+        
+        <!-- Second Column -->
+        <dict>
+            <key>Identifier</key>
+            <string>50F0206D-ABA6-4AC2-A521-50F893A2160A</string>
+            <key>Availability</key>
+            <array>
+                <dict>
+                    <key>AvailabilityKey</key>
+                    <string>Self</string>
+                    <key>AvailabilityOS</key>
+                    <string>iOS</string>
+                    <key>Available</key>
+                    <false/>
+                </dict>
+            </array>
+            <key>Title</key>
+            <string>DeviceID (OS X)</string>
+            <key>PayloadType</key>
+            <string>com.apple.airplay</string>
+            <key>PayloadKey</key>
+            <string>DeviceID</string>
+            <key>PayloadValueType</key>
+            <string>String</string>
+            <key>CellType</key>
+            <string>TableViewTextField</string>
+        </dict>
+        
+        <!-- Third Column -->
+        <dict>
+            <key>Identifier</key>
+            <string>FA0003DC-A282-4013-A8F2-6D2B293DF46E</string>
+            <key>Title</key>
+            <string>Password</string>
+            <key>PayloadType</key>
+            <string>com.apple.airplay</string>
+            <key>PayloadKey</key>
+            <string>Password</string>
+            <key>PayloadValueType</key>
+            <string>String</string>
+            <key>CellType</key>
+            <string>TableViewTextField</string>
+        </dict>
+    </array>
 ```
 
 ---
