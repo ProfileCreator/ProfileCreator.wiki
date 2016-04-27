@@ -412,7 +412,7 @@ Content Keys:
 | TableViewColumns | Array   | YES | Array of table view column dictionaries. See [TableViewColumn Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumn-keys) |
 | Title            | String  | NO  | Title for the `PayloadKey`. If empty, `PayloadKey` is used       |
 
-\* If `Dict` is set as the [PayloadValueType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#single-payload-celltype), the only supported table view column count is 2. This setting also requires the table view column dictionaries to be defined as either the `Key` or the `Value` in the dict.
+\* If `Dict` is set as the [PayloadValueType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#single-payload-celltype), the only supported table view column count is two (2). When using `Dict`, one of the table view column dictionaries is required to define the boolean key `DictKey`.
 
 #### TableViewColumns
 
@@ -429,7 +429,7 @@ The following keys are also available to all `TableViewColumns` dictionaries:
 | CellType         | String  | YES   | See [TableViewColumn CellType Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumn-celltype-keys) for available cell types and keys |
 | Identifier       | String  | YES   | A globally unique identifier within the manifest content dict. Using a UUID is suggested. |
 | Title            | String  | YES\* | Title of the table view column                                   |
-| DictKey          | Boolean | NO\** | Only supported values are: `Key` or `Value`|
+| DictKey          | Boolean | NO\** | Only supported value is: `True` |
 
 \* If only one table view column dictionary is defined, `Title` is not required and the table view header will be hidden.  
 \** If `PayloadValueType` is set to `Dict`, this key is Required.
