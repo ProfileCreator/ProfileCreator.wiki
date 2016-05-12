@@ -61,6 +61,7 @@ The following keys are available in the root of the manifest:
 | IconPathBundle        | String  | NO  | Local path to a bundle with an icon to copy and use as icon |
 | ManifestContent       | Array   | YES | Array of manifest content dictionaries |
 | PayloadTabTitle       | String  | NO* | *Required if `AllowMultiplePayloads` is set to `YES`. Holds the `Identifier` of a [Manifest Content Dict](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#manifest-content) whose value will be set as title.
+| PayloadScope          | Array   | NO  | Ignored for profiles targeting iOS. Determines if the payload can be installed for the system or the user. Supported values are: `System` or `User`. Defaults to `User`.
 | PayloadTypes          | Array   | YES | All PayloadTypes defined in [Manifest Content](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#manifest-content).
 | Title                 | String  | YES | Title shown in the payload library |
 
