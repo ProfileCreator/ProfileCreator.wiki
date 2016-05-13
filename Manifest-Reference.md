@@ -1000,6 +1000,7 @@ The following keys are available to all availability dictionaries:
 | [Available](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#available) | String | NO | Sets if the target of this availability dict is available or not for the selected `AvailabilityOS` |
 | [AvailableFrom](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#availablefrom) | String | NO | Version number of `AvailabilityOS` from which the availability dict applies. Default: `0` |
 | [AvailableTo](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#availableto) | String | NO | Version number of `AvailabilityOS` to which the availability dict applies. Default: `999` |
+| [AvailableIf](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#availableif) | Dict | NO | Adds conditions to when the `AvailabilityValue` should be applied. |
 
 ## Availability Key Descriptions
 
@@ -1043,10 +1044,24 @@ If no `AvailableFrom` key is set, it defaults to `0`.
 
 ### AvailableTo
 
-This sets a ending version for the selected `AvailabilityOS` to which the `AvailabilityKey` is available. 
+This sets an ending version for the selected `AvailabilityOS` to which the `AvailabilityKey` is available. 
 
 If no `AvailableTo` key is set, it defaults to `Latest Version (999)`.
 
+### AvailableIf
+
+This adds conditions other than os to when the AvailabilityValue will be applied.
+
+This is a `Dict` that can contain the following keys:
+
+##### Selection
+
+The Selection keys adds a condition where if the value of the selection manifest content dict (set in the `SelectionIdentifier` is equal to the `SelectionValue`, then the `AvailableIf` returns true and the `AvailabilityValue` is replaced.
+
+| Key                 | Type    | Req | Description |
+|:--------------------|:--------|:----|:------------|
+| SelectionIdentifier | String  | YES | Identifier for the selection type manifest content dict that should be queried |
+| SelectionValue      | *       | YES | The value which activates the availability dict |
 
 ## Availability Examples
 
