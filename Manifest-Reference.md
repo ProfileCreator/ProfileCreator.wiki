@@ -1118,8 +1118,9 @@ If an entire manifest or a key inside the manifest isn't available in all operat
 </array>
 ```
 
-#### Disable a PayloadKey or manifest for a specific OS.
-If an entire manifest or a key inside the manifest isn't available in all operating systems, then the ones that doesn't support it have to be disabled using an availability dict that looks like this:
+#### Change the value of a key depending on the selection in another cell view.
+
+If a selection in aother cell view should determine the value of a key in the current cell view, then you need to add an availability dict in the manifest content dict where the value changes:
 
 ``` xml
 <key>Availability</key>
@@ -1140,7 +1141,14 @@ If an entire manifest or a key inside the manifest isn't available in all operat
 		<!-- The condition when this value replacement should happen -->
 		<key>AvailableIf</key>
 		<dict>
+
+			<!-- The identifier of the selection cell view that determines the value -->
+			<key>SelectionIdentifier</key>
+			<string></string>
+
+			<!-- The value in the selection cell view that activates the value override -->
 			<key></key>
+			<string></string>
 		</dict>
 	</dict>
 </array>
