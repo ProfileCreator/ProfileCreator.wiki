@@ -1054,14 +1054,22 @@ This adds conditions other than os to when the AvailabilityValue will be applied
 
 This is a `Dict` that can contain the following keys:
 
-##### Selection
+#### Selection
 
 The Selection keys adds a condition where if the value of the selection manifest content dict (set in the `SelectionIdentifier` is equal to the `SelectionValue`, then the `AvailableIf` returns true and the `AvailabilityValue` is replaced.
 
 | Key                 | Type    | Req | Description |
 |:--------------------|:--------|:----|:------------|
-| SelectionIdentifier | String  | YES | Identifier for the selection type manifest content dict that should be queried |
-| SelectionValue      | *       | YES | The value which activates the availability dict |
+| [SelectionIdentifier](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#selectionidentifier) | String  | YES | Identifier for the selection type manifest content dict that should be queried |
+| [SelectionValue](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#selectionvalue)      | *       | YES | The value which activates the availability dict |
+
+#### SelectionIdentifier
+
+...
+
+#### SelectionValue
+
+...
 
 ## Availability Examples
 
@@ -1106,6 +1114,34 @@ If an entire manifest or a key inside the manifest isn't available in all operat
 		<!-- Set 'Available' to false to disable the 'AvailabilityKey' target for the targeted os -->
 		<key>Available</key>
 		<false/>
+	</dict>
+</array>
+```
+
+#### Disable a PayloadKey or manifest for a specific OS.
+If an entire manifest or a key inside the manifest isn't available in all operating systems, then the ones that doesn't support it have to be disabled using an availability dict that looks like this:
+
+``` xml
+<key>Availability</key>
+<array>
+	<dict>
+		<!-- What key should be modified -->
+		<key>AvailabilityKey</key>
+		<string>PayloadType</string>
+		
+		<!-- What os the modification targets -->
+		<key>AvailabilityOS</key>
+		<string>OSX</string>
+
+		<!-- Set 'Available' to false to disable the 'AvailabilityKey' target for the targeted os -->
+		<key>AvailabilityValue</key>
+		<string></string>
+
+		<!-- The condition when this value replacement should happen -->
+		<key>AvailableIf</key>
+		<dict>
+			<key></key>
+		</dict>
 	</dict>
 </array>
 ```
