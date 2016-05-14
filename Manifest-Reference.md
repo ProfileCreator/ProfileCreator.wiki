@@ -429,9 +429,11 @@ The following keys are also available to all `TableViewColumns` dictionaries:
 | Key              | Type    | Req   | Description                                                      |
 |:-----------------|:--------|:------|:-----------------------------------------------------------------|
 | CellType         | String  | YES   | See [TableViewColumn CellType Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumn-celltype-keys) for available cell types and keys |
+| ColumnWidth      | Float   | NO  | Set a static column width. |
+| DictKey          | Boolean | NO\** | Only supported value is: `True` |
 | Identifier       | String  | YES   | A globally unique identifier within the manifest content dict. Using a UUID is suggested. |
 | Title            | String  | YES\* | Title of the table view column                                   |
-| DictKey          | Boolean | NO\** | Only supported value is: `True` |
+
 
 \* If only one table view column dictionary is defined, `Title` is not required and the table view header will be hidden.  
 \** If `PayloadValueType` is set to `Dict`, this key is Required.
