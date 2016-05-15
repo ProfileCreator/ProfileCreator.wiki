@@ -1,0 +1,27 @@
+Depending on what `CellType` is chosen for a manifest content dictionary, new keys become available and required within that manifest content dictionary. 
+
+Below is a list of all available cell types and their additional content keys.
+
+* [Checkbox](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#checkbox)
+* [CheckboxNoDescription](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#checkboxnodescription)
+* [DatePicker](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#datepicker)
+* [DatePickerNoTitle](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#datepickernotitle)
+* [File](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#file)
+* [PopUpButton](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#popupbutton)
+* [PopUpButtonLeft](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#popupbuttonleft)
+* [PopUpButtonNoTitle](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#popupbuttonnotitle)
+* [SegmentedControl](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#segmentedcontrol)
+* [TableView](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableview)
+    * [TableViewColumns](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumns)
+    * [TableViewColumn General Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumn-general-keys)
+    * [TableViewColumn CellType Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumn-celltype-keys)
+    * [TableViewColumn Example](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumn-example)
+* [TextField](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#textfield)
+* [TextFieldCheckbox](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#textfieldcheckbox)
+* [TextFieldDaysHoursNoTitle](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#textfielddayshoursnotitle)
+* [TextFieldHostPort](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#textfieldhostport)
+* [TextFieldHostPortCheckbox](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#textfieldhostportcheckbox)
+* [TextFieldNoTitle](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#textfieldnotitle)
+* [TextFieldNumber](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#textfieldnumber)
+* [TextFieldNumberLeft](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#textfieldnumberleft)
+* [TextView](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#textview)
