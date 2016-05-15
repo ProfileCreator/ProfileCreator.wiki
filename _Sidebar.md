@@ -23,6 +23,7 @@
     * [PopUpButtonNoTitle](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-PopUpButtonNoTitle)
     * [SegmentedControl](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-SegmentedControl)
     * [TableView](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-TableView)
+    * [TextField](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-TextField)
  
 
 ## Other Resources
