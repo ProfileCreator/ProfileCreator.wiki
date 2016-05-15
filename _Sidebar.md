@@ -5,7 +5,8 @@
 * [Manifest Reference](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference)
 * [Manifest Linting](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Linting)
 
-### Manifest Content Keys
+### Manifest
+* [Manifest Root](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Root)
 * [Manifest Content](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Content)
  * [General Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-General-Keys)
  * [Payload Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Payload-Keys)
