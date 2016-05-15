@@ -24,6 +24,7 @@
     * [SegmentedControl](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-SegmentedControl)
     * [TableView](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-TableView)
     * [TextField](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-TextField)
+    * [TextFieldCheckbox](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-TextFieldCheckbox)
  
 
 ## Other Resources
