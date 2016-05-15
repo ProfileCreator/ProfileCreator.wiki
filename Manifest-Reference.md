@@ -28,27 +28,6 @@ Below is a list of all available cell types and their additional content keys.
 * [TextView](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#textview)
 
 ---
-#### Checkbox  
-
-Payload Keys:
-
-* [Single Payload CellType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#single-payload-celltype)
-* AvailablePayloadValueTypes: [`Boolean`]
-
-Content Keys:
-
-| Key              | Type    | Req | Description                                                      | 
-|:-----------------|:--------|:----|:-----------------------------------------------------------------|
-| DefaultValue     | Boolean | NO  | String pre-populated in the text field                           |
-| Description      | String  | NO  | Description for the `PayloadKey`                                 |
-| IndentLevel      | Integer | NO  | Set indentation level. Available values `1 - 5`                  |
-| IndentLeft       | Boolean | NO  | If `YES`, indents entire text field to match `CellType` "Left"   |
-| Title            | String  | NO  | Title for the `PayloadKey`. If empty, `PayloadKey` is used       |
-| ValueKeys        | Dict    | NO  | Dict with all keys matching available values*                    |
-
-\* For any checkbox, the only available keys are `True` and `False`. See [Value Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#value-keys) for more info.
-
----
 #### CheckboxNoDescription
 
 Payload Keys:
