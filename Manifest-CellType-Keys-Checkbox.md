@@ -1,9 +1,9 @@
-Payload Keys:
+## Payload Keys
 
 * [Single Payload CellType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#single-payload-celltype)
 * AvailablePayloadValueTypes: [`Boolean`]
 
-Content Keys:
+## Content Keys
 
 | Key              | Type    | Req | Description                                                      | 
 |:-----------------|:--------|:----|:-----------------------------------------------------------------|
