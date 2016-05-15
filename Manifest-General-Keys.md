@@ -7,4 +7,4 @@ The following keys are available to all `ManifestContent` dictionaries:
 | CellType           | String | YES | See [CellType Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#celltype-keys)* |
 | ToolTipDescription | String | NO  | Additional description of the manifest content dictionary |
 
-* Depending on the value of `CellType`, additional keys and requirement become available. Please see that specific [CellType Key](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#celltype-keys) for more information.
+\* Depending on the value of `CellType`, additional keys and requirement become available. Please see that specific [CellType Key](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#celltype-keys) for more information.
