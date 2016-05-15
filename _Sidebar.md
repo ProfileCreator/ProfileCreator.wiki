@@ -19,6 +19,7 @@
     * [DatePickerNoTitle](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-DatePickerNoTitle)
     * [File](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-File)
     * [PopUpButton](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-PopUpButton)
+    * [PopUpButtonLeft](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-PopUpButtonLeft)
  
 
 ## Other Resources
