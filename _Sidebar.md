@@ -11,7 +11,7 @@
 * [Manifest Content](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Content)
  * [General Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-General-Keys)
  * [Payload Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Payload-Keys)
- * [CellView Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellView-Keys)
+ * [CellType Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys)
  * [Availability](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Availability)
 
 ## Other Resources
