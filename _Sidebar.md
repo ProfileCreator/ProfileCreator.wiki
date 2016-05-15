@@ -14,7 +14,8 @@
  * [Payload Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Payload-Keys)
  * [CellType Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys)
     * [Checkbox](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-Checkbox)
-    * [CheckboxNoDescription](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-CheckboxNoDescription)
+    * [CheckboxNoDescription](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-CheckboxNoDescription)DatePicker
+    * [DatePicker](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-DatePicker)
  
 
 ## Other Resources
