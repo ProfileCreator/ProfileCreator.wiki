@@ -6,6 +6,7 @@
 * [Manifest Linting](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Linting)
 
 ### Manifest
+* [Manifest](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest)
 * [Manifest Root](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Root)
 * [Manifest Content](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Content)
  * [General Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-General-Keys)
