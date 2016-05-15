@@ -1,5 +1,3 @@
-# Availability
-
 `Availability` is a special key that may be used in any dictionary inside the manifest. Each dictionary in the array describes additional information, or an "override" to the manifest key and value it's targeting.
 
 The `Availability` array has to be added to the same dictionary as the key it's overriding.
