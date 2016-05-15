@@ -13,8 +13,8 @@
  * [General Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-General-Keys)
  * [Payload Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Payload-Keys)
  * [CellType Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys)
-   * [Checkbox](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-Checkbox)
-   * [CheckboxNoDescription](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-CheckboxNoDescription)
+    * [Checkbox](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-Checkbox)
+    * [CheckboxNoDescription](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-CheckboxNoDescription)
  
 
 ## Other Resources
