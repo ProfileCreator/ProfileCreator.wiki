@@ -3,7 +3,7 @@ The following keys are available to all `ManifestContent` dictionaries:
 | Key                | Type   | Req | Description |
 |:-------------------|:-------|:----|:------------|
 | Availability       | Array  | NO  | See [Availability](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#availability) |
-| Identifier         | String | YES | A globally unique identifier within the manifest. Using a UUID is suggested. |
+| Identifier         | String | YES | A globally unique identifier within the manifest |
 | CellType           | String | YES | See [CellType Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#celltype-keys) for available cell types and keys |
 | ToolTipDescription | String | NO  | Additional description of the manifest content dictionary |
 
