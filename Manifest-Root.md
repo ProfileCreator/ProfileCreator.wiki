@@ -1,4 +1,3 @@
-# Manifest Root
 The manifest is defined at the root level of the property list by setting a `Title` and a (unique) `Domain` to uniquely identify the manifest. 
 
 It also requires a `ManifestContent` array to describe what payload types and keys are available to include in a profile.
