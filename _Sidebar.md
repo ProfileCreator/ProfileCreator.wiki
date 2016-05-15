@@ -9,10 +9,11 @@
 * [Manifest](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest)
 * [Manifest Root](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Root)
 * [Manifest Content](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Content)
+ * [Availability](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Availability)
  * [General Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-General-Keys)
  * [Payload Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Payload-Keys)
  * [CellType Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys)
- * [Availability](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Availability)
+ 
 
 ## Other Resources
 * [Documentation](https://github.com/ProfileCreator/ProfileCreator/wiki/Profile-Documentation)
