@@ -25,6 +25,7 @@
     * [TableView](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-TableView)
     * [TextField](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-TextField)
     * [TextFieldCheckbox](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-TextFieldCheckbox)
+    * [TextFieldDaysHoursNoTitle](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-TextFieldDaysHoursNoTitle)
  
 
 ## Other Resources
