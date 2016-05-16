@@ -136,7 +136,7 @@ If an entire manifest or a key inside the manifest isn't available in all operat
 </array>
 ```
 
-#### Change the value of a key depending on the selection in another cell view.
+#### Change the value of a key depending on the selection of another UI element.
 
 If a selection in aother cell view should determine the value of a key in the current cell view, then you need to add an availability dict in the manifest content dict where the value changes:
 
