@@ -1,0 +1,129 @@
+The `ValueKeys` key is used in the [selection](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#selection) type manifest dictionary (whose name contain: `Checkbox`, `PopUpButton` or `SegmentedControl`).
+
+It holds the sub-keys that will be shown depending on the current selection in the UI.
+
+### Value Keys Structure
+
+`ValueKeys` is a dictionary that should contain one key for each of the available strings in the `AvailableValues` array.
+
+(For `Checkbox` dictionaries, there is no 'AvailableValues' key present. The only available keys in the `ValueKeys` dictionary is `True` and `False` corresponding to the checkbox button's state).
+
+### Value Keys Example
+
+This is the `ValueKeys` dict in the `EmailAccountType` content dict from the [Email](https://github.com/ProfileCreator/ProfileCreator/blob/master/ProfileCreator/Supporting%20Files/ProfileManifests/Apple/com.apple.mail.managed.plist) manifest
+
+It's a PopUpButton with two available selections: `POP` and `IMAP`
+
+``` xml
+<key>ValueKeys</key>
+<dict>
+    <key>POP</key>
+    <array>
+        <dict>
+            <key>PayloadValue</key>
+            <string>EmailTypePOP</string>
+        </dict>
+    </array>
+    <key>IMAP</key>
+    <array>
+        <dict>
+            <key>PayloadValue</key>
+            <string>EmailTypeIMAP</string>
+        </dict>
+        <dict>
+            <key>Identifier</key>
+            <string>C85C6D52-CDB8-4A02-AC72-FD6070E636A4</string>
+            <key>Optional</key>
+            <true/>
+            <key>PayloadType</key>
+            <string>com.apple.mail.managed</string>
+            <key>PayloadKey</key>
+            <string>IncomingMailServerIMAPPathPrefix</string>
+            <key>Description</key>
+            <string>Path Prefix</string>
+            <key>CellType</key>
+            <string>TextFieldNoTitle</string>
+            <key>ToolTipDescription</key>
+            <string>CHANGEME</string>
+        </dict>
+    </array>
+</dict>
+```
+
+## Value Keys Shared
+
+The `ValueKeysShared` is a dictionary of manifest content dictionaries that can be referenced by multiple selections in the `ValueKeys` dictionary.
+
+The most common use case is when multiple options use the same sub-key(s).
+
+### Value Keys Shared Structure
+
+The `ValueKeysShared` dictionary is populated by one or more manifest content dictionaries and the key used is optional but needs to be unique.
+
+The key used for a dictionary inside `ValueKeysShared` can be referenced inside a 
+
+### Value Keys Shared Example
+
+This is part of the `ValueKeys` and `ValueKeysShared` dicts in the `IncomingMailServerAuthentication` content dict from the [Email](https://github.com/ProfileCreator/ProfileCreator/blob/master/ProfileCreator/Supporting%20Files/ProfileManifests/Apple/com.apple.mail.managed.plist) manifest
+
+It's a PopUpButton with multiple selections, but only: `None`, `Password` and `MD5 Challenge-Response` is included below.
+
+``` xml
+<key>ValueKeys</key>
+<dict>
+    <key>None</key>
+    <array>
+        <dict>
+            <key>PayloadValue</key>
+            <string>EmailAuthNone</string>
+        </dict>
+    </array>
+    <key>Password</key>
+    <array>
+        <dict>
+            <key>PayloadValue</key>
+            <string>EmailAuthPassword</string>
+        </dict>
+        
+        <!-- This dict defines that the shared manifest content dict 'Password' should be inserted here -->
+        <dict>
+            <key>SharedKey</key>
+            <string>Password</string>
+        </dict>
+    </array>
+    <key>MD5 Challenge-Response</key>
+    <array>
+        <dict>
+            <key>PayloadValue</key>
+            <string>EmailAuthCRAMMD5</string>
+        </dict>
+        
+        <!-- This dict defines that the shared manifest content dict 'Password' should be inserted here -->
+        <dict>
+            <key>SharedKey</key>
+            <string>Password</string>
+        </dict>
+    </array>
+    ...
+</dict>
+<key>ValueKeysShared</key>
+<dict>
+    <key>Password</key>
+    <dict>
+        <key>Identifier</key>
+        <string>4C899047-9418-4B96-ACBE-4A562D27BD40</string>
+        <key>Title</key>
+        <string>Password</string>
+        <key>PayloadType</key>
+        <string>com.apple.mail.managed</string>
+        <key>PayloadKey</key>
+        <string>IncomingPassword</string>
+        <key>Description</key>
+        <string>The password for the incoming mail server</string>
+        <key>CellType</key>
+        <string>TextField</string>
+        <key>ToolTipDescription</key>
+        <string>Password for the Incoming Mail Server</string>
+    </dict>
+</dict>
+```
