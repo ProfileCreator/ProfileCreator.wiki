@@ -27,6 +27,7 @@
     * [TextFieldCheckbox](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-TextFieldCheckbox)
     * [TextFieldDaysHoursNoTitle](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-TextFieldDaysHoursNoTitle)
     * [TextFieldHostPort](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-TextFieldHostPort)
+    * [TextFieldHostPortCheckbox](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-TextFieldHostPortCheckbox)
  
 
 ## Other Resources
