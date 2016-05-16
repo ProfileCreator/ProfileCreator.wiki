@@ -1,14 +1,3 @@
-#### TextView
-
-Key `PayloadValueType`: *Ignored* ( defaults to `String` )
-
-| Key              | Type    | Req | Description                                                |
-|:-----------------|:--------|:----|:-----------------------------------------------------------|
-| DefaultValue     | String  | NO  | String pre-populated in the text field                     |
-| Description      | String  | NO  | Description for the `PayloadKey`                           |
-| PlaceholderValue | String  | NO  | String shown if nothing is entered in the text field       |
-| Title            | String  | NO  | Title for the `PayloadKey`. If empty, `PayloadKey` is used |
-
 # Value Keys
 
 The `ValueKeys` key is used in the [selection](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#selection) type manifest dictionary (whose name contain: `Checkbox`, `PopUpButton` or `SegmentedControl`).
