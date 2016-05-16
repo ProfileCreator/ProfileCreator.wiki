@@ -29,6 +29,7 @@
     * [TextFieldHostPort](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-TextFieldHostPort)
     * [TextFieldHostPortCheckbox](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-TextFieldHostPortCheckbox)
     * [TextFieldNoTitle](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-TextFieldNoTitle)
+    * [TextFieldNumber](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-TextFieldNumber)
  
 
 ## Other Resources
