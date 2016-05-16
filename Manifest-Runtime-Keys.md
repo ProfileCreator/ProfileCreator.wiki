@@ -5,5 +5,5 @@ The following keys might be added to the manifest in memory by the application t
 | Key              | Type    | Description                                                        | 
 |:-----------------|:--------|:-------------------------------------------------------------------|
 | Path             | String  | Local path to the source file                                      |
-| ProfileEditor    | *       | Pointer to a currently open ProfileEditor window                   |
-| ProfileExporter  | *       | Pointer to a currently open ProfileExport window                   |
+| ProfileEditor    | *       | Pointer to a currently open ProfileEditor window instance          |
+| ProfileExporter  | *       | Pointer to a currently open ProfileExport window instance          |
