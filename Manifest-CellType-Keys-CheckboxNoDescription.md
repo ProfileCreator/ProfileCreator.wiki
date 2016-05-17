@@ -8,6 +8,7 @@
 | Key              | Type    | Req | Description                                                      | 
 |:-----------------|:--------|:----|:-----------------------------------------------------------------|
 | DefaultValue     | Boolean | NO  | String pre-populated in the text field                           |
+| Enabled          | Boolean | NO  | Wether the checkbox is enabled in the interface                  |
 | FontWeight       | String  | NO  | Bold                                                             |
 | IndentLevel      | Integer | NO  | Set indentation level. Available values `1 - 5`                  |
 | IndentLeft       | Boolean | NO  | If `YES`, indents entire text field to match `CellType` "Left"   |
