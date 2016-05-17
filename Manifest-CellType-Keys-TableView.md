@@ -13,7 +13,9 @@ A TableView can represents a payload key containing any of the following value t
 
 | Key              | Type    | Req | Description                                                      | 
 |:-----------------|:--------|:----|:-----------------------------------------------------------------|
+| DefaultValues    | Array   | NO  | Defines an array of dicts that will be pre-populated in the TableView |
 | Description      | String  | NO  | Description for the `PayloadKey`                                 |
+| MaxRows          | Number  | NO  | Defines the maximum number of rows allowed                       |
 | TableViewColumns | Array   | YES | Array of table view column dictionaries. See [TableViewColumn Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableviewcolumn-keys) |
 | Title            | String  | NO  | Title for the `PayloadKey`. If empty, `PayloadKey` is used       |
 
