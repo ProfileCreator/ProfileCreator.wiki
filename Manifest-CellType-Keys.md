@@ -3,7 +3,6 @@ Depending on what `CellType` is chosen for a manifest content dictionary, new ke
 Below is a list of all available cell types and their additional content keys.
 
 * [Checkbox](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#checkbox)
-* [CheckboxNoDescription](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#checkboxnodescription)
 * [DatePicker](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#datepicker)
 * [DatePickerNoTitle](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#datepickernotitle)
 * [File](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#file)
