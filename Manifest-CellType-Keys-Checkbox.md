@@ -9,6 +9,7 @@
 |:-----------------|:--------|:----|:-----------------------------------------------------------------|
 | DefaultValue     | Boolean | NO  | String pre-populated in the text field                           |
 | Description      | String  | NO  | Description for the `PayloadKey`                                 |
+| FontWeight       | String  | NO  | Only supported value is `Regular`                                |  
 | IndentLevel      | Integer | NO  | Set indentation level. Available values `1 - 5`                  |
 | IndentLeft       | Boolean | NO  | If `YES`, indents entire text field to match `CellType` "Left"   |
 | Title            | String  | NO  | Title for the `PayloadKey`. If empty, `PayloadKey` is used       |
