@@ -9,7 +9,6 @@ The following keys are available in the root of the manifest:
 |:----------------------|:--------|:----|:-------------------------------|
 | AllowMultiplePayloads | Boolean | NO  | If adding multiple payloads is supported |
 | Availability          | Array   | NO  | See [Availability](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#availability) |
-| CellType              | String  | YES | The only supported value is `Menu` |
 | Domain                | String  | YES | A globally unique reverse-DNS style identifier that identifies the manifest|
 | IconName              | String  | NO  | Name of an image included in the application bundle to use as icon |
 | IconPath              | String  | NO  | Local path to an image to use as icon |
