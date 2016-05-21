@@ -21,7 +21,6 @@ Below is a list of all available cell types and their additional content keys.
 * [TextFieldDaysHoursNoTitle](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#textfielddayshoursnotitle)
 * [TextFieldHostPort](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#textfieldhostport)
 * [TextFieldHostPortCheckbox](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#textfieldhostportcheckbox)
-* [TextFieldNoTitle](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#textfieldnotitle)
 * [TextFieldNumber](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#textfieldnumber)
 * [TextFieldNumberLeft](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#textfieldnumberleft)
 * [TextView](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#textview)
