@@ -17,7 +17,6 @@
     * [File](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-File)
     * [PopUpButton](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-PopUpButton)
     * [PopUpButtonLeft](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-PopUpButtonLeft)
-    * [PopUpButtonNoTitle](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-PopUpButtonNoTitle)
     * [RadioButton](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-RadioButton)
     * [SegmentedControl](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-SegmentedControl)
     * [TableView](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-TableView)
