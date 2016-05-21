@@ -26,7 +26,6 @@
     * [TextFieldDaysHoursNoTitle](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-TextFieldDaysHoursNoTitle)
     * [TextFieldHostPort](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-TextFieldHostPort)
     * [TextFieldHostPortCheckbox](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-TextFieldHostPortCheckbox)
-    * [TextFieldNoTitle](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-TextFieldNoTitle)
     * [TextFieldNumber](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-TextFieldNumber)
     * [TextFieldNumberLeft](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-TextFieldNumberLeft)
     * [TextView](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-TextView)
