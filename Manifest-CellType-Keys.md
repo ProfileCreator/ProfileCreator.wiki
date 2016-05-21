@@ -8,7 +8,6 @@ Below is a list of all available cell types and their additional content keys.
 * [File](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#file)
 * [PopUpButton](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#popupbutton)
 * [PopUpButtonLeft](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#popupbuttonleft)
-* [PopUpButtonNoTitle](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#popupbuttonnotitle)
 * [RadioButton](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#radiobutton)
 * [SegmentedControl](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#segmentedcontrol)
 * [TableView](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableview)
