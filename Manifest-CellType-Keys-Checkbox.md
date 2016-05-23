@@ -12,6 +12,7 @@
 | FontWeight       | String  | NO  | Only supported value is `Regular`                                |  
 | IndentLevel      | Integer | NO  | Set indentation level. Available values `1 - 5`                  |
 | IndentLeft       | Boolean | NO  | If `YES`, indents entire text field to match `CellType` "Left"   |
+| InverseBoolean   | Boolean | NO  | If `YES`, inverse the checkbox value in the exported profile (i.e a checked checkbox will output as `False`). Only available to 'Boolean' payload types. |
 | Title            | String  | NO  | Title for the `PayloadKey`. If empty, `PayloadKey` is used       |
 | ValueKeys        | Dict    | NO  | Dict with all keys matching available values*                    |
 
