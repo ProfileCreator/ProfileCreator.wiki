@@ -10,6 +10,7 @@ A [CellType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Refe
 | Optional         | Boolean | NO   | If `YES`, excludes payload from profile if value is empty |
 | PayloadKey       | String  | YES  | Key for payload in profile |
 | PayloadKeyPath   | String  | NO*  | Hierarchy this key is at the end of |
+| PayloadScope     | String  | NO   | What scope this payload key is allowed in |
 | PayloadType      | String  | YES  | What payload type this key is a member of |
 | PayloadValueType | String  | NO** | Determines what xml value type the payload value should be saved as in the profile |
 | Required         | Boolean | NO   | If `YES`, cannot be excluded and requires a (correct) value |
