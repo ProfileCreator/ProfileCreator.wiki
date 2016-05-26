@@ -61,7 +61,7 @@ If this key is set to `Regular`, the title will use the regular font weight for 
 
 ### IndentLevel
 
-Indentation can be used to visually group settings together.
+Indentation can be used to visually group settings together and create a hierarchy.
 
 `IndentLevel` key is set with an Integer to define at what indentation level the current cell should use.
 
