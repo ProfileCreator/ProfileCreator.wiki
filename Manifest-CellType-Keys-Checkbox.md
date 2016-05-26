@@ -61,6 +61,14 @@ If this key is set to `Regular`, the title will use the regular font weight for 
 
 ### IndentLevel
 
+Indentation can be used to visually group settings together.
+
+`IndentLevel` key is set with an Integer to define at what indentation level the current cell should use.
+
+This is an example of checkboxes at three different indentation levels:
+
+![CheckboxIndentLevel](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellVIews/Checkbox/CheckboxIndentLevel.png)
+
 ### IndentLeft
 
 ### InverseBoolean
