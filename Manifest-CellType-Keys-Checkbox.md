@@ -7,6 +7,7 @@
 
 | Key              | Type    | Req | Description                                                      | 
 |:-----------------|:--------|:----|:-----------------------------------------------------------------|
+| AlignRight       | Boolean | NO  | If `YES`, aligns checkbox and text from right instead of left    |
 | DefaultValue     | Boolean | NO  | String pre-populated in the text field                           |
 | Description      | String  | NO  | Description for the `PayloadKey`                                 |
 | FontWeight       | String  | NO  | Only supported value is `Regular`                                |  
