@@ -11,7 +11,7 @@
 | [AlignRight](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-Checkbox#alignright)       | Boolean | NO  | If `YES`, aligns checkbox from right instead of left             |
 | [DefaultValue](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-Checkbox#defaultvalue)     | Boolean | NO  | Default state of the checkbox                                    |
 | [Description](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-Checkbox#description)      | String  | NO  | Description for the `PayloadKey`                                 |
-| FontWeight       | String  | NO  | Only supported value is `Regular`                                |  
+| [FontWeight](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-Checkbox#fontweight)       | String  | NO  | Only supported value is `Regular`                                |  
 | IndentLevel      | Integer | NO  | Set indentation level. Available values `1 - 5`                  |
 | IndentLeft       | Boolean | NO  | If `YES`, indents entire text field to match `CellType` "Left"   |
 | InverseBoolean   | Boolean | NO  | If `YES`, inverse the checkbox value in the exported profile (i.e a checked checkbox will output as `False`). Only available to `Boolean` payload types. |
@@ -34,7 +34,9 @@ If the `AlignRight` key is set to `YES`, the checkbox will be located to the rig
 
 ### DefaultValue
 
-By default, the default checkbox state will be `False`. Set this key to `YES` to change the default state.
+By default, the default checkbox state will be `False`. 
+
+Set this key to `YES` to change the default state.
 
 ### Description
 
