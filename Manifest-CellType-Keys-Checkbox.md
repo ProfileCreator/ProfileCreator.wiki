@@ -1,7 +1,8 @@
 ## Payload Keys
 
 * [Single Payload CellType](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#single-payload-celltype)
-* AvailablePayloadValueTypes: [`Boolean`]
+* AvailablePayloadValueTypes:
+ * **Boolean**
 
 ## Content Keys
 
@@ -18,3 +19,13 @@
 | ValueKeys        | Dict    | NO  | Dict with all keys matching available values*                    |
 
 \* For any checkbox, the only available keys are `True` and `False`. See [Value Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#value-keys) for more info.
+
+## Content Keys Information
+
+### AlignRight
+
+By default, the checkbox will be located to the left of the title text and the indentation :
+
+![AlignLeft](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellVIews/Checkbox/CheckboxAlignLeft.png)
+
+If `AlignRight` key is included and set to `YES`, the checkbox will be moved to the left of the title text. And the alignment (from
