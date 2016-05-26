@@ -24,8 +24,10 @@
 
 ### AlignRight
 
-By default, the checkbox will be located to the left of the title text and the indentation :
+By default, the checkbox will be located to the left of the title text:
 
 ![AlignLeft](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellVIews/Checkbox/CheckboxAlignLeft.png)
 
-If `AlignRight` key is included and set to `YES`, the checkbox will be moved to the left of the title text. And the alignment (from
+If `AlignRight` key is set to `YES`, the checkbox will be moved to the left of the title text:
+
+![AlignRight](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellVIews/Checkbox/CheckboxAlignRight.png)
