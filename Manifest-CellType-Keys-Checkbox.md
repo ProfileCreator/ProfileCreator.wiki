@@ -38,9 +38,24 @@ By default, the default checkbox state will be `False`. Set this key to `YES` to
 
 ### Description
 
+If this key is included and not empty, a description label will be added below the checkbox:
+
+![CheckboxDescription](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellVIews/Checkbox/CheckboxDescription.png)
+
+This is a checkbox without a description:
+
+![CheckboxNoDescription](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellVIews/Checkbox/CheckboxNoDescription.png)
 
 
 ### FontWeight
+
+By default, the font weight of the checkbox is **Bold**:
+
+![FontWeightBold](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellVIews/Checkbox/CheckboxNoDescription.png)
+
+If this key is set to `Regular`, the title will use the regular font weight for the system font:
+
+![FontWeightRegular](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellVIews/Checkbox/CheckboxFontWeightRegular.png)
 
 ### IndentLevel
 
