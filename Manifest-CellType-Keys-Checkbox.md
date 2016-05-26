@@ -8,7 +8,7 @@
 | Key              | Type    | Req | Description                                                      | 
 |:-----------------|:--------|:----|:-----------------------------------------------------------------|
 | AlignRight       | Boolean | NO  | If `YES`, aligns checkbox and text from right instead of left    |
-| DefaultValue     | Boolean | NO  | String pre-populated in the text field                           |
+| DefaultValue     | Boolean | NO  | Default state of the checkbox                                    |
 | Description      | String  | NO  | Description for the `PayloadKey`                                 |
 | FontWeight       | String  | NO  | Only supported value is `Regular`                                |  
 | IndentLevel      | Integer | NO  | Set indentation level. Available values `1 - 5`                  |
