@@ -34,7 +34,7 @@ If the `AlignRight` key is set to `YES`, the checkbox will be located to the rig
 
 ### DefaultValue
 
-By default, the default checkbox state will be `False`. 
+By default, the checkbox state will be `False`. 
 
 Set this key to `YES` to change the default state.
 
@@ -51,7 +51,7 @@ This is a checkbox without a description:
 
 ### FontWeight
 
-By default, the font weight of the checkbox is **Bold**:
+By default, the font weight of the checkbox is **bold**:
 
 ![FontWeightBold](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellVIews/Checkbox/CheckboxNoDescription.png)
 
