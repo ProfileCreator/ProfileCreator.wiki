@@ -1,4 +1,4 @@
-The following keys are available to all `ManifestContent` dictionaries: 
+The following keys are available to **all** manifest content dictionaries: 
 
 | Key                | Type   | Req | Description |
 |:-------------------|:-------|:----|:------------|
