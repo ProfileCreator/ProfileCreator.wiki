@@ -9,7 +9,7 @@
 | Key              | Type    | Req | Description                                                      | 
 |:-----------------|:--------|:----|:-----------------------------------------------------------------|
 | [AlignRight](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-Checkbox#alignright)       | Boolean | NO  | If `YES`, aligns checkbox from right instead of left             |
-| DefaultValue     | Boolean | NO  | Default state of the checkbox                                    |
+| [DefaultValue](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-Checkbox#defaultvalue)     | Boolean | NO  | Default state of the checkbox                                    |
 | Description      | String  | NO  | Description for the `PayloadKey`                                 |
 | FontWeight       | String  | NO  | Only supported value is `Regular`                                |  
 | IndentLevel      | Integer | NO  | Set indentation level. Available values `1 - 5`                  |
@@ -31,3 +31,7 @@ By default, the checkbox will be located to the left of the title text:
 If the `AlignRight` key is set to `YES`, the checkbox will be located to the right of the title text:
 
 ![AlignRight](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellVIews/Checkbox/CheckboxAlignRight.png)
+
+### DefaultValue
+
+By default, the checkbox state will be `False`. Set this key to `YES` to change the default state of the checkbox.
