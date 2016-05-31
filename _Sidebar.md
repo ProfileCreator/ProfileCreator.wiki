@@ -25,7 +25,6 @@
     * [TextFieldHostPort](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-TextFieldHostPort)
     * [TextFieldHostPortCheckbox](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-TextFieldHostPortCheckbox)
     * [TextFieldNumber](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-TextFieldNumber)
-    * [TextFieldNumberLeft](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-TextFieldNumberLeft)
     * [TextView](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-TextView)
 * [Manifest Linting](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Linting)
 
