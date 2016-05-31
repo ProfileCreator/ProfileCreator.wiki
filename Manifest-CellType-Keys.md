@@ -7,7 +7,6 @@ Below is a list of all available cell types and their additional content keys.
 * [DatePickerNoTitle](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#datepickernotitle)
 * [File](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#file)
 * [PopUpButton](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#popupbutton)
-* [PopUpButtonLeft](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#popupbuttonleft)
 * [RadioButton](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#radiobutton)
 * [SegmentedControl](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#segmentedcontrol)
 * [TableView](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#tableview)
@@ -21,5 +20,4 @@ Below is a list of all available cell types and their additional content keys.
 * [TextFieldHostPort](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#textfieldhostport)
 * [TextFieldHostPortCheckbox](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#textfieldhostportcheckbox)
 * [TextFieldNumber](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#textfieldnumber)
-* [TextFieldNumberLeft](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#textfieldnumberleft)
 * [TextView](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#textview)
