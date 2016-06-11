@@ -1,4 +1,4 @@
-A manifest is a property list file that contains payload key/value pairs for one or more payloads.
+A manifest is a property list file that contains key/value pairs for one or more payloads.
 
 The manifest also require keys that describe how the payload settings should be presented to and edited by the user. It may also include restrictions, descriptions, default values etc.
 
