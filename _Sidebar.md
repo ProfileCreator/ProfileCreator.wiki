@@ -13,7 +13,6 @@
  * [CellType Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys)
     * [Checkbox](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-Checkbox)
     * [DatePicker](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-DatePicker)
-    * [DatePickerNoTitle](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-DatePickerNoTitle)
     * [File](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-File)
     * [PopUpButton](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-PopUpButton)
     * [RadioButton](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-RadioButton)
