@@ -4,7 +4,6 @@ Below is a list of all available cell types and their additional content keys.
 
 * [Checkbox](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-Checkbox)
 * [DatePicker](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-DatePicker)
-* [DatePickerNoTitle](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#datepickernotitle)
 * [File](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#file)
 * [PopUpButton](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#popupbutton)
 * [RadioButton](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#radiobutton)
