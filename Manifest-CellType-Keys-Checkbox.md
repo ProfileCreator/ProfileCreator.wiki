@@ -26,6 +26,8 @@
 
 If `AlignRight` is set to `YES`, the checkbox will be located to the right of the title text:
 
+![AlignRight](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellVIews/Checkbox/CheckboxAlignRight.png)
+
 ### DefaultValue
 
 The default state of a Checkbox is off (`False`).
