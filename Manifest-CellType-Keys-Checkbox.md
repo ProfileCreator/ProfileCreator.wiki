@@ -12,11 +12,11 @@
 | [DefaultValue](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-Checkbox#defaultvalue)     | Boolean | NO  | Default state of the checkbox |
 | [Description](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-Checkbox#description)      | String  | NO  | Description for the `PayloadKey` |
 | [FontWeight](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-Checkbox#fontweight)       | String  | NO  | Only supported value is `Regular` |  
-| IndentLevel      | Integer | NO  | Set indentation level. |
-| IndentLeft       | Boolean | NO  | If `YES`, indents entire text field to match `CellType` "Left" |
-| InverseBoolean   | Boolean | NO  | If `YES`, inverse the checkbox value in the exported profile (i.e a checked checkbox will output as `False`). |
-| Title            | String  | NO  | Title for the `PayloadKey`. If empty, `PayloadKey` is used |
-| ValueKeys        | Dict    | NO  | Dict with all keys matching available values* |
+| [IndentLevel](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-Checkbox#indentlevel)      | Integer | NO  | Set indentation level. |
+| [IndentLeft](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-Checkbox#indentleft)       | Boolean | NO  | If `YES`, indents entire text field to match `CellType` "Left" |
+| [InverseBoolean](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-Checkbox#inverseboolean)   | Boolean | NO  | If `YES`, inverse the checkbox value in the exported profile. |
+| [Title](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-Checkbox#title)            | String  | NO  | Title for the `PayloadKey`. If empty, `PayloadKey` is used |
+| [ValueKeys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-Checkbox#valuekeys)        | Dict    | NO  | Dict with all keys matching available values* |
 
 \* For any checkbox, the only available keys are `True` and `False`. See [Value Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#value-keys) for more info.
 
@@ -66,4 +66,3 @@ If `InverseBoolean` is set to `YES`, the value written to the profile will be th
 Set `Title` to the desired title to be shown in the UI.
 
 ### ValueKeys
-
