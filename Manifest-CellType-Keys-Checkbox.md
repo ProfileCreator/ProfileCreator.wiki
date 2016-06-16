@@ -24,55 +24,46 @@
 
 ### AlignRight
 
-By default, the checkbox will be located to the left of the title text:
-
-![AlignLeft](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellVIews/Checkbox/CheckboxAlignLeft.png)
-
-If the `AlignRight` key is set to `YES`, the checkbox will be located to the right of the title text:
-
-![AlignRight](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellVIews/Checkbox/CheckboxAlignRight.png)
+If `AlignRight` is set to `YES`, the checkbox will be located to the right of the title text:
 
 ### DefaultValue
 
-By default, the checkbox state will be `False`. 
+The default state of a Checkbox is off (`False`).
 
-Set this key to `YES` to change the default state.
+If `DefaultValue` is set to `YES`, the default will be state will be on (`True`).
 
 ### Description
 
-If this key is included and not empty, a description label will be added below the checkbox:
-
-![CheckboxDescription](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellVIews/Checkbox/CheckboxDescription.png)
-
-This is a checkbox without a description:
-
-![CheckboxNoDescription](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellVIews/Checkbox/CheckboxNoDescription.png)
-
+If this key is included and not empty, a description label will be added below the checkbox.
 
 ### FontWeight
 
-By default, the font weight of the checkbox is **bold**:
+The default title font weight is **bold**:
 
-![FontWeightBold](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellVIews/Checkbox/CheckboxNoDescription.png)
+Set this key to any of the available font weights below to change the title font weight:
 
-If this key is set to `Regular`, the title will use the regular font weight for the system font:
-
-![FontWeightRegular](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellVIews/Checkbox/CheckboxFontWeightRegular.png)
+Available Font Weights:
+ * Regular
 
 ### IndentLevel
 
-Indentation can be used to visually group settings together and create a hierarchy.
+Indentation can be used to visually group settings and create a hierarchy.
 
-`IndentLevel` key is set with an Integer to define at what indentation level the current cell should use.
-
-This is an example of checkboxes at three different indentation levels:
-
-![CheckboxIndentLevel](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellVIews/Checkbox/CheckboxIndentLevel.png)
+Set `IndentLevel` to the desired indentation value.
 
 ### IndentLeft
 
+**This special key might be removed.**
+
+Set `IndentLeft` to indent the cell to an application predefined value.
+
 ### InverseBoolean
+
+If `InverseBoolean` is set to `YES`, the value written to the profile will be the opposite of the checkbox state.
 
 ### Title
 
+Set `Title` to the desired title to be shown in the UI.
+
 ### ValueKeys
+
