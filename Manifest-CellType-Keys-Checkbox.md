@@ -18,9 +18,9 @@
 | [Title](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-Checkbox#title)            | String  | NO  | Title for the `PayloadKey`. |
 | [ValueKeys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-Checkbox#valuekeys)        | Dict    | NO  | Dict with all keys matching available values* |
 
-\* For any checkbox, the only available keys are `True` and `False`. See [Value Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#value-keys) for more info.
+\* Available keys are literal: `True` and: `False`. See [Value Keys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#value-keys) for more info.
 
-## Content Keys Information
+## Content Key Information
 
 ### AlignRight
 
