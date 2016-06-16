@@ -26,17 +26,21 @@
 
 If `AlignRight` is set to `YES`, the checkbox will be located to the right of the title text:
 
-![AlignRight](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellVIews/Checkbox/CheckboxAlignRight.png)
+![CheckboxAlignRight](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellVIews/Checkbox/CheckboxAlignRight.png)
 
 ### DefaultValue
 
 The default state of a Checkbox is off (`False`).
 
-If `DefaultValue` is set to `YES`, the default will be state will be on (`True`).
+If `DefaultValue` is set to `YES`, the default will be state will be on (`True`):
+
+![CheckboxDefaultValue](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellVIews/Checkbox/CheckboxDefaultValueYES.png)
 
 ### Description
 
-If this key is included and not empty, a description label will be added below the checkbox.
+If this key is included and not empty, a description label will be added below the checkbox:
+
+![CheckboxDescription](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellVIews/Checkbox/CheckboxDescription.png)
 
 ### FontWeight
 
@@ -46,18 +50,23 @@ Set this key to any of the available font weights below to change the title font
 
 Available Font Weights:
  * Regular
+![FontWeightRegular](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellVIews/Checkbox/CheckboxFontWeightRegular.png)
 
 ### IndentLevel
 
 Indentation can be used to visually group settings and create a hierarchy.
 
-Set `IndentLevel` to the desired indentation value.
+Set `IndentLevel` to the desired indentation value:
+
+![CheckboxIndentLevel](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellVIews/Checkbox/CheckboxIndentLevel.png)
 
 ### IndentLeft
 
 **This special key might be removed.**
 
 Set `IndentLeft` to indent the cell to an application predefined value.
+
+![CheckboxIndentLeft](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellVIews/Checkbox/CheckboxIndentLeft.png)
 
 ### InverseBoolean
 
