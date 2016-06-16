@@ -26,7 +26,7 @@
 
 If `AlignRight` is set to `YES`, the checkbox will be located to the right of the title text:
 
-![CheckboxAlignRight](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellVIews/Checkbox/CheckboxAlignRight.png)
+![CheckboxAlignRight](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/Checkbox/CheckboxAlignRight.png)
 
 ### DefaultValue
 
@@ -34,13 +34,13 @@ The default state of a checkbox is off (`False`).
 
 If `DefaultValue` is set to `YES`, the default state will be on (`True`):
 
-![CheckboxDefaultValue](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellVIews/Checkbox/CheckboxDefaultValueYES.png)
+![CheckboxDefaultValue](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/Checkbox/CheckboxDefaultValueYES.png)
 
 ### Description
 
 If this key is included and not empty, a description label will be added below the checkbox:
 
-![CheckboxDescription](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellVIews/Checkbox/CheckboxDescription.png)
+![CheckboxDescription](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/Checkbox/CheckboxDescription.png)
 
 ### FontWeight
 
@@ -51,7 +51,7 @@ Set this key to any of the available font weights below to change the title font
 Available Font Weights:  
  * Regular
 
-![FontWeightRegular](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellVIews/Checkbox/CheckboxFontWeightRegular.png)
+![FontWeightRegular](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/Checkbox/CheckboxFontWeightRegular.png)
 
 ### IndentLevel
 
@@ -59,7 +59,7 @@ Indentation can be used to visually group settings and create a hierarchy.
 
 Set `IndentLevel` to the desired indentation value:
 
-![CheckboxIndentLevel](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellVIews/Checkbox/CheckboxIndentLevel.png)
+![CheckboxIndentLevel](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/Checkbox/CheckboxIndentLevel.png)
 
 ### IndentLeft
 
@@ -67,7 +67,7 @@ Set `IndentLevel` to the desired indentation value:
 
 Set `IndentLeft` to indent the cell to an application predefined value.
 
-![CheckboxIndentLeft](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellVIews/Checkbox/CheckboxIndentLeft.png)
+![CheckboxIndentLeft](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/Checkbox/CheckboxIndentLeft.png)
 
 ### InverseBoolean
 
