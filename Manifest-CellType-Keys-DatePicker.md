@@ -108,7 +108,7 @@ Set `IndentLeft` to indent the cell to an application predefined value.
 
 ### MinValueOffsetDays
 
-Set `MinValueOffsetDays` to force the earliest date/time selectable by offset from current date/time in days.
+Set `MinValueOffsetDays` to force the earliest date/time selectable to the offset from current date/time in specified days:
 
 ![DatePickerOffsetDays](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/DatePicker/DatePickerMinValueOffsetDays.png)
 
@@ -121,7 +121,7 @@ This key can be combined with the other offsets.
 
 ### MinValueOffsetHours
 
-Set `MinValueOffsetHours` to force the earliest date/time selectable by offset from current date/time in hours.
+Set `MinValueOffsetHours` to force the earliest date/time selectable to the offset from current date/time in specified hours:
 
 ![DatePickerOffsetHours](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/DatePicker/DatePickerMinValueOffsetHours.png)
 
@@ -134,7 +134,7 @@ This key can be combined with the other offsets.
 
 ### MinValueOffsetMinutes
 
-Set `MinValueOffsetMinutes` to force the earliest date/time selectable by offset from current date/time in minutes.
+Set `MinValueOffsetMinutes` to force the earliest date/time selectable to the offset from current date/time in specified minutes:
 
 ![DatePickerOffsetMinutes](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/DatePicker/DatePickerMinValueOffsetMinutes.png)
 
