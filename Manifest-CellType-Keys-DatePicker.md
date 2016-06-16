@@ -37,9 +37,11 @@ If `AlignRight` is set to `YES`, the ui elements will be aligned right instead o
 
 ### AlignTitle
 
-*Note: This key requires `Title` to be present and not empty, else it will be ignored*
+*Note: This key requires `Title` to be present and not empty, else it will be ignored*.
 
-Use `AlignTitle` to align the date picker with the title's first baseline by setting one of the available values:
+Use `AlignTitle` to align the date picker with the title's first baseline.
+
+Available Values:
 
  * Right
 
