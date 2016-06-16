@@ -114,7 +114,7 @@ Set `IndentLeft` to indent the cell to an application predefined value.
 
 ### ShowDate
 
-If `ShowDate` is set to `NO`, and `ShowTime` is set to `YES` the date picker only allows time selection:
+If `ShowDate` is set to `NO` and `ShowTime` is set to `YES` the date picker only shows time selection:
 
 ![DatePickerShowTime](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/DatePicker/DatePickerShowTimeNoDate.png)
 
@@ -147,7 +147,7 @@ If `ShowTime` is set to `YES`, the date picker will be expanded to allow setting
 <true/>
 ```
 
-If `ShowDate` is set to `NO`, the date picker only allows time selection:
+If `ShowTime` is set to `YES` and `ShowDate` is set to `NO`, the date picker only shows time selection:
 
 ![DatePickerShowTime](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/DatePicker/DatePickerShowTimeNoDate.png)
 
