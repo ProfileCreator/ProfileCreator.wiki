@@ -16,6 +16,7 @@
 | [MinValueOffsetDays](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-DatePicker#minvalueoffsetdays) | Integer | NO  | Set earliest date selectable by offset from `now` in days. Can be combined with other offsets |
 | [MinValueOffsetHours](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-DatePicker#minvalueoffsethours) | Integer | NO  | Set earliest date selectable by offset from `now` in hours. Can be combined with other offsets |
 | [MinValueOffsetMinutes](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-DatePicker#minvalueoffsetminutes) | Integer | NO  | Set earliest date selectable by offset from `now` in minutes. Can be combined with other offsets |
+| [ShowDate](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-DatePicker#showdate) | Boolean | NO  | If `NO`, hides date selection in date picker. |
 | [ShowInterval](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-DatePicker#showinterval) | Boolean | NO  | If `YES`, shows date interval between now and selection in text  |
 | [ShowTime](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-DatePicker#showtime) | Boolean | NO  | If `YES`, shows and allows editing of the hour, minute and seconds |
 | [Title](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-DatePicker#title)                 | String  | NO  | Title for the `PayloadKey`. |
@@ -28,6 +29,11 @@ If `AlignRight` is set to `YES`, the date picker will aligned with the right edg
 
 ![DatePickerAlignRight](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/DatePicker/DatePickerAlignRight.png)
 
+```xml
+<key>AlignRight</key>
+<true/>
+```
+
 ### DefaultValue
 
 The default value of a date picker is the current date.
@@ -36,15 +42,32 @@ Use `DefaultValue` to set a custom default value:
 
 ![DatePickerDefaultValue](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/DatePicker/DatePickerDefaultValue.png)
 
+```xml
+<key>DefaultValue</key>
+<date>1984-01-24T08:00:00Z</date>
+```
+
 ### Description
 
 If this key is included and not empty, a description label will be added below the title:
 
 ![DatePickerDescription](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/DatePicker/DatePickerDescription.png)
 
+```xml
+<key>Title</key>
+<string>DatePickerWithDescription</string>
+<key>Description</key>
+<string>Description</string>
+```
+
 If no `Title` is included, only the description and the date picker is shown:
 
 ![DatePickerDescriptionNoTitle](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/DatePicker/DatePickerDescriptionNoTitle.png)
+
+```xml
+<key>Description</key>
+<string>Description</string>
+```
 
 ### FontWeight
 
@@ -56,6 +79,11 @@ Available Font Weights:
  * Regular
 
 ![FontWeightRegular](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/DatePicker/DatePickerFontWeightRegular.png)
+
+```xml
+<key>FontWeight</key>
+<string>Regular</string>
+```
 
 ### IndentLevel
 
@@ -73,14 +101,70 @@ Set `IndentLeft` to indent the cell to an application predefined value.
 
 ![DatePickerIndentLeft](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/DatePicker/DatePickerIndentLeft.png)
 
+```xml
+<key>IndentLevel</key>
+<integer>2</integer>
+```
+
 ### MinValueOffsetDays
 
 ### MinValueOffsetHours
 
 ### MinValueOffsetMinutes
 
+### ShowDate
+
+If `ShowDate` is set to `NO`, and `ShowTime` is set to `YES` the date picker only allows time selection:
+
+![DatePickerShowTime](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/DatePicker/DatePickerShowTimeNoDate.png)
+
+```xml
+<key>ShowTime</key>
+<true/>
+<key>ShowDate</key>
+<false/>
+```
+
+If both `ShowDate` and `ShowTime` is set to `NO`, the date picker will just show the date input.
+
 ### ShowInterval
+
+If `ShowInterval` is set to `YES`, the time interval from the current date to selection is shown in text beside the date picker.
+
+```xml
+<key>ShowInterval</key>
+<true/>
+```
 
 ### ShowTime
 
+If `ShowTime` is set to `YES`, the date picker will be expanded to allow setting time:
+
+![DatePickerShowTime](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/DatePicker/DatePickerShowTime.png)
+
+```xml
+<key>ShowTime</key>
+<true/>
+```
+
+If `ShowDate` is set to `NO`, the date picker only allows time selection:
+
+![DatePickerShowTime](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/DatePicker/DatePickerShowTimeNoDate.png)
+
+```xml
+<key>ShowTime</key>
+<true/>
+<key>ShowDate</key>
+<false/>
+```
+
+If both `ShowDate` and `ShowTime` is set to `NO`, the date picker will just show the date input.
+
 ### Title
+
+If this key is included and not empty, a title label will be added:
+
+```xml
+<key>Title</key>
+<string>Checkbox</string>
+```
