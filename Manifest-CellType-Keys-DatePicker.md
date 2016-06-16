@@ -93,6 +93,11 @@ Set `IndentLevel` to the desired indentation value:
 
 ![DatePickerIndentLevel](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/DatePicker/DatePickerIndentLevel.png)
 
+```xml
+<key>IndentLevel</key>
+<integer>2</integer>
+```
+
 ### IndentLeft
 
 **This special key might be removed.**
@@ -102,8 +107,8 @@ Set `IndentLeft` to indent the cell to an application predefined value.
 ![DatePickerIndentLeft](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/DatePicker/DatePickerIndentLeft.png)
 
 ```xml
-<key>IndentLevel</key>
-<integer>2</integer>
+<key>IndentLeft</key>
+<true/>
 ```
 
 ### MinValueOffsetDays
