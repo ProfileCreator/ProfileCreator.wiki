@@ -28,6 +28,11 @@ If `AlignRight` is set to `YES`, the checkbox will be located to the right of th
 
 ![CheckboxAlignRight](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/Checkbox/CheckboxAlignRight.png)
 
+```xml
+<key>AlignRight</key>
+<true/>
+```
+
 ### DefaultValue
 
 The default state of a checkbox is off (`False`).
@@ -36,11 +41,21 @@ If `DefaultValue` is set to `YES`, the default state will be on (`True`):
 
 ![CheckboxDefaultValue](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/Checkbox/CheckboxDefaultValueYES.png)
 
+```xml
+<key>DefaultValue</key>
+<true/>
+```
+
 ### Description
 
 If this key is included and not empty, a description label will be added below the checkbox:
 
 ![CheckboxDescription](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/Checkbox/CheckboxDescription.png)
+
+```xml
+<key>Description</key>
+<string>Description</string>
+```
 
 ### FontWeight
 
@@ -53,6 +68,11 @@ Available Font Weights:
 
 ![FontWeightRegular](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/Checkbox/CheckboxFontWeightRegular.png)
 
+```xml
+<key>FontWeight</key>
+<string>Regular</string>
+```
+
 ### IndentLevel
 
 Indentation can be used to visually group settings and create a hierarchy.
@@ -60,6 +80,11 @@ Indentation can be used to visually group settings and create a hierarchy.
 Set `IndentLevel` to the desired indentation value:
 
 ![CheckboxIndentLevel](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/Checkbox/CheckboxIndentLevel.png)
+
+```xml
+<key>IndentLevel</key>
+<integer>2</integer>
+```
 
 ### IndentLeft
 
@@ -69,12 +94,27 @@ Set `IndentLeft` to indent the cell to an application predefined value.
 
 ![CheckboxIndentLeft](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/Checkbox/CheckboxIndentLeft.png)
 
+```xml
+<key>IndentLeft</key>
+<true/>
+```
+
 ### InverseBoolean
 
 If `InverseBoolean` is set to `YES`, the value written to the profile will be the opposite of the checkbox state.
 
+```xml
+<key>InverseBoolean</key>
+<true/>
+```
+
 ### Title
 
 Set `Title` to the desired title to be shown in the UI.
+
+```xml
+<key>Title</key>
+<string>Checkbox</string>
+```
 
 ### ValueKeys
