@@ -25,17 +25,21 @@
 
 If `AlignRight` is set to `YES`, the date picker will aligned with the right edge of the title text:
 
+![DatePickerAlignRight](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/DatePicker/DatePickerAlignRight.png)
+
 ### DefaultValue
 
 The default value of a date picker is the current date.
 
-Use `DefaultValue` to set a custom default value.
+Use `DefaultValue` to set a custom default value:
+
+![DatePickerDefaultValue]()
 
 ### Description
 
-If this key is included and not empty, a description label will be added below the checkbox:
+If this key is included and not empty, a description label will be added below the title:
 
-![CheckboxDescription](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellVIews/Checkbox/CheckboxDescription.png)
+![DatePickerDescription]()
 
 ### FontWeight
 
@@ -46,7 +50,7 @@ Set this key to any of the available font weights below to change the title font
 Available Font Weights:  
  * Regular
 
-![FontWeightRegular](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellVIews/Checkbox/CheckboxFontWeightRegular.png)
+![FontWeightRegular](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/DatePicker/DatePickerFontWeightRegular.png)
 
 ### IndentLevel
 
@@ -54,7 +58,7 @@ Indentation can be used to visually group settings and create a hierarchy.
 
 Set `IndentLevel` to the desired indentation value:
 
-![CheckboxIndentLevel](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellVIews/Checkbox/CheckboxIndentLevel.png)
+![DatePickerIndentLevel](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/DatePicker/DatePickerIndentLevel.png)
 
 ### IndentLeft
 
@@ -62,14 +66,8 @@ Set `IndentLevel` to the desired indentation value:
 
 Set `IndentLeft` to indent the cell to an application predefined value.
 
-![CheckboxIndentLeft](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellVIews/Checkbox/CheckboxIndentLeft.png)
-
-### InverseBoolean
-
-If `InverseBoolean` is set to `YES`, the value written to the profile will be the opposite of the checkbox state.
+![DatePickerIndentLeft](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/DatePicker/DatePickerIndentLeft.png)
 
 ### Title
-
-Set `Title` to the desired title to be shown in the UI.
 
 ### ValueKeys
