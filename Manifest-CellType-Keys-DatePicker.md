@@ -33,7 +33,7 @@ The default value of a date picker is the current date.
 
 Use `DefaultValue` to set a custom default value:
 
-![DatePickerDefaultValue]()
+![DatePickerDefaultValue](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/DatePicker/DatePickerDefaultValue.png)
 
 ### Description
 
