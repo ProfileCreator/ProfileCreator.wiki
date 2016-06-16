@@ -24,7 +24,7 @@
 
 ### AlignRight
 
-If `AlignRight` is set to `YES`, the checkbox will be located to the right of the title text:
+If `AlignRight` is set to `YES`, the ui elements will be aligned right instead of left:
 
 ![CheckboxAlignRight](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/Checkbox/CheckboxAlignRight.png)
 
