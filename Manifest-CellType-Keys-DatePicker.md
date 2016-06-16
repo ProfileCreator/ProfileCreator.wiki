@@ -25,7 +25,7 @@
 
 ### AlignRight
 
-If `AlignRight` is set to `YES`, the date picker will aligned with the right edge of the title text:
+If `AlignRight` is set to `YES`, the ui elements will be aligned right instead of left:
 
 ![DatePickerAlignRight](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/DatePicker/DatePickerAlignRight.png)
 
