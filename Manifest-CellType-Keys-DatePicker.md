@@ -40,7 +40,11 @@ Use `DefaultValue` to set a custom default value:
 
 If this key is included and not empty, a description label will be added below the title:
 
-![DatePickerDescription]()
+![DatePickerDescription](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/DatePicker/DatePickerDescription.png)
+
+If no `Title` is included, only the description and the date picker is shown:
+
+![DatePickerDescriptionNoTitle](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/DatePicker/DatePickerDescriptionNoTitle.png)
 
 ### FontWeight
 
