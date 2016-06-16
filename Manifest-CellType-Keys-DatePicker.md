@@ -166,5 +166,5 @@ If this key is included and not empty, a title label will be added:
 
 ```xml
 <key>Title</key>
-<string>Checkbox</string>
+<string>DatePicker</string>
 ```
