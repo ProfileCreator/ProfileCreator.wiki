@@ -110,34 +110,34 @@ Set `IndentLeft` to indent the cell to an application predefined value.
 
 Set `MinValueOffsetDays` to force the earliest date/time selectable by offset from current date/time in days.
 
-This can be combined with the other offsets.
-
 ```xml
 <key>MinValueOffsetDays</key>
 <integer>2</integer>
 ```
 
+This key can be combined with the other offsets.
+
 ### MinValueOffsetHours
 
 Set `MinValueOffsetHours` to force the earliest date/time selectable by offset from current date/time in hours.
-
-This can be combined with the other offsets.
 
 ```xml
 <key>MinValueOffsetHours</key>
 <integer>12</integer>
 ```
 
+This key can be combined with the other offsets.
+
 ### MinValueOffsetMinutes
 
 Set `MinValueOffsetMinutes` to force the earliest date/time selectable by offset from current date/time in minutes.
-
-This can be combined with the other offsets.
 
 ```xml
 <key>MinValueOffsetMinutes</key>
 <integer>30</integer>
 ```
+
+This key can be combined with the other offsets.
 
 ### ShowDate
 
