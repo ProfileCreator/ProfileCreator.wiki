@@ -8,6 +8,7 @@
 
 | Key                   | Type    | Req | Description                                                      | 
 |:----------------------|:--------|:----|:-----------------------------------------------------------------|
+| [AlignRight](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-DatePicker#alignright) | Boolean | NO  | If `YES`, aligns items from right. |
 | [DefaultValue](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-DatePicker#defaultvalue) | Date    | NO  | Date pre-populated in the date picker. |
 | [Description](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-DatePicker#description)           | String  | NO  | Description for the `PayloadKey`. |
 | [IndentLevel](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-DatePicker#indentlevel)           | Integer | NO  | Set indentation level. |
