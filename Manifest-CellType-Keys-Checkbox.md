@@ -44,12 +44,13 @@ If this key is included and not empty, a description label will be added below t
 
 ### FontWeight
 
-The default title font weight is **bold**:
+The default title font weight is **bold**.
 
-Set this key to any of the available font weights below to change the title font weight:
+Set this key to any of the available font weights below to change the title font weight.
 
-Available Font Weights:
+Available Font Weights:  
  * Regular
+
 ![FontWeightRegular](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellVIews/Checkbox/CheckboxFontWeightRegular.png)
 
 ### IndentLevel
