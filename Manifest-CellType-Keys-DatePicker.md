@@ -48,10 +48,24 @@ Available Values:
 
 ![DatePickerAlignTitleRight](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/DatePicker/DatePickerAlignTitleRight.png)
 
+```xml
+<key>Title</key>
+<string>DatePickerAlignTitleRight</string>
+<key>AlignTitle</key>
+<string>Right</string>
+```
+
  * **Left**  
  Set the date picker directly to the left of the title:
 
 ![DatePickerAlignTitleLeft](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/DatePicker/DatePickerAlignTitleLeft.png)
+
+```xml
+<key>Title</key>
+<string>DatePickerAlignTitleLeft</string>
+<key>AlignTitle</key>
+<string>Right</string>
+```
 
 ### DefaultValue
 
