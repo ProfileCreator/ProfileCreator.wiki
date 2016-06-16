@@ -9,6 +9,7 @@
 | Key                   | Type    | Req | Description                                                      | 
 |:----------------------|:--------|:----|:-----------------------------------------------------------------|
 | [AlignRight](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-DatePicker#alignright) | Boolean | NO  | If `YES`, aligns items from right. |
+| [AlignTitle](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-DatePicker#aligntitle) | String  | NO  | Only supported values: `Right`, `Left`. |
 | [DefaultValue](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-DatePicker#defaultvalue) | Date    | NO  | Date pre-populated in the date picker. |
 | [Description](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-DatePicker#description) | String  | NO  | Description for the `PayloadKey`. |
 | [IndentLevel](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-DatePicker#indentlevel) | Integer | NO  | Set indentation level. |
@@ -33,6 +34,20 @@ If `AlignRight` is set to `YES`, the ui elements will be aligned right instead o
 <key>AlignRight</key>
 <true/>
 ```
+
+### AlignTitle
+
+*Note: This key requires `Title` to be present and not empty, else it will be ignored*
+
+Use `AlignTitle` to align the date picker with the title's first baseline by setting one of the available values:
+
+ * Right
+
+![DatePickerAlignTitleRight]()
+
+ * Left
+
+![DatePickerAlignTitleLeft]()
 
 ### DefaultValue
 
