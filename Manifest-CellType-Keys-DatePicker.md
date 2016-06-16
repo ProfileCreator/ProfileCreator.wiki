@@ -43,13 +43,15 @@ Use `AlignTitle` to align the date picker with the title's first baseline.
 
 Available Values:
 
- * Right
+ * **Right**  
+ Set the date picker directly to the right of the title:
 
-![DatePickerAlignTitleRight]()
+![DatePickerAlignTitleRight](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/DatePicker/DatePickerAlignTitleRight.png)
 
- * Left
+ * **Left**  
+ Set the date picker directly to the left of the title:
 
-![DatePickerAlignTitleLeft]()
+![DatePickerAlignTitleLeft](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/DatePicker/DatePickerAlignTitleLeft.png)
 
 ### DefaultValue
 
