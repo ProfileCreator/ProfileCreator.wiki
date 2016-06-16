@@ -108,13 +108,40 @@ Set `IndentLeft` to indent the cell to an application predefined value.
 
 ### MinValueOffsetDays
 
+Set `MinValueOffsetDays` to force the earliest date/time selectable by offset from current date/time in days.
+
+This can be combined with the other offsets.
+
+```xml
+<key>MinValueOffsetDays</key>
+<integer>2</integer>
+```
+
 ### MinValueOffsetHours
+
+Set `MinValueOffsetHours` to force the earliest date/time selectable by offset from current date/time in hours.
+
+This can be combined with the other offsets.
+
+```xml
+<key>MinValueOffsetHours</key>
+<integer>12</integer>
+```
 
 ### MinValueOffsetMinutes
 
+Set `MinValueOffsetMinutes` to force the earliest date/time selectable by offset from current date/time in minutes.
+
+This can be combined with the other offsets.
+
+```xml
+<key>MinValueOffsetMinutes</key>
+<integer>30</integer>
+```
+
 ### ShowDate
 
-If `ShowDate` is set to `NO` and `ShowTime` is set to `YES` the date picker only shows time selection:
+If `ShowDate` is present and set to `NO`, and `ShowTime` is set to `YES` the date picker only shows time selection:
 
 ![DatePickerShowTime](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/DatePicker/DatePickerShowTimeNoDate.png)
 
@@ -147,7 +174,7 @@ If `ShowTime` is set to `YES`, the date picker will be expanded to allow setting
 <true/>
 ```
 
-If `ShowTime` is set to `YES` and `ShowDate` is set to `NO`, the date picker only shows time selection:
+If `ShowTime` is set to `YES` and `ShowDate` is present is set to `NO`, the date picker only shows time selection:
 
 ![DatePickerShowTime](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellTypeKeys/DatePicker/DatePickerShowTimeNoDate.png)
 
