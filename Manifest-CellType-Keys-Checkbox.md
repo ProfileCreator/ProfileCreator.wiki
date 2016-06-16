@@ -30,9 +30,9 @@ If `AlignRight` is set to `YES`, the checkbox will be located to the right of th
 
 ### DefaultValue
 
-The default state of a Checkbox is off (`False`).
+The default state of a checkbox is off (`False`).
 
-If `DefaultValue` is set to `YES`, the default will be state will be on (`True`):
+If `DefaultValue` is set to `YES`, the default state will be on (`True`):
 
 ![CheckboxDefaultValue](https://github.com/ProfileCreator/ProfileCreatorResources/blob/master/Screenshots/CellVIews/Checkbox/CheckboxDefaultValueYES.png)
 
