@@ -162,7 +162,7 @@ If both `ShowDate` and `ShowTime` is set to `NO`, the date picker will just show
 
 ### ShowInterval
 
-If `ShowInterval` is set to `YES`, the time interval from the current date to selection is shown in text beside the date picker.
+If `ShowInterval` is set to `YES`, the time interval between the current date and the selected date is shown in text beside the date picker.
 
 ```xml
 <key>ShowInterval</key>
