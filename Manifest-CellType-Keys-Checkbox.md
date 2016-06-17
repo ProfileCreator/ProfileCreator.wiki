@@ -113,7 +113,7 @@ If `InverseBoolean` is set to `YES`, the value written to the profile will be th
 
 If `YES`, reduce the space to the cell view above to simulate a list.
 
-Note: This if key `Description` is present and not empty, this key will be ignored.
+_Note: This if key `Description` is present and not empty, this key will be ignored._
 
 ```xml
 <key>ListItem</key>
