@@ -15,6 +15,7 @@
 | [IndentLevel](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-Checkbox#indentlevel)      | Integer | NO  | Set indentation level. |
 | [IndentLeft](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-Checkbox#indentleft)       | Boolean | NO  | If `YES`, indents to an application predefined value. |
 | [InverseBoolean](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-Checkbox#inverseboolean)   | Boolean | NO  | If `YES`, inverse the checkbox value on export. |
+| [ListItem](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-Checkbox#listitem) | Boolean | NO | If `YES`, shorten height of cell to simulate a list. |
 | [Title](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-Checkbox#title)            | String  | NO  | Title for the `PayloadKey`. |
 | [ValueKeys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-Checkbox#valuekeys)        | Dict    | NO  | Dict with all keys matching available values*. |
 
@@ -105,6 +106,15 @@ If `InverseBoolean` is set to `YES`, the value written to the profile will be th
 
 ```xml
 <key>InverseBoolean</key>
+<true/>
+```
+
+### ListItem
+
+If `YES`, reduces the space to the cell view above to simulate a list.
+
+```xml
+<key>ListItem</key>
 <true/>
 ```
 
