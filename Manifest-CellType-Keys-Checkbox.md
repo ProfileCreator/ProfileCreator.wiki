@@ -111,9 +111,9 @@ If `InverseBoolean` is set to `YES`, the value written to the profile will be th
 
 ### ListItem
 
-If `YES`, reduce the space to the cell view above to simulate a list.
+If `YES`, reduce the whitespace between this cell and the one above to group items as a list.
 
-_Note: This if key `Description` is present and not empty, this key will be ignored._
+_Note: If key `Description` is present and not empty, this key will be ignored._
 
 ```xml
 <key>ListItem</key>
