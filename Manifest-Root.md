@@ -17,6 +17,7 @@ The following keys are available in the root of the manifest:
 | PayloadTabTitle       | String  | NO* | *Required if `AllowMultiplePayloads` is set to `YES`. Holds the `Identifier` of a [Manifest Content Dict](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-Reference#manifest-content) whose value will be set as title.
 | PayloadScope          | Array   | NO  | _Ignored for profiles targeting iOS_. Supported values are: `System` or `User`. Determines the scopes this payload is supported in. Defaults to `User` if key wasn't found or empty.
 | PayloadType           | String  | YES | The PayloadType for the payload. If the payload can have multiple PayloadTypes, this has to define the `Identifier` of the GUI element whose value or processor determines which payload type is used. |
+| PayloadTypeNames | Array | NO | Display names for the payload types |
 | PayloadTypes          | Array   | NO* | *Required if multiple PayloadTypes are available, else ignored.
 | Title                 | String  | YES | Title shown in the payload library |
 
