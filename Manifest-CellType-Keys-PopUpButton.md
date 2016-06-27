@@ -7,7 +7,6 @@
 
 | Key              | Type    | Req | Description                                                      | 
 |:-----------------|:--------|:----|:-----------------------------------------------------------------|
-| AvailableValues  | Array   | YES | Array of titles (strings) for the items in the pop up button     |
 | DefaultValue     | String  | NO  | Title from `AvailableValues` that should be selected by default  |
 | Description      | String  | NO  | Description for the `PayloadKey`                                 |
 | IndentLevel      | Integer | NO  | Set indentation level. Available values `1 - 5`                  |
