@@ -14,7 +14,7 @@
 | [FontWeight](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-Checkbox#fontweight)       | String  | NO  | Only supported value is `Regular`. |  
 | [IndentLevel](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-Checkbox#indentlevel)      | Integer | NO  | Set indentation level. |
 | [IndentLeft](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-Checkbox#indentleft)       | Boolean | NO  | If `YES`, indents to an application predefined value. |
-| [InverseBoolean](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-Checkbox#inverseboolean)   | Boolean | NO  | If `YES`, inverse the checkbox value on export. |
+| [InvertBoolean](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-Checkbox#invertboolean)   | Boolean | NO  | If `YES`, invert the checkbox value on export. |
 | [ListItem](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-Checkbox#listitem) | Boolean | NO | If `YES`, reduce height of the cell to simulate a list. |
 | [Title](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-Checkbox#title)            | String  | NO  | Title for the `PayloadKey`. |
 | [ValueKeys](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest-CellType-Keys-Checkbox#valuekeys)        | Dict    | NO  | Dict with all keys matching available values*. |
@@ -100,12 +100,12 @@ Set `IndentLeft` to indent the cell to an application predefined value.
 <true/>
 ```
 
-### InverseBoolean
+### InvertBoolean
 
-If `InverseBoolean` is set to `YES`, the value written to the profile will be the opposite of the checkbox state.
+If `InvertBoolean` is set to `YES`, the value written to the profile will be the opposite of the checkbox state.
 
 ```xml
-<key>InverseBoolean</key>
+<key>InvertBoolean</key>
 <true/>
 ```
 
