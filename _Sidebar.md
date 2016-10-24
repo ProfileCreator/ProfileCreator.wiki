@@ -1,5 +1,5 @@
-##
-* [FileInfoProcessor](https://github.com/ProfileCreator/ProfileCreator/wiki/FileInfoProcessor)
+## General
+* [Getting Started](https://github.com/ProfileCreator/ProfileCreator/wiki/Getting-Started)
 
 ### Manifest
 * [Manifest](https://github.com/ProfileCreator/ProfileCreator/wiki/Manifest)
