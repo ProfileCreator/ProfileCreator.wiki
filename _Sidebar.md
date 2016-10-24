@@ -1,2 +1,2 @@
 ## General
-* [Getting Started](https://github.com/ProfileCreator/ProfileCreator/wiki/Getting-Started)
+* [Overview](https://github.com/ProfileCreator/ProfileCreator/wiki/Overview)
