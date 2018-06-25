@@ -1,3 +1,3 @@
 Welcome to the ProfileCreator wiki!
 
-* [Getting Starged]()
+* [[Getting Started]]
