@@ -11,7 +11,7 @@ The version of the ProfileCreator application is also displayed in the top right
 In the library window, there are two buttons located at the top left of the window:
 
 * A plus button - opens a new ProfileCreator window to start building a new profile.
-* A share / upload button - with a created profile selected in the main window, you can use this button to create a .mobileconfig file based on your configured profile settings.
+* A share / upload button - with a created profile selected in the main window, you can use this button to create a `.mobileconfig` file based on your configured profile settings.
 
 ### Sidebar
 
@@ -44,8 +44,6 @@ Payloads may have one or more preference keys that are included/enabled by defau
 
 Below these added preference keys are any available preference keys that are not yet added to the payload.  In order to configure a desired preference, the preference key must first be added to the payload by clicking the + plus button next to the preference.
 
-#### Payload Preference Options
-
 ### All Payloads
 
 All available profile payloads are located at the bottom left of the Profile Builder.  These are organized into four broad categories:
@@ -57,13 +55,24 @@ All available profile payloads are located at the bottom left of the Profile Bui
 
 #### Apple Domains
 
-This category contains profile payloads which are defined and well documented by Apple for use on macOS, iOS, tvOS, or a combination of these.  This includes AirPlay, Energy Settings, Wifi, among many others.
+This category contains payloads which are defined and well documented by Apple for use on macOS, iOS, tvOS, or a combination of these.  This includes AirPlay, Energy Settings, Wifi, among many others.
 
 All payloads in Apple Domains are organized further based on the devices that support them, whether all three Apple OSs, two of the three, and each individual OS.
 
 #### Apple Managed Preferences
 
-This category contains all other Apple profile payloads
+This category contains all other Apple payloads.
+
+#### Application Managed Preferences
+
+This category contains all third-party application payloads.  Community-created payloads (from manifests) will for the most part live here.
+
+#### Custom
+
+Add this time, no payloads live in this category.  If you are building and/or testing your own ProfileCreator manifests, you may consider organizing them in this category temporarily to separate them from the other "production" payloads. 
 
 ### Active Payloads
 
+All active (added) payloads are located at the top left of the Profile Builder.  While you can add/enable preferences within a payload, these will not be included in your profile until you add the payload to the profile.
+
+To add a payload to the active payloads, select the desired payload from category list of available payloads and click the **Add** button located at the top right corner.
