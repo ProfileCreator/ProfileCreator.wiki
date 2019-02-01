@@ -5,6 +5,7 @@
 
 ### Getting Started
 * [[ProfileCreator Interface]]
+* [[ProfileCreator Options]]
 
 ### Creating Profiles
 * [[Create a Profile]]
