@@ -2,6 +2,8 @@
 * [[Getting Started]]
 
 ## User Guide
+
+### Getting Started
 * [[ProfileCreator Interface]]
 
 ### Creating Profiles
