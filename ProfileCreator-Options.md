@@ -6,7 +6,7 @@ There are a number of options and preferences within the application, as well as
 
 By default, all added preference keys are formatted in "Profile" style.  This is so that when you create your final `.mobileconfig` file it is formatted correctly.
 
-However, you can also choose to change this file format to MCX (Managed Preferences), though is not recommended.
+However, you can also choose to change this file format to MCX (Managed Preferences).  This is necessary for uploading third-party preference payloads into an MDM.
 
 See the examples below for the difference in formatting between Profile & MCX:
 
