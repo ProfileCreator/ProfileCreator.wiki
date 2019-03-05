@@ -88,16 +88,37 @@ Spotlight | | :ballot_box_with_check: |
 
 Payload | iOS | macOS | tvOS
 ------------ | ------------- | ------------- | -------------
- | | :ballot_box_with_check: |
- | | :ballot_box_with_check: |
+![AirServer]()AirServer | | :ballot_box_with_check: |
+![ANTS]()ANTS Framework | | :ballot_box_with_check: |
+![Citrix]()Citrix Receiver | | :ballot_box_with_check: |
+![Crypt]()Crypt | | :ballot_box_with_check: |
+![DTXS]()DetectX Swift | | :ballot_box_with_check: |
+![Enterprise Connect]()Enterprise Connect | | :ballot_box_with_check: |
+![Firefox]()Firefox | | :ballot_box_with_check: |
+![GarageBand]()GarageBand | | :ballot_box_with_check: |
+![Google Chrome]()Google Chrome | | :ballot_box_with_check: |
+![iMovie]()iMovie | | :ballot_box_with_check: |
+![jamJAR]()jamJAR | | :ballot_box_with_check: |
+![Logic Pro X]()Logic Pro X | | :ballot_box_with_check: |
+![MS AutoUpdate]()Microsoft AutoUpdate | | :ballot_box_with_check: |
+![MS AutoUpdate FBA]()Microsoft AutoUpdate FBA | | :ballot_box_with_check: |
+![MS Error Reporting]()Microsoft Error Reporting | | :ballot_box_with_check: |
+![MS Excel]()Microsoft Excel | | :ballot_box_with_check: |
 ![MS Office]()Microsoft Office | | :ballot_box_with_check: |
+![MS Office 365]()Microsoft Office 365 Service | | :ballot_box_with_check: |
+![MS OneDrive]()Microsoft OneDrive | | :ballot_box_with_check: |
+![MS OneDrive Updater]()Microsoft OneDrive Updater | | :ballot_box_with_check: |
 ![MS OneNote]()Microsoft OneNote | | :ballot_box_with_check: |
+![MS Outlook]()Microsoft Outlook | | :ballot_box_with_check: |
 ![MS PPT]()Microsoft PowerPoint | | :ballot_box_with_check: |
- | | :ballot_box_with_check: |
- | | :ballot_box_with_check: |
- | | :ballot_box_with_check: |
- | | :ballot_box_with_check: |
- | | :ballot_box_with_check: |
- | | :ballot_box_with_check: |
- | | :ballot_box_with_check: |
- | | :ballot_box_with_check: |
+![MS Word]()Microsoft Word | | :ballot_box_with_check: |
+![Munki]()Munki | | :ballot_box_with_check: |
+![MunkiReport]()MunkiReport | | :ballot_box_with_check: |
+![NoMAD]()NoMAD | | :ballot_box_with_check: |
+![NoMAD Login]()NoMAD Login | | :ballot_box_with_check: |
+![NoMAD Login+]()NoMAD Login+ | | :ballot_box_with_check: |
+![NoMAD Pro]()NoMAD Pro | | :ballot_box_with_check: |
+![NoMAD Shares]()NoMAD Shares | | :ballot_box_with_check: |
+![Sal]()Sal | | :ballot_box_with_check: |
+![Skype]()Skype | | :ballot_box_with_check: |
+![TextEdit]()TextEdit | | :ballot_box_with_check: |
