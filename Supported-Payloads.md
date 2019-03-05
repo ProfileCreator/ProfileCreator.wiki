@@ -4,6 +4,7 @@ Payload Status | Emoji
 ------------ | -------------
 Implemented | :ballot_box_with_check:
 Not yet implemented | :negative_squared_cross_mark:
+Payload not supported by OS | (blank)
 
 ## Apple Domains
 
@@ -57,12 +58,12 @@ Payload | iOS | macOS | tvOS
 ![Passcode](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.mobiledevice.passwordpolicy.png)Passcode | :ballot_box_with_check: | :ballot_box_with_check: |
 ![PPPC](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.TCC.configuration-profile-policy.png)Privacy Preferences Policy Control | | :ballot_box_with_check: |
 ![Profile Removal](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.profileRemovalPassword.png)Profile Removal | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check:
-![Proxies]()Proxies | | :ballot_box_with_check: |
+![Proxies](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.SystemConfiguration.png)Proxies | | :ballot_box_with_check: |
 ![Restrictions](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.applicationaccess.png)Restrictions | :negative_squared_cross_mark: | :ballot_box_with_check: |
 ![SCEP](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.security.scep.png)SCEP | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check:
 ![Screen Saver](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.screensaver.png)Screen Saver | | :ballot_box_with_check: |
 ![Setup Assistant](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.SetupAssistant.managed.png)Setup Assistant | | :ballot_box_with_check: |
-![Single App Mode]()Single App Mode | :ballot_box_with_check: | | :ballot_box_with_check:
+![Single App Mode](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.applicationaccess.new.png)Single App Mode | :ballot_box_with_check: | | :ballot_box_with_check:
 ![SmartCard](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.smartcard.png)SmartCard | | :ballot_box_with_check: |
 ![Software Update](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.SoftwareUpdate.png)Software Update | | :ballot_box_with_check: |
 ![Submit Diagnostics](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.SubmitDiagInfo.png)Submit Diagnostic Information | | :ballot_box_with_check: |
@@ -72,14 +73,14 @@ Payload | iOS | macOS | tvOS
 ![System Preferences](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.systempreferences.png)System Preferences | | :ballot_box_with_check: |
 ![Time Machine](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.MCX.TimeMachine.png)Time Machine | | :ballot_box_with_check: |
 ![Web Clips](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.webClip.managed.png)Web Clips | :ballot_box_with_check: | :ballot_box_with_check: |
-![Wi-Fi](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.wifi.managed.png)Wi-Fi | | :negative_squared_cross_mark: |
+![Wi-Fi](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.wifi.managed.png)Wi-Fi | | :ballot_box_with_check: |
 ![Xsan](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.xsan.png)Xsan | | :ballot_box_with_check: |
 
 ## Apple Managed Preferences
 
 Payload | iOS | macOS | tvOS
 ------------ | ------------- | ------------- | -------------
-AirDrop | | :ballot_box_with_check: |
+![AirDrop](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.apple.NetworkBrowser.png)AirDrop | | :ballot_box_with_check: |
 Desktop Services | | :ballot_box_with_check: |
 Global Preferences | | :ballot_box_with_check: |
 Spotlight | | :ballot_box_with_check: |
@@ -88,37 +89,38 @@ Spotlight | | :ballot_box_with_check: |
 
 Payload | iOS | macOS | tvOS
 ------------ | ------------- | ------------- | -------------
-![AirServer]()AirServer | | :ballot_box_with_check: |
-![ANTS]()ANTS Framework | | :ballot_box_with_check: |
-![Citrix]()Citrix Receiver | | :ballot_box_with_check: |
-![Crypt]()Crypt | | :ballot_box_with_check: |
-![DTXS]()DetectX Swift | | :ballot_box_with_check: |
-![Enterprise Connect]()Enterprise Connect | | :ballot_box_with_check: |
-![Firefox]()Firefox | | :ballot_box_with_check: |
-![GarageBand]()GarageBand | | :ballot_box_with_check: |
+![AirServer](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.pratikkumar.airserver-mac.png)AirServer | | :ballot_box_with_check: |
+![ANTS](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.github.ants-framework.png)ANTS Framework | | :ballot_box_with_check: |
+![Citrix](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.citrix.receiver.nomas.png)Citrix Receiver | | :ballot_box_with_check: |
+Crypt | | :ballot_box_with_check: |
+![DTXS](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.sqwarq.DetectX-Swift.png)DetectX Swift | | :ballot_box_with_check: |
+![Enterprise Connect](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.apple.Enterprise-Connect.png)Enterprise Connect | | :ballot_box_with_check: |
+![Firefox](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/org.mozilla.firefox.png)Firefox | | :ballot_box_with_check: |
+![GarageBand](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.apple.garageband10.png)GarageBand | | :ballot_box_with_check: |
 ![Google Chrome]()Google Chrome | | :ballot_box_with_check: |
-![iMovie]()iMovie | | :ballot_box_with_check: |
-![jamJAR]()jamJAR | | :ballot_box_with_check: |
-![Logic Pro X]()Logic Pro X | | :ballot_box_with_check: |
-![MS AutoUpdate]()Microsoft AutoUpdate | | :ballot_box_with_check: |
-![MS AutoUpdate FBA]()Microsoft AutoUpdate FBA | | :ballot_box_with_check: |
-![MS Error Reporting]()Microsoft Error Reporting | | :ballot_box_with_check: |
-![MS Excel]()Microsoft Excel | | :ballot_box_with_check: |
-![MS Office]()Microsoft Office | | :ballot_box_with_check: |
-![MS Office 365]()Microsoft Office 365 Service | | :ballot_box_with_check: |
-![MS OneDrive]()Microsoft OneDrive | | :ballot_box_with_check: |
-![MS OneDrive Updater]()Microsoft OneDrive Updater | | :ballot_box_with_check: |
-![MS OneNote]()Microsoft OneNote | | :ballot_box_with_check: |
-![MS Outlook]()Microsoft Outlook | | :ballot_box_with_check: |
-![MS PPT]()Microsoft PowerPoint | | :ballot_box_with_check: |
-![MS Word]()Microsoft Word | | :ballot_box_with_check: |
-![Munki]()Munki | | :ballot_box_with_check: |
-![MunkiReport]()MunkiReport | | :ballot_box_with_check: |
-![NoMAD]()NoMAD | | :ballot_box_with_check: |
-![NoMAD Login]()NoMAD Login | | :ballot_box_with_check: |
-![NoMAD Login+]()NoMAD Login+ | | :ballot_box_with_check: |
-![NoMAD Pro]()NoMAD Pro | | :ballot_box_with_check: |
-![NoMAD Shares]()NoMAD Shares | | :ballot_box_with_check: |
-![Sal]()Sal | | :ballot_box_with_check: |
-![Skype]()Skype | | :ballot_box_with_check: |
-![TextEdit]()TextEdit | | :ballot_box_with_check: |
+![iMovie](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.apple.iMovieApp.png)iMovie | | :ballot_box_with_check: |
+![jamJAR](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/uk.co.dataJAR.jamJAR.png)jamJAR | | :ballot_box_with_check: |
+![Logic Pro X](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.apple.logic10.png)Logic Pro X | | :ballot_box_with_check: |
+![MS AutoUpdate](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.microsoft.autoupdate2.png)Microsoft AutoUpdate | | :ballot_box_with_check: |
+![MS AutoUpdate FBA](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.microsoft.autoupdate.fba.png)Microsoft AutoUpdate FBA | | :ballot_box_with_check: |
+![MS Error Reporting](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.microsoft.errorreporting.png)Microsoft Error Reporting | | :ballot_box_with_check: |
+![MS Excel](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.microsoft.Excel.png)Microsoft Excel | | :ballot_box_with_check: |
+![MS Office](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.microsoft.office.png)Microsoft Office | | :ballot_box_with_check: |
+![MS Office 365](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.microsoft.Office365ServiceV2.png)Microsoft Office 365 Service | | :ballot_box_with_check: |
+![MS OneDrive](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.microsoft.OneDrive.png)Microsoft OneDrive | | :ballot_box_with_check: |
+![MS OneDrive Updater](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.microsoft.OneDriveUpdater.png)Microsoft OneDrive Updater | | :ballot_box_with_check: |
+![MS OneNote](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.microsoft.onenote.mac.png)Microsoft OneNote | | :ballot_box_with_check: |
+![MS Outlook](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.microsoft.Outlook.png)Microsoft Outlook | | :ballot_box_with_check: |
+![MS PPT](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.microsoft.Powerpoint.png)Microsoft PowerPoint | | :ballot_box_with_check: |
+![MS Word](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.microsoft.Word.png)Microsoft Word | | :ballot_box_with_check: |
+![Munki](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/ManagedInstalls.png)Munki | | :ballot_box_with_check: |
+![MunkiReport](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/MunkiReport.png)MunkiReport | | :ballot_box_with_check: |
+![NoMAD](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.trusourcelabs.NoMAD.png)NoMAD | | :ballot_box_with_check: |
+![NoMAD Login](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/menu.nomad.login.ad.png)NoMAD Login | | :ballot_box_with_check: |
+![NoMAD Login+](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/menu.nomad.login.okta.png)NoMAD Login+ | | :ballot_box_with_check: |
+![NoMAD Pro](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/menu.nomad.NoMADPro.png)NoMAD Pro | | :ballot_box_with_check: |
+![NoMAD Shares](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/menu.nomad.shares.png)NoMAD Shares | | :ballot_box_with_check: |
+![Platypus](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/org.sveinbjorn.Platypus.png)Platypus | | :ballot_box_with_check: |
+Sal | | :ballot_box_with_check: |
+![Skype](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.skype.skype.png)Skype | | :ballot_box_with_check: |
+TextEdit | | :ballot_box_with_check: |
