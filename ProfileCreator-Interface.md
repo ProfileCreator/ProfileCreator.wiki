@@ -98,3 +98,5 @@ Add this time, no payloads live in this category.  If you are building and/or te
 All active (added) payloads are located at the top left of the Profile Builder.  While you can add/enable preferences within a payload, these will not be included in your profile until you add the payload to the profile.
 
 To add a payload to the active payloads, select the desired payload from category list of available payloads and click the **Add** button located at the top right corner.
+
+![Add Payload](https://github.com/erikberglund/ProfileCreator/blob/master/resources/wiki/Builder_PayloadAdd_Highlighted.png)
