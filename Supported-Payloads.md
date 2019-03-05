@@ -15,7 +15,7 @@ Payload | iOS | macOS | tvOS
 ![AirPlay](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.airplay.png)AirPlay | :ballot_box_with_check: | :ballot_box_with_check: |
 ![AirPlay Security](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.airplay.security.png)AirPlay Security | | | :ballot_box_with_check:
 ![AirPrint](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.airprint.png)AirPrint | :ballot_box_with_check: | :ballot_box_with_check: |
-![Allowed Media]()Allowed Media | | :ballot_box_with_check: |
+![Allowed Media](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.systemuiserver.png)Allowed Media | | :ballot_box_with_check: |
 ![App Store]()App Store | | :ballot_box_with_check: |
 ![Autonomous Single App Mode](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.asam.png)Autonomous Single App Mode | | :ballot_box_with_check: |
 ![Calendar](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.caldav.account.png)Calendar | :ballot_box_with_check: | :ballot_box_with_check: |
@@ -23,11 +23,11 @@ Payload | iOS | macOS | tvOS
 ![PKCS1](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.security.pkcs1.png)Certificate PKCS1 | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check:
 ![PKCS12](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.security.pkcs12.png)Certificate PKCS12 | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check:
 ![Cert Transparency](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.security.certificatetransparency.png)Certificate Transparency | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check:
-![Conference Room Display](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.conferenceroomdisplay.png) | | | :ballot_box_with_check:
+![Conference Room Display](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.conferenceroomdisplay.png)Conference Room Display | | | :ballot_box_with_check:
 ![Contacts](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.carddav.account.png)Contacts | :ballot_box_with_check: | :ballot_box_with_check: |
 ![Content Caching](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.AssetCache.managed.png)Content Caching | | :ballot_box_with_check: |
 ![Desktop Picture](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.desktop.png)Desktop Picture | | :ballot_box_with_check: |
-![Disc Recording]()Disc Recording | | :ballot_box_with_check: |
+![Disc Recording](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.DiscRecording.png)Disc Recording | | :ballot_box_with_check: |
 ![DNS Proxy](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.dnsProxy.managed.png)DNS Proxy | :ballot_box_with_check: | |
 ![Dock](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.dock.png)Dock | | :ballot_box_with_check: |
 ![Domains](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.domains.png)Domains | :ballot_box_with_check: | :ballot_box_with_check: |
@@ -58,20 +58,21 @@ Payload | iOS | macOS | tvOS
 ![PPPC](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.TCC.configuration-profile-policy.png)Privacy Preferences Policy Control | | :ballot_box_with_check: |
 ![Profile Removal](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.profileRemovalPassword.png)Profile Removal | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check:
 ![Proxies]()Proxies | | :ballot_box_with_check: |
-![Restrictions]()Restrictions | :negative_squared_cross_mark: | :ballot_box_with_check: |
+![Restrictions](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.applicationaccess.png)Restrictions | :negative_squared_cross_mark: | :ballot_box_with_check: |
 ![SCEP](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.security.scep.png)SCEP | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check:
 ![Screen Saver](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.screensaver.png)Screen Saver | | :ballot_box_with_check: |
-![Setup Assistant](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.SetupAssistant.managed.png)Setup Assistant | 
+![Setup Assistant](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.SetupAssistant.managed.png)Setup Assistant | | :ballot_box_with_check: |
 ![Single App Mode]()Single App Mode | :ballot_box_with_check: | | :ballot_box_with_check:
 ![SmartCard](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.smartcard.png)SmartCard | | :ballot_box_with_check: |
 ![Software Update](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.SoftwareUpdate.png)Software Update | | :ballot_box_with_check: |
 ![Submit Diagnostics](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.SubmitDiagInfo.png)Submit Diagnostic Information | | :ballot_box_with_check: |
 ![Subscribed Calendars](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.subscribedcalendar.account.png)Subscribed Calendars | :ballot_box_with_check: | |
 ![System Migration](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.systemmigration.png)System Migration | | :ballot_box_with_check: |
-![System Policy Control(https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.systempolicy.control.png)System Policy Control | | :ballot_box_with_check: |
-![System Preferences]()System Preferences | | :ballot_box_with_check: |
+![System Policy Control](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.systempolicy.control.png)System Policy Control | | :ballot_box_with_check: |
+![System Preferences](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.systempreferences.png)System Preferences | | :ballot_box_with_check: |
 ![Time Machine](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.MCX.TimeMachine.png)Time Machine | | :ballot_box_with_check: |
 ![Web Clips](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.webClip.managed.png)Web Clips | :ballot_box_with_check: | :ballot_box_with_check: |
+![Wi-Fi](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.wifi.managed.png)Wi-Fi | | :negative_squared_cross_mark: |
 ![Xsan](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.xsan.png)Xsan | | :ballot_box_with_check: |
 
 ## Apple Managed Preferences
