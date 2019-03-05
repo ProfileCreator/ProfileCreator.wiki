@@ -54,6 +54,7 @@ Payload | iOS | macOS | tvOS
 ![Messages AIM](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.AIM.account.png)Messages: AIM | | :ballot_box_with_check: |
 ![Messages Jabber](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.jabber.account.png)Messages: Jabber | | :ballot_box_with_check: |
 ![Network Usage Rules](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.networkusagerules.png)Network Usage Rules | :ballot_box_with_check: | |
+Notifications | :ballot_box_with_check: | |
 ![Parental Controls]()Parental Controls | | :ballot_box_with_check: |
 ![Passcode](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.mobiledevice.passwordpolicy.png)Passcode | :ballot_box_with_check: | :ballot_box_with_check: |
 ![PPPC](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.TCC.configuration-profile-policy.png)Privacy Preferences Policy Control | | :ballot_box_with_check: |
