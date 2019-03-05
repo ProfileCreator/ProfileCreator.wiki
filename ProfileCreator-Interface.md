@@ -44,11 +44,15 @@ There are three main areas in the Profile Builder window:
 
 ### Payload Editor
 
+![Profile Editor](https://github.com/erikberglund/ProfileCreator/blob/master/resources/wiki/Builder_General_New1_Highlighted.png)
+
 This is where you can configure the available preferences for each payload.
 
 By default, all new profiles contain a **General** payload (located in the Active Payloads at the top left), which includes general profile-related settings including the name of the profile, its description, the profile scope (system or user), as well as other options.
 
 Payloads may have one or more preference keys that are included/enabled by default.  These preferences will be displayed at the very top of editor.
+
+![Profile Editor Disabled Preferences](https://github.com/erikberglund/ProfileCreator/blob/master/resources/wiki/Builder_General_New2_Highlighted.png)
 
 Below these added preference keys are any available preference keys that are not yet added to the payload.  In order to configure a desired preference, the preference key must first be added to the payload by clicking the + plus button next to the preference.
 
@@ -84,3 +88,5 @@ Add this time, no payloads live in this category.  If you are building and/or te
 All active (added) payloads are located at the top left of the Profile Builder.  While you can add/enable preferences within a payload, these will not be included in your profile until you add the payload to the profile.
 
 To add a payload to the active payloads, select the desired payload from category list of available payloads and click the **Add** button located at the top right corner.
+
+![Add Payload](https://github.com/erikberglund/ProfileCreator/blob/master/resources/wiki/Builder_PayloadAdd.png)
