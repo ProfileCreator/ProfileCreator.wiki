@@ -83,3 +83,21 @@ AirDrop | | :ballot_box_with_check: |
 Desktop Services | | :ballot_box_with_check: |
 Global Preferences | | :ballot_box_with_check: |
 Spotlight | | :ballot_box_with_check: |
+
+## Application Managed Preferences
+
+Payload | iOS | macOS | tvOS
+------------ | ------------- | ------------- | -------------
+ | | :ballot_box_with_check: |
+ | | :ballot_box_with_check: |
+![MS Office]()Microsoft Office | | :ballot_box_with_check: |
+![MS OneNote]()Microsoft OneNote | | :ballot_box_with_check: |
+![MS PPT]()Microsoft PowerPoint | | :ballot_box_with_check: |
+ | | :ballot_box_with_check: |
+ | | :ballot_box_with_check: |
+ | | :ballot_box_with_check: |
+ | | :ballot_box_with_check: |
+ | | :ballot_box_with_check: |
+ | | :ballot_box_with_check: |
+ | | :ballot_box_with_check: |
+ | | :ballot_box_with_check: |
