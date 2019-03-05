@@ -1,5 +1,6 @@
 ## Introduction
 * [[Getting Started]]
+* [[Supported Payloads]]
 
 ## User Guide
 
