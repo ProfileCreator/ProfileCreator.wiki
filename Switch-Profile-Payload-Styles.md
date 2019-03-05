@@ -1,8 +1,18 @@
-### Profile & Managed Preference (MCX) Options
+## Profile & Managed Preference (MCX) Options
 
 By default, all added preference keys are formatted in **Profile** style.  This style is required for all Apple Domain payloads.
 
-The other available style is **MCX**.  This style is required for managing third-party preferences and falls under Apple's "Custom Setting" payload.
+The other available style is **MCX**.  This style is required for managing third-party preferences.  If a profile created by ProfileCreator is formatted this way and uploaded into an MDM, the configured preferences will be listed under the "Custom Settings" payload.
+
+Be sure to choose the correct style!
+
+### Switch Styles
+
+In the builder window, click the gear icon.  From the menu, select the drop-down menu adjacent to "PayloadContent Styles" and select the desired option.
+
+![Profile Styles](https://github.com/erikberglund/ProfileCreator/blob/master/resources/wiki/Builder_ProfileStyles.png)
+
+### Profile vs. MCX Formatting
 
 See the examples below for the difference in formatting between Profile & MCX:
 
