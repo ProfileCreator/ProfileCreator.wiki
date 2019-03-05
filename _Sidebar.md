@@ -9,8 +9,11 @@
 
 ### Creating Profiles
 * [[Create a Profile]]
-* [[Add Payloads]]
+* [[Add a Payload]]
+* [[Add & Configure Preferences]]
+* [[Save a Profile]]
+* [[Organize Profiles]]
 
 ### Profile Options
 * [[Switch Profile Payload Views]]
-* [[Switch Profile Payload Styles]] 
+* [[Switch Profile Payload Styles]]
