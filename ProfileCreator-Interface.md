@@ -2,11 +2,15 @@
 
 ## ProfileCreator Library
 
+![ProfileCreator Library](https://github.com/erikberglund/ProfileCreator/blob/master/resources/wiki/Library_MainWindow_Empty.png)
+
 When launching ProfileCreator for the first time, you will see the main ProfileCreator Library window.  This is where you can create new profiles, view any profiles you've created, and organize your created profiles.
 
 The version of the ProfileCreator application is also displayed in the top right corner.
 
 ### Buttons
+
+![Library Buttons](https://github.com/erikberglund/ProfileCreator/blob/master/resources/wiki/Library_Buttons.png)
 
 In the library window, there are two buttons located at the top left of the window:
 
@@ -15,12 +19,16 @@ In the library window, there are two buttons located at the top left of the wind
 
 ### Sidebar
 
+![Library Sidebar](https://github.com/erikberglund/ProfileCreator/blob/master/resources/wiki/Library_Sidebar.png)
+
 In the sidebar, there are two main areas:
 
 1. **All Profiles** - this is where any created profiles can be viewed
 2. **Library** - this is where you can create groups and organize your profiles
 
 ### Main Window
+
+![Library Main Window w/ Profiles](https://github.com/erikberglund/ProfileCreator/blob/master/resources/wiki/Library_MainWindow_Profile.png)
 
 The main window is where you can see a preview of created profile settings.  At this time however, this functionality is not yet implemented.
 
