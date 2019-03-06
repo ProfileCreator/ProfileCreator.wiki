@@ -6,6 +6,11 @@ Implemented | :ballot_box_with_check:
 Not yet implemented | :negative_squared_cross_mark:
 Payload not supported by OS | (blank)
 
+**Index**
+- [Apple Domains](https://github.com/erikberglund/ProfileCreator/wiki/Supported-Payloads#apple-domains)
+- [Apple Managed Preferences](https://github.com/erikberglund/ProfileCreator/wiki/Supported-Payloads#apple-managed-preferences)
+- [Application Managed Preferences](https://github.com/erikberglund/ProfileCreator/wiki/Supported-Payloads#application-managed-preferences)
+
 ## Apple Domains
 
 Payload | iOS | macOS | tvOS
