@@ -103,7 +103,7 @@ Crypt | | :ballot_box_with_check: |
 ![Enterprise Connect](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.apple.Enterprise-Connect.png)Enterprise Connect | | :ballot_box_with_check: |
 ![Firefox](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/org.mozilla.firefox.png)Firefox | | :ballot_box_with_check: |
 ![GarageBand](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.apple.garageband10.png)GarageBand | | :ballot_box_with_check: |
-![Google Chrome]()Google Chrome | | :ballot_box_with_check: |
+![Google Chrome](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.google.Chrome.png)Google Chrome | | :ballot_box_with_check: |
 ![iMovie](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.apple.iMovieApp.png)iMovie | | :ballot_box_with_check: |
 ![jamJAR](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/uk.co.dataJAR.jamJAR.png)jamJAR | | :ballot_box_with_check: |
 ![Logic Pro X](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.apple.logic10.png)Logic Pro X | | :ballot_box_with_check: |
