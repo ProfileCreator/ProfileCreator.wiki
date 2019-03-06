@@ -18,3 +18,6 @@
 ### Profile Options
 * [[Switch Profile Payload Views]]
 * [[Switch Profile Payload Styles]]
+
+### For MDM
+* [[Uploading Profiles into Jamf]]
