@@ -17,7 +17,7 @@ Payload | iOS | macOS | tvOS
 ![AirPlay Security](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.airplay.security.png)AirPlay Security | | | :ballot_box_with_check:
 ![AirPrint](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.airprint.png)AirPrint | :ballot_box_with_check: | :ballot_box_with_check: |
 ![Allowed Media](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.systemuiserver.png)Allowed Media | | :ballot_box_with_check: |
-![App Store]()App Store | | :ballot_box_with_check: |
+![App Store](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.appstore.png)App Store | | :ballot_box_with_check: |
 ![Autonomous Single App Mode](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.asam.png)Autonomous Single App Mode | | :ballot_box_with_check: |
 ![Calendar](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.caldav.account.png)Calendar | :ballot_box_with_check: | :ballot_box_with_check: |
 ![Cellular](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.cellular.png)Cellular | :ballot_box_with_check: | |
@@ -124,4 +124,4 @@ Crypt | | :ballot_box_with_check: |
 ![Platypus](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/org.sveinbjorn.Platypus.png)Platypus | | :ballot_box_with_check: |
 Sal | | :ballot_box_with_check: |
 ![Skype](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.skype.skype.png)Skype | | :ballot_box_with_check: |
-TextEdit | | :ballot_box_with_check: |
+![TextEdit](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.apple.TextEdit.png)TextEdit | | :ballot_box_with_check: |
