@@ -20,4 +20,4 @@
 * [[Switch Profile Payload Styles]]
 
 ### For MDM
-* [[Uploading Profiles into Jamf]]
+* [[Uploading Profiles into MDM]]
