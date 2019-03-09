@@ -38,7 +38,7 @@ Once you have created at least one profile, an additional column will appear whe
 
 There are three main areas in the Profile Builder window:
 
-1. The Payload Editor
+1. [The Payload Editor](https://github.com/erikberglund/ProfileCreator/wiki/ProfileCreator-Interface#payload-editor)
 2. All Payloads
 3. Active Payloads
 
