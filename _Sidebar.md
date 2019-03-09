@@ -1,5 +1,6 @@
 ## Introduction
 * [[Getting Started]]
+* [[Benefits of ProfileCreator]]
 * [[Supported Payloads]]
 
 ## User Guide
