@@ -10,9 +10,27 @@ Enabling the Login Window payload in Jamf, for example, requires you to include 
 
 In at least one case - the Security & Privacy payload in Jamf -, the specified payload includes an entirely unrelated payload (Login Window), even though it's not within the scope of what you want to manage.  As a result, you can unintentionally create unexpected issues when two profiles are configured to handle the same domain that have a `pfm_interaction` of `exclusive`, as they can't be combined.
 
-### Con: Read-Only Profiles Can't be Updated
+### Pro: Easily Create Third-Party Application Profiles via the Custom Settings Payload
 
+Because ProfileCreator supports a number of third-party application preferences, rather than having to refer to documentation or do a bit of sleuthing to determine the preferences and values you need to manage, you can simply use the **MCX** profile style and upload the profile directly to your MDM.
 
+Any MCX-formatted profiles will automatically be populated in the Custom Settings payload.
+
+This also avoids having to create and maintain separate .plist files to upload into your MDM.
+
+### Pro: Add Version Control to Your Profiles
+
+If you have been making changes to profile in your MDM, there's likely not a built-in mechanism for evaluating and logging changes to your profiles.  By using ProfileCreator and saving your profiles in a local repository (so long as they are unsigned), you can maintain a detailed record of all changes made to your profiles.
+
+### Con: Apple Domain Read-Only Profiles Can't be Updated
+
+If you choose to sign your profiles made with ProfileCreator, this makes the profiles read-only when uploaded in your MDM.  This can be beneficial because your MDM can't alter the contents of your profile.  However, any time you make changes to the profile you'll need to reupload it, create an entirely new profile in your MDM, and delete the old profile.  This requires you to reconfigure any device groupings and other profile settings you have surrounding the profile 
+
+### Con: Apple Domain Read-Only Profiles Can Be Removed by Users
+
+Navigating to the Profiles System Preferences pane, any profiles deployed by your MDM cannot be removed via the GUI.  Read-only profiles deployed by your MDM *can* be removed by users.  However, once your MDM detects the profile is missing it will automatically redeploy it.
+
+If you happen to restrict users from accessing the Profiles pane, this is a non-issue.
 
 ## Creating Read-Only Profiles
 
