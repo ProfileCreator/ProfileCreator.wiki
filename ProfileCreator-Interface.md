@@ -62,7 +62,7 @@ All available profile payloads are located at the bottom left of the Profile Bui
 
 * [Apple Domains](https://github.com/erikberglund/ProfileCreator/wiki/ProfileCreator-Interface#apple-domains)
 * [Apple Managed Preferences](https://github.com/erikberglund/ProfileCreator/wiki/ProfileCreator-Interface#apple-managed-preferences)
-* Application Managed Preferences
+* [Application Managed Preferences](https://github.com/erikberglund/ProfileCreator/wiki/ProfileCreator-Interface#application-managed-preferences)
 * Custom
 
 #### Apple Domains
