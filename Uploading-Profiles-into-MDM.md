@@ -38,7 +38,7 @@ If you are trying to manage Apple payloads, then you will need to create read-on
 
 To do this, it's recommended that you use an Apple Developer ID certificate.  This will need to be installed into Keychain Access on the machine running ProfileCreator.
 
-Note that this is not required for third-party payloads.  These would fall under the "Custom Settings" payload, which you can configure by [switching the PayloadContent Style to **MCX**](https://github.com/erikberglund/ProfileCreator/wiki/Switch-Profile-Payload-Styles).
+Note that this is *not* required for third-party payloads.  These would fall under the "Custom Settings" payload, which you can configure by [switching the PayloadContent Style to **MCX**](https://github.com/erikberglund/ProfileCreator/wiki/Switch-Profile-Payload-Styles).
 
 ### 1) Get a Certificate
 
