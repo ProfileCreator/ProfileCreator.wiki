@@ -14,7 +14,7 @@ In at least one case - the Security & Privacy payload in Jamf -, the specified p
 
 Because ProfileCreator supports a number of third-party application preferences, rather than having to refer to documentation or do a bit of sleuthing to determine the preferences and values you need to manage, you can simply use the **MCX** profile style and upload the profile directly to your MDM.
 
-Any MCX-formatted profiles will automatically be populated in the Custom Settings payload.
+Any MCX-formatted profiles will automatically be populated in the Custom Settings payload.  [Click here for how to switch profile styles in Profile Creator](https://github.com/erikberglund/ProfileCreator/wiki/Switch-Profile-Payload-Styles#profile--managed-preference-mcx-options).
 
 This also avoids having to create and maintain separate .plist files to upload into your MDM.
 
