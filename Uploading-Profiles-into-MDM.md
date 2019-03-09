@@ -24,11 +24,11 @@ If you have been making changes to profile in your MDM, there's likely not a bui
 
 ### Con 1: Apple Domain Read-Only Profiles Can't be Updated
 
-If you choose to sign your profiles made with ProfileCreator, this makes the profiles read-only when uploaded in your MDM.  This can be beneficial because your MDM can't alter the contents of your profile.  However, any time you make changes to the profile you'll need to reupload it, create an entirely new profile in your MDM, and delete the old profile.  This requires you to reconfigure any device groupings and other profile settings you have surrounding the profile 
+If you choose to sign your profiles made with ProfileCreator, this makes the profiles read-only when uploaded in your MDM.  This can be beneficial because your MDM can't alter the contents of your profile.  However, any time you make changes to the profile you'll need to reupload it, create an entirely new profile in your MDM, and delete the old profile.  This also requires you to reconfigure any device groupings and other profile settings you have surrounding the profile each time.
 
 ### Con 2: Apple Domain Read-Only Profiles Can Be Removed by Users
 
-Navigating to the Profiles System Preferences pane, any profiles deployed by your MDM cannot be removed via the GUI.  Read-only profiles deployed by your MDM *can* be removed by users.  However, once your MDM detects the profile is missing it will automatically redeploy it.
+Navigating to the Profiles System Preferences pane, any profiles deployed by your MDM cannot be removed via the GUI.  Read-only profiles deployed by your MDM *can* be removed.  However, once your MDM detects the profile is missing it will automatically redeploy it.
 
 If you happen to restrict users from accessing the Profiles pane, this is a non-issue.
 
