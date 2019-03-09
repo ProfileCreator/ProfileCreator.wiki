@@ -40,7 +40,7 @@ There are three main areas in the Profile Builder window:
 
 1. [The Payload Editor](https://github.com/erikberglund/ProfileCreator/wiki/ProfileCreator-Interface#payload-editor)
 2. [All Payloads](https://github.com/erikberglund/ProfileCreator/wiki/ProfileCreator-Interface#all-payloads)
-3. Active Payloads
+3. [Active Payloads](https://github.com/erikberglund/ProfileCreator/wiki/ProfileCreator-Interface#active-payloads)
 
 ### Payload Editor
 
