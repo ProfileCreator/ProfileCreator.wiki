@@ -61,7 +61,7 @@ Below these added preference keys are any available preference keys that are not
 All available profile payloads are located at the bottom left of the Profile Builder.  These are organized into four broad categories:
 
 * [Apple Domains](https://github.com/erikberglund/ProfileCreator/wiki/ProfileCreator-Interface#apple-domains)
-* Apple Managed Preferences
+* [Apple Managed Preferences](https://github.com/erikberglund/ProfileCreator/wiki/ProfileCreator-Interface#apple-managed-preferences)
 * Application Managed Preferences
 * Custom
 
