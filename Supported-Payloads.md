@@ -89,7 +89,7 @@ Payload | iOS | macOS | tvOS
 ![AirDrop](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.apple.NetworkBrowser.png)AirDrop | | :ballot_box_with_check: |
 Desktop Services | | :ballot_box_with_check: |
 Global Preferences | | :ballot_box_with_check: |
-Spotlight | | :ballot_box_with_check: |
+![Spotlight](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.apple.Spotlight.png)Spotlight | | :ballot_box_with_check: |
 
 ## Application Managed Preferences
 
