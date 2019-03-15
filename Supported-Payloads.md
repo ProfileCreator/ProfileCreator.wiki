@@ -65,7 +65,7 @@ Notifications | :ballot_box_with_check: | |
 ![PPPC](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.TCC.configuration-profile-policy.png)Privacy Preferences Policy Control | | :ballot_box_with_check: |
 ![Profile Removal](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.profileRemovalPassword.png)Profile Removal | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check:
 ![Proxies](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.SystemConfiguration.png)Proxies | | :ballot_box_with_check: |
-![Restrictions](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.applicationaccess.png)Restrictions | :negative_squared_cross_mark: | :ballot_box_with_check: |
+![Restrictions](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.applicationaccess.png)Restrictions | :negative_squared_cross_mark: | :ballot_box_with_check: | :negative_squared_cross_mark:
 ![SCEP](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.security.scep.png)SCEP | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check:
 ![Screen Saver](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.screensaver.png)Screen Saver | | :ballot_box_with_check: |
 ![Setup Assistant](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.SetupAssistant.managed.png)Setup Assistant | | :ballot_box_with_check: |
