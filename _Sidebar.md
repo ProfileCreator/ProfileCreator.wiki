@@ -24,9 +24,4 @@
 * [[Uploading Profiles into MDM]]
 
 ### Preferences
-* [[Preferences: General]]
-* [[Preferences: Library]]
-* [[Preferences: Editor]]
-* [[Preferences: Profile Defaults]]
-* [[Preferences: Payloads]]
-* [[Preferences: Advanced]]
+* [Advanced](https://github.com/erikberglund/ProfileCreator/wiki/Preferences-Advanced)
