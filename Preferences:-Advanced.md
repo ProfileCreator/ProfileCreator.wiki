@@ -7,6 +7,10 @@
 
 # Developer
 
+### Show Developer menu in menu bar
+
+-
+
 # Payload Identifier
 
 ### ProfileIdentifier Format
