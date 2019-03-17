@@ -24,4 +24,4 @@
 * [[Uploading Profiles into MDM]]
 
 ### Preferences
-* [Advanced](https://github.com/erikberglund/ProfileCreator/wiki/Preferences-Advanced)
+* [Advanced](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Advanced)
