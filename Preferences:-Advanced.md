@@ -1,9 +1,9 @@
-* [Developer]()
+* [Developer](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Advanced#developer)
   * [Show Developer menu in menu bar]()
 
-* [Payload Identifier]()
-  * [ProfileIdentifier Format]()
-  * [PayloadIdentifier Format]()
+* [Payload Identifier](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Advanced#payload-identifier)
+  * [ProfileIdentifier Format](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Advanced#profileidentifier-format)
+  * [PayloadIdentifier Format](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Advanced#payloadidentifier-format)
 
 # Developer
 
