@@ -22,3 +22,11 @@
 
 ### For MDM
 * [[Uploading Profiles into MDM]]
+
+### Preferences
+* [[Preferences: General]]
+* [[Preferences: Library]]
+* [[Preferences: Editor]]
+* [[Preferences: Profile Defaults]]
+* [[Preferences: Payloads]]
+* [[Preferences: Advanced]]
