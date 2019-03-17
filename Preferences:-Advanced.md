@@ -15,7 +15,7 @@
 
 ### ProfileIdentifier Format
 
-This setting defines the format of which the profile's PayloadIdentifier will be created. 
+This setting defines the format with which the profile's PayloadIdentifier will be created. 
 
 > The `PayloadIdentifier` value is only created once using this format when the profile is created. This is to avoid changing the identifier which is used by the system to know if a profile is already installed or not.
 
@@ -30,7 +30,7 @@ This is the default format string: `%ORGID%.%UUID%`
 
 ### PayloadIdentifier Format
 
-This setting defines the format of which each payloads PayloadIdentifier will be created.
+This setting defines the format with which each payload's PayloadIdentifier will be created.
 
 > The `PayloadIdentifier` value is only created once using this format when the payload is first added to the profile. This is to avoid changing the identifier which is used by the system to know if a payload is already installed or not.
 
