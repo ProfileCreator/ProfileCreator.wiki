@@ -1,5 +1,5 @@
 * [Developer](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Advanced#developer)
-  * [Show Developer menu in menu bar]()
+  * [Show Developer menu in menu bar](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Advanced#show-developer-menu-in-menu-bar)
 
 * [Payload Identifier](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Advanced#payload-identifier)
   * [ProfileIdentifier Format](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Advanced#profileidentifier-format)
