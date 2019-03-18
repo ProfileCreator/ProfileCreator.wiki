@@ -1,0 +1,65 @@
+* [Default Profile Settings](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Profile-Defaults#default-profile-settings)
+  * [Organization Name](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Profile-Defaults#organization-name)
+  * [Organization Identifier](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Profile-Defaults#organization-identifier)
+  * [Disable Optional Keys](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Profile-Defaults#disable-optional-keys)
+  * [Distribution](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Profile-Defaults#distribution)
+  * [Sign Profile](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Profile-Defaults#sign-profile)
+    * [Include Certificates from System Keychain](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Profile-Defaults#include-certificates-from-system-keychain)
+    * [Show Untrusted Certificates](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Profile-Defaults#show-untrusted-certificates)
+    * [Show Expired Certificates](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Profile-Defaults#show-expired-certificates)
+* [Default Managed Preferences Settings](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Profile-Defaults#default-managed-preferences-settings)
+  * [PayloadContent Style](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Profile-Defaults#payloadcontent-style)
+* [Default Profile Display Settings](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Profile-Defaults#default-profile-display-settings)
+  * [Show Payload Keys](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Profile-Defaults#show-payload-keys)
+  * [Show Platform](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Profile-Defaults#show-platform)
+  * [Show Scope](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Profile-Defaults#show-scope)
+
+# Default Profile Settings
+
+### Organization Name
+
+Default organization name to be included in profiles.
+
+### Organization Identifier
+
+Default organization identifier to act as a prefix to the PayloadIdentifier.  See [PayloadIdentifier Format](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Advanced#payloadidentifier-format) for more advanced options.
+
+### Disable Optional Keys
+
+### Distribution
+
+Default Setting: Any
+
+### Sign Profile
+
+Default Setting: Disabled
+
+ProfileCreator can be used to sign exported profiles.  This is most valuable when you wish import these profiles into an MDM.  If enabled, ProfileCreator will present eligible certificates found in Keychain Access based on the additional preferences below:
+
+* #### Include Certificates from System Keychain
+
+Default Setting: Enabled
+
+By default, ProfileCreator will include certificates from the System Keychain.  
+
+* #### Show Untrusted Certificates
+
+Default Setting: Disabled
+
+By default, ProfileCreator will not display untrusted certificates in the list of signing certificates.  Enable this setting to display these.
+
+* #### Show Expired Certificates
+
+Default Setting: Disabled
+
+By default, ProfileCreator will not display expired certificates in the list of signing certificates.  Enable this setting to display these.
+
+# Default Managed Preferences Settings
+
+### PayloadContent Style
+
+Default Setting: Profile
+
+Determines ProfileCreator's default profile style export settings.  Profiles can be exported either in Apple's standard 'Profile' format (for Apple preference domains) or 'MCX' format (for third-party domains).
+
+# Default Profile Display Settings
