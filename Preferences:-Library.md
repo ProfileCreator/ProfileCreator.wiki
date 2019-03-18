@@ -1,6 +1,6 @@
 * [Library](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-General#library)
-  * [Profile Library Path](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-General#show-profile-count)
-  * [Profile Group Library Path](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-General#show-group-icons)
+  * [Profile Library Path](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Library#profile-library-path)
+  * [Profile Group Library Path](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Library#profile-group-library-path)
 
 # Library
 
