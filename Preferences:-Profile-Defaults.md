@@ -34,7 +34,9 @@ Default Setting: Any
 
 Default Setting: Disabled
 
-ProfileCreator can be used to sign exported profiles.  This is most valuable when you wish import these profiles into an MDM.  If enabled, ProfileCreator will present eligible certificates found in Keychain Access based on the additional preferences below:
+ProfileCreator can be used to sign exported profiles.  This is most valuable when you wish import these profiles into an MDM (see [Uploading Profiles into MDM](https://github.com/erikberglund/ProfileCreator/wiki/Uploading-Profiles-into-MDM) for more info).
+
+If enabled, ProfileCreator will present eligible certificates found in Keychain Access based on the additional preferences below:
 
 * #### Include Certificates from System Keychain
 
