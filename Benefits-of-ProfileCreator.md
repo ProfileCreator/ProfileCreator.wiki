@@ -4,9 +4,9 @@
 * [Manage Individual Preferences](https://github.com/erikberglund/ProfileCreator/wiki/Benefits-of-ProfileCreator#manage-individual-preferences)
 * [Manage Third-Party App Preferences w/o the Sleuthing](https://github.com/erikberglund/ProfileCreator/wiki/Benefits-of-ProfileCreator#manage-third-party-app-preferences-wo-the-sleuthing)
 * [Export Configuration Profiles in Both Profile & MCX Styles](https://github.com/erikberglund/ProfileCreator/wiki/Benefits-of-ProfileCreator#export-configuration-profiles-in-both-profile-and-mcx-styles)
-* [Preference Dependencies]()
-* [Profile Code Signing]()
-* [Import Profiles into MDM]()
+* [Preference Dependencies](https://github.com/erikberglund/ProfileCreator/wiki/Benefits-of-ProfileCreator#preference-dependenices)
+* [Profile Code Signing](https://github.com/erikberglund/ProfileCreator/wiki/Benefits-of-ProfileCreator#profile-code-signing)
+* [Import Profiles into MDM](https://github.com/erikberglund/ProfileCreator/wiki/Benefits-of-ProfileCreator#import-profiles-into-mdm)
 * [Open-source ProfileManifests Framework based on Apple's Manifest Format]()
 
 ### An Easy-to-Use GUI with an XML View
