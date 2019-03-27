@@ -41,5 +41,6 @@ The following variables are supported for the payload's PayloadIdentifier format
 | `%ROOTID%` | The value for the profile's `PayloadIdentifier` key. |
 | `%TYPE%`   | The value for the payload's `PayloadType` key. |
 | `%UUID%`   | The value for the payload's `PayloadUUID` key. |
+| `%NAME%`   | The value for the payload's `PayloadDisplayName` key. |
 
 This is the default format string: `%ROOTID%.%TYPE%.%UUID%`
