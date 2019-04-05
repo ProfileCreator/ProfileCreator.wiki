@@ -97,6 +97,7 @@ Payload | iOS | macOS | tvOS
 ------------ | ------------- | ------------- | -------------
 ![AirServer](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.pratikkumar.airserver-mac.png)[AirServer](https://www.airserver.com/) | | :ballot_box_with_check: |
 ![ANTS](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.github.ants-framework.png)[ANTS Framework](https://github.com/ANTS-Framework/ants) | | :ballot_box_with_check: |
+![BBEdit]()[BBEdit](https://www.barebones.com/products/bbedit/index.html) | | :negative_squared_cross_mark: |
 ![Citrix](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.citrix.receiver.nomas.png)[Citrix Receiver](https://www.citrix.com/products/receiver.html) | | :ballot_box_with_check: |
 [Crypt](https://github.com/grahamgilbert/crypt) | | :ballot_box_with_check: |
 ![DTXS](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.sqwarq.DetectX-Swift.png)[DetectX Swift](https://sqwarq.com/detectx/) | | :ballot_box_with_check: |
