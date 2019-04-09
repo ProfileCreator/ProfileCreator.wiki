@@ -132,4 +132,5 @@ Payload | iOS | macOS | tvOS
 ![Platypus](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/org.sveinbjorn.Platypus.png)[Platypus](https://sveinbjorn.org/platypus) | | :ballot_box_with_check: |
 [Sal](https://github.com/salopensource/sal) | | :ballot_box_with_check: |
 ![Skype](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.skype.skype.png)[Skype](https://www.skype.com/en/) | | :ballot_box_with_check: |
+![Skype for Business](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.microsoft.SkypeForBusiness.png)[Skype for Business](https://www.skype.com/en/business/) | | :ballot_box_with_check: |
 ![TextEdit](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.apple.TextEdit.png)TextEdit | | :ballot_box_with_check: |
