@@ -14,19 +14,27 @@
   * [Show Platform](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Profile-Defaults#show-platform)
   * [Show Scope](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Profile-Defaults#show-scope)
 
+![Profile Defaults](https://github.com/erikberglund/ProfileCreator/blob/master/resources/wiki/Preferences_ProfileDefaults.png)
+
 # Default Profile Settings
 
 ### Organization Name
 
+Default Setting: `ProfileCreator`
+
 Default organization name to be included in profiles.
 
 ### Organization Identifier
+
+Default Setting: `com.github.erikberglund.ProfileCreator`
 
 Default organization identifier to act as a prefix to the PayloadIdentifier.  See [PayloadIdentifier Format](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Advanced#payloadidentifier-format) for more advanced options.
 
 ### Disable Optional Keys
 
 ### Distribution
+
+![Distribution](https://github.com/erikberglund/ProfileCreator/blob/master/resources/wiki/Preferences_ProfileDefaults_Distribution.png)
 
 Default Setting: Any
 
@@ -59,6 +67,8 @@ By default, ProfileCreator will not display expired certificates in the list of 
 # Default Managed Preferences Settings
 
 ### PayloadContent Style
+
+![PayloadContent Style](https://github.com/erikberglund/ProfileCreator/blob/master/resources/wiki/Preferences_ProfileDefaults_PayloadContentStyle.png)
 
 Default Setting: Profile
 
