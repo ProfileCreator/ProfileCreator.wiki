@@ -8,6 +8,8 @@
 
 # Editor
 
+![Editor](https://github.com/erikberglund/ProfileCreator/blob/master/resources/wiki/Preferences_Editor.png)
+
 ### Show Disabled Keys Separator
 
 Default Setting: Enabled
@@ -28,7 +30,7 @@ Default Setting: Enabled
 
 Default Setting: Disabled
 
-By default, if a preference within a manifest has a `pfm_title` configured, this will be displayed in the profile editor as the preference name rather than the real preference key name.  If you would instead prefer to see the preference names as they actually are, set this preference to 'true'.
+By default, if a preference within a manifest has a `pfm_title` configured, this will be displayed in the profile editor as the preference name rather than the real preference key name (`pfm_name`).  If you would instead prefer to see the preference names as they actually are, set this preference to 'true'.
 
 # XML
 
