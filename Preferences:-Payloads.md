@@ -21,11 +21,15 @@
 
 Default Setting: Enabled
 
+Show/hide the custom payload list.
+
 ### Show Apple Domains
 
 ![Apple Domains](https://github.com/erikberglund/ProfileCreator/blob/master/resources/wiki/Payloads_Bar_AppleDomains.png)
 
 Default Setting: Enabled
+
+Show/hide the Apple Domains payload list.
 
 ### Show Apple Managed Preferences
 
@@ -33,17 +37,23 @@ Default Setting: Enabled
 
 Default Setting: Enabled
 
+Show/hide the Apple Managed Preferences payload list.
+
 ### Show Application Managed Preferences
 
 ![Application Managed Preferences](https://github.com/erikberglund/ProfileCreator/blob/master/resources/wiki/Payloads_Bar_ApplicationManagedPreferences.png)
 
 Default Setting: Enabled
 
+Show/hide the Application Managed Preferences payload list.
+
 ### Show Application Managed Preferences Local
 
 ![Application Managed Preferences Local](https://github.com/erikberglund/ProfileCreator/blob/master/resources/wiki/Payloads_Bar_ApplicationManagedPreferencesLocal.png)
 
 Default Setting: Disabled
+
+Show/hide the Application Managed Preferences Local payload list.
 
 # Payload Library Display Settings
 
