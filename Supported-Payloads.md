@@ -37,6 +37,7 @@ Payload | iOS | macOS | tvOS
 ![DNS Proxy](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.dnsProxy.managed.png)DNS Proxy | :ballot_box_with_check: | |
 ![Dock](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.dock.png)Dock | | :ballot_box_with_check: |
 ![Domains](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.domains.png)Domains | :ballot_box_with_check: | :ballot_box_with_check: |
+![Education](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.education.png)Education | :ballot_box_with_check: | :ballot_box_with_check: |
 ![Energy Saver](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.MCX-EnergySaver.png)Energy Saver | | :ballot_box_with_check: |
 ![Exchange](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.eas.account.png)Exchange | :ballot_box_with_check: | :ballot_box_with_check: |
 ![Extensions](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.NSExtension.png)Extensions | | :ballot_box_with_check: |
