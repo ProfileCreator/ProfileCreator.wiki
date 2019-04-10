@@ -75,3 +75,45 @@ Default Setting: Profile
 Determines ProfileCreator's default profile style export settings.  Profiles can be exported either in Apple's standard 'Profile' format (for Apple preference domains) or 'MCX' format (for third-party domains).
 
 # Default Profile Display Settings
+
+### Show Payload Keys
+
+#### Hidden (keys)
+
+Default Setting: Disabled
+
+By default, ProfileCreator will not show any hidden preferences that may exist in the payload.  Enable this option to see these hidden preference keys.
+
+#### Customized (keys)
+
+Default Setting: Enabled
+
+Show/hide all customized preference keys.
+
+#### Disabled (keys)
+
+Default Setting: Enabled
+
+Show/hide all disabled preferences keys.
+
+#### Supervised (keys)
+
+Show/hide all supervised (iOS) keys.
+
+#### User Approved (keys)
+
+Show/hide all user approved / MDM (macOS) keys.
+
+### Show Platform
+
+#### iOS (keys)
+
+Show/hide all iOS preference keys.
+
+#### macOS (keys)
+
+Show/hide all macOS preference keys.
+
+#### tvOS (keys)
+
+Show/hide all tvOS preference keys.
