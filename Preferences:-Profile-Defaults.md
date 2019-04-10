@@ -11,8 +11,18 @@
   * [PayloadContent Style](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Profile-Defaults#payloadcontent-style)
 * [Default Profile Display Settings](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Profile-Defaults#default-profile-display-settings)
   * [Show Payload Keys](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Profile-Defaults#show-payload-keys)
+    * [Hidden]()
+    * [Customized]()
+    * [Disabled]()
+    * [Supervised]()
+    * [User Approved]()
   * [Show Platform](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Profile-Defaults#show-platform)
+    * [iOS]()
+    * [macOS]()
+    * [tvOS]()
   * [Show Scope](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Profile-Defaults#show-scope)
+    * [User]()
+    * [System]()
 
 ![Profile Defaults](https://github.com/erikberglund/ProfileCreator/blob/master/resources/wiki/Preferences_ProfileDefaults.png)
 
