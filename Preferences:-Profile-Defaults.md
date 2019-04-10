@@ -58,7 +58,7 @@ If enabled, ProfileCreator will present eligible certificates found in Keychain 
 
 * #### Include Certificates from System Keychain
 
-Default Setting: Enabled
+Default Setting: Disabled
 
 By default, ProfileCreator will include certificates from the System Keychain.  
 
