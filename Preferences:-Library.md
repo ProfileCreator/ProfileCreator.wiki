@@ -2,7 +2,7 @@
   * [Profile Library Path](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Library#profile-library-path)
   * [Profile Group Library Path](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Library#profile-group-library-path)
   * [Profile Library Configuration Files](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Library#profile-library-configuration-files)
-    * [File Name Format](https://github.com/erikberglund/ProfileCreator/blob/master/resources/wiki/Preferences:-Library#file-name-format)
+    * [File Name Format](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Library#file-name-format)
 
 # Library
 
