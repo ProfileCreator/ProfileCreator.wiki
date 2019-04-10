@@ -80,7 +80,7 @@ By default, ProfileCreator will not display expired certificates in the list of 
 
 ![PayloadContent Style](https://github.com/erikberglund/ProfileCreator/blob/master/resources/wiki/Preferences_ProfileDefaults_PayloadContentStyle.png)
 
-Default Setting: Profile
+Default Setting: `Profile`
 
 Determines ProfileCreator's default profile style export settings.  Profiles can be exported either in Apple's standard 'Profile' format (for Apple preference domains) or 'MCX' format (for third-party domains).
 
@@ -108,9 +108,13 @@ Show/hide all disabled preferences keys.
 
 #### Supervised (keys)
 
+Default Setting: Enabled
+
 Show/hide all supervised (iOS) keys.
 
 #### User Approved (keys)
+
+Default Setting: Enabled
 
 Show/hide all user approved / MDM (macOS) keys.
 
@@ -118,13 +122,19 @@ Show/hide all user approved / MDM (macOS) keys.
 
 #### iOS (keys)
 
+Default Setting: Enabled
+
 Show/hide all iOS preference keys.
 
 #### macOS (keys)
 
+Default Setting: Enabled
+
 Show/hide all macOS preference keys.
 
 #### tvOS (keys)
+
+Default Setting: Enabled
 
 Show/hide all tvOS preference keys.
 
@@ -134,4 +144,10 @@ Show/hide all tvOS preference keys.
 
 Default Setting: Enabled
 
+Show/hide user scope preferences.
+
 #### System
+
+Default Setting: Enabled
+
+Show/hide system scope preferences.
