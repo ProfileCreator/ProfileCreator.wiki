@@ -58,7 +58,7 @@ Payload | iOS | macOS | tvOS
 ![Mail](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.mail.managed.png)Mail | :ballot_box_with_check: | :ballot_box_with_check: |
 ![Messages AIM](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.AIM.account.png)Messages: AIM | | :ballot_box_with_check: |
 ![Messages Jabber](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.jabber.account.png)Messages: Jabber | | :ballot_box_with_check: |
-![Mobile Accounts](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.MCX-MobileAccounts.png)Mobile Accounts | | :negative_squared_cross_mark: |
+![Mobile Accounts](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.MCX-MobileAccounts.png)Mobile Accounts | | :ballot_box_with_check: |
 ![Network Usage Rules](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.networkusagerules.png)Network Usage Rules | :ballot_box_with_check: | |
 ![Notifications](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.notificationsettings.png)Notifications | :ballot_box_with_check: | |
 ![Parental Controls]()Parental Controls | | :ballot_box_with_check: |
@@ -79,7 +79,7 @@ Payload | iOS | macOS | tvOS
 ![System Policy Control](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.systempolicy.control.png)System Policy Control | | :ballot_box_with_check: |
 ![System Preferences](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.systempreferences.png)System Preferences | | :ballot_box_with_check: |
 ![Time Machine](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.MCX.TimeMachine.png)Time Machine | | :ballot_box_with_check: |
-![Time Server](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.MCX-TimeServer.png)Time Server | | :negative_squared_cross_mark: |
+![Time Server](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.MCX-TimeServer.png)Time Server | | :ballot_box_with_check: |
 ![Web Clips](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.webClip.managed.png)Web Clips | :ballot_box_with_check: | :ballot_box_with_check: |
 ![Wi-Fi](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.wifi.managed.png)Wi-Fi | | :ballot_box_with_check: |
 ![Xsan](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.xsan.png)Xsan | | :ballot_box_with_check: |
@@ -88,10 +88,11 @@ Payload | iOS | macOS | tvOS
 
 Payload | iOS | macOS | tvOS
 ------------ | ------------- | ------------- | -------------
-![AirDrop](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.apple.NetworkBrowser.png)AirDrop | | :ballot_box_with_check: |
+![AirDrop](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApple/com.apple.NetworkBrowser.png)AirDrop | | :ballot_box_with_check: |
 Desktop Services | | :ballot_box_with_check: |
 Global Preferences | | :ballot_box_with_check: |
-![Spotlight](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.apple.Spotlight.png)Spotlight | | :ballot_box_with_check: |
+![Safari](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApple/com.apple.Safari.png)[Safari](https://www.apple.com/safari/) | | :ballot_box_with_check: |
+![Spotlight](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApple/com.apple.Spotlight.png)Spotlight | | :ballot_box_with_check: |
 
 ## Application Managed Preferences
 
