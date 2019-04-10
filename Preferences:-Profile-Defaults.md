@@ -11,18 +11,18 @@
   * [PayloadContent Style](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Profile-Defaults#payloadcontent-style)
 * [Default Profile Display Settings](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Profile-Defaults#default-profile-display-settings)
   * [Show Payload Keys](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Profile-Defaults#show-payload-keys)
-    * [Hidden]()
-    * [Customized]()
-    * [Disabled]()
-    * [Supervised]()
-    * [User Approved]()
+    * [Hidden](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Profile-Defaults#hidden)
+    * [Customized](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Profile-Defaults#customized)
+    * [Disabled](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Profile-Defaults#disabled)
+    * [Supervised](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Profile-Defaults#supervised)
+    * [User Approved](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Profile-Defaults#user-approved)
   * [Show Platform](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Profile-Defaults#show-platform)
-    * [iOS]()
-    * [macOS]()
-    * [tvOS]()
+    * [iOS](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Profile-Defaults#ios-keys)
+    * [macOS](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Profile-Defaults#macos-keys)
+    * [tvOS](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Profile-Defaults#tvos-keys)
   * [Show Scope](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Profile-Defaults#show-scope)
-    * [User]()
-    * [System]()
+    * [User](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Profile-Defaults#user)
+    * [System](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Profile-Defaults#system)
 
 ![Profile Defaults](https://github.com/erikberglund/ProfileCreator/blob/master/resources/wiki/Preferences_ProfileDefaults.png)
 
@@ -127,3 +127,11 @@ Show/hide all macOS preference keys.
 #### tvOS (keys)
 
 Show/hide all tvOS preference keys.
+
+### Show Scope
+
+#### User
+
+Default Setting: Enabled
+
+#### System
