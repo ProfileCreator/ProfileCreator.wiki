@@ -40,13 +40,13 @@ ProfileCreator supports third-party apps and services so that anyone can quickly
 
 ### Open-source ProfileManifests Framework based on Apple's Manifest Format
 
-Powering ProfileCreator is the [ProfileManifests framework](https://github.com/erikberglund/ProfileManifests), which supplies all the payloads and preferences within the app.  These manifests are based on [Apple's documented manifest format](), however ProfileCreator expands on this.
+Powering ProfileCreator is the [ProfileManifests framework](https://github.com/erikberglund/ProfileManifests), which supplies all the payloads and preferences within the app.  These manifests are based on [Apple's documented manifest format](https://developer.apple.com/library/archive/documentation/MacOSXServer/Conceptual/Preference_Manifest_Files), however ProfileCreator expands on this.
 
 Anyone who wishes to contribute to the project can fork the [ProfileManifests repo](https://github.com/erikberglund/ProfileManifests) and submit a pull request.
 
 ### Export Configuration Profiles in Both Profile and MCX Styles
 
-
+ProfileCreator supports exporting profiles in both Apple's standard profile style, as well as MCX.  If your intention is to import a profile without Apple payloads, you'll want to use MCX, as this is the format used for the 'Custom Settings' payload.
 
 See how to [switch profile payload styles, here](https://github.com/erikberglund/ProfileCreator/wiki/Switch-Profile-Payload-Styles).
 
@@ -54,11 +54,13 @@ For how to [import MCX-style profiles into an MDM, click here]().
 
 ### Preference Dependencies
 
-In some cases, preferences require other preferences in order to behave correctly.  Profile 
+In some cases, preferences require other preferences in order to behave correctly.  ProfileCreator will inform you in the GUI if and when a preference requires one or more preferences to also be present and/or have a particular value.
+
+To avoid potential issues, any preferences that have unresolved dependencies will automatically be excluded from exported profiles.
 
 ### Profile Code Signing
 
-When exporting 
+ProfileCreator can be configured to sign exported profiles with certificates from the Keychain.  By signing a profile, this makes the profile read-only.  This is most useful when you wish to import a profile into an MDM to avoid having the profile altered.
 
 ### Import Profiles into MDM 
 
