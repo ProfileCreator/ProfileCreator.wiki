@@ -1,5 +1,5 @@
-* [Add a Payload]()
-* [Add Duplicate Payloads]()
+* [Add a Payload](https://github.com/erikberglund/ProfileCreator/wiki/Add-a-Payload#add-a-payload)
+* [Add Duplicate Payloads](https://github.com/erikberglund/ProfileCreator/wiki/Add-a-Payload#add-duplicate-payloads)
 
 ### Add a Payload
 
