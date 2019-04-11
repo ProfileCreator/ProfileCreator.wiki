@@ -12,7 +12,7 @@
 
 Default Setting: Disabled
 
-If you wish to contribute to the project, enable this preference.  This will allow you build new or update existing manifests.  With the Developer menu available, you can manually trigger ProfileCreator to reload them.
+If you wish to contribute to the project, enable this preference.  This will allow you build new or update existing manifests, which you can then display in ProfileCreator by reloading them from the menu.
 
 ![Developer Menu](https://github.com/erikberglund/ProfileCreator/blob/master/resources/wiki/Menu_Developer.png)
 
