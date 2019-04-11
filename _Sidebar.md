@@ -15,6 +15,8 @@
 * [[Add & Configure Preferences]]
 * [[Save a Profile]]
 * [[Organize Profiles]]
+* [[Export a Profile]]
+* [[Export a .plist]]
 
 ### Profile Options
 * [[Switch Profile Payload Views]]
