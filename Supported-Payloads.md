@@ -62,7 +62,7 @@ Payload | iOS | macOS | tvOS
 ![Mobile Accounts](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.MCX-MobileAccounts.png)Mobile Accounts | | :ballot_box_with_check: |
 ![Network Usage Rules](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.networkusagerules.png)Network Usage Rules | :ballot_box_with_check: | |
 ![Notifications](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.notificationsettings.png)Notifications | :ballot_box_with_check: | |
-![Parental Controls]()Parental Controls | | :ballot_box_with_check: |
+![Parental Controls](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/ParentalControls.png)Parental Controls | | :ballot_box_with_check: |
 ![Passcode](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.mobiledevice.passwordpolicy.png)Passcode | :ballot_box_with_check: | :ballot_box_with_check: |
 ![PPPC](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.TCC.configuration-profile-policy.png)Privacy Preferences Policy Control | | :ballot_box_with_check: |
 ![Profile Removal](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.profileRemovalPassword.png)Profile Removal | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check:
