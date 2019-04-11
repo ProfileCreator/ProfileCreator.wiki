@@ -53,16 +53,32 @@ Show/hide the Application Managed Preferences payload list.
 
 Default Setting: Disabled
 
-Show/hide the Application Managed Preferences Local payload list.
+Show/hide the Application Managed Preferences Local payload list.  This feature is still in development.  The idea is to achieve functionality similar to [mcxToProfile](https://github.com/timsutton/mcxToProfile) to read local .plist files, take the preferences and incorporate them into a profile.
 
 # Payload Library Display Settings
 
 ### Show Domain as Title
 
+Default Setting: Disabled
+
+By default, payloads from the sidebar display the user-friendly name (`pfm_title`).  If you wish to instead show the payload domain name (`pfm_name`), enable this preference.
+
 ### Show Local Preferences For Applications Only
+
+Default Setting: Enabled
+
+If you choose to enable [Show Application Managed Preferences Local](), leaving this preference enabled will only display payloads for locally-installed applications.  Alternatively, if you disable this preference all detected payloads will be displayed.
 
 # Payload Manifests
 
 ### Automatically check for updates (on launch)
 
+Default Setting: Enabled
+
+By default, when ProfileCreator is launched it will automatically check with the [ProfileManifests](https://github.com/erikberglund/ProfileManifests) repo for updates.
+
 ### Automatically download available updates
+
+Default Setting: Enabled
+
+By default, if ProfileCreator detects updates are available from the [ProfileManifests](https://github.com/erikberglund/ProfileManifests) repo it will automatically download them.
