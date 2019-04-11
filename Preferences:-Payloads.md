@@ -67,7 +67,7 @@ By default, payloads from the sidebar display the user-friendly name (`pfm_title
 
 Default Setting: Enabled
 
-If you choose to enable [Show Application Managed Preferences Local](), leaving this preference enabled will only display payloads for locally-installed applications.  Alternatively, if you disable this preference all detected payloads will be displayed.
+If you choose to enable [Show Application Managed Preferences Local](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Payloads#show-application-managed-preferences-local), leaving this preference enabled will only display payloads for locally-installed applications.  Alternatively, if you disable this preference all detected payloads will be displayed.
 
 # Payload Manifests
 
