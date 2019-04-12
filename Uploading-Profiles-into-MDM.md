@@ -1,5 +1,8 @@
 You may be wondering, "why would I want to upload profiles created with ProfileCreator into an MDM?  My MDM already has a profile builder."
 
+* [Pros & Cons](https://github.com/erikberglund/ProfileCreator/wiki/Uploading-Profiles-into-MDM#pros--cons)
+* [Create Read-Only Profiles](https://github.com/erikberglund/ProfileCreator/wiki/Uploading-Profiles-into-MDM#create-read-only-profiles)
+
 ## Pros & Cons
 
 ### Pro 1: Manage Individual Apple Domain Preferences 
@@ -28,7 +31,7 @@ Navigating to the Profiles System Preferences pane, any profiles deployed by you
 
 If you happen to restrict users from accessing the Profiles pane, this is a non-issue.
 
-## Creating Read-Only Profiles
+## Create Read-Only Profiles
 
 If you are trying to manage Apple payloads, then you will need to create read-only profiles in order to upload them into your MDM.  This requires signing your profile(s) created with ProfileCreator.
 
