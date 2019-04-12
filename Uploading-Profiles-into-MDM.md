@@ -4,11 +4,7 @@ You may be wondering, "why would I want to upload profiles created with ProfileC
 
 ### Pro 1: Manage Individual Apple Domain Preferences 
 
-One of the benefits of creating profiles with ProfileCreator outside of your MDM is that you can choose to manage only certain preferences within a given Apple payload.  Both Apple and MDMs that provide profile GUI tools forcibly include many preferences you may not wish to manage.  As a result, you have to make a lot more decisions about your profiles.
-
-Enabling the Login Window payload in Jamf, for example, requires you to include and make decisions on _all_ available preferences that can be managed by the payload.
-
-In at least one case - the Security & Privacy payload in Jamf -, the specified payload includes an entirely unrelated payload (Login Window), even though it's not within the scope of what you want to manage.  As a result, you can unintentionally create unexpected issues when two profiles are configured to handle the same domain that have a `pfm_interaction` of `exclusive`, as they can't be combined.
+[Click here](https://github.com/erikberglund/ProfileCreator/wiki/Benefits-of-ProfileCreator#manage-individual-preferences) for more info.
 
 ### Pro 2: Easily Create Third-Party Application Profiles via the Custom Settings Payload
 
@@ -16,7 +12,7 @@ Because ProfileCreator supports a number of third-party application preferences,
 
 Any MCX-formatted profiles will automatically be populated in the Custom Settings payload.  [Click here for how to switch profile styles in Profile Creator](https://github.com/erikberglund/ProfileCreator/wiki/Switch-Profile-Payload-Styles#profile--managed-preference-mcx-options).
 
-This also avoids having to create and maintain separate .plist files to upload into your MDM.
+Alternatively, you can choose to export preferences as a plist.  See [this page](https://github.com/erikberglund/ProfileCreator/wiki/Export-a-.plist) for more info.
 
 ### Pro 3: Add Version Control to Your Profiles
 
@@ -28,7 +24,7 @@ If you choose to sign your profiles made with ProfileCreator, this makes the pro
 
 ### Con 2: Apple Domain Read-Only Profiles Can Be Removed by Users
 
-Navigating to the Profiles System Preferences pane, any profiles deployed by your MDM cannot be removed via the GUI.  Read-only profiles deployed by your MDM *can* be removed.  However, once your MDM detects the profile is missing it will automatically redeploy it.
+Navigating to the Profiles System Preferences pane, any profiles deployed by your MDM cannot be removed via the GUI.  Read-only profiles deployed by your MDM *can* be removed (so long as they have admin rights).  However, once your MDM detects the profile is missing, it will automatically redeploy it.
 
 If you happen to restrict users from accessing the Profiles pane, this is a non-issue.
 
@@ -38,7 +34,7 @@ If you are trying to manage Apple payloads, then you will need to create read-on
 
 To do this, it's recommended that you use an Apple Developer ID certificate.  This will need to be installed into Keychain Access on the machine running ProfileCreator.
 
-Note that this is *not* required for third-party payloads.  These would fall under the "Custom Settings" payload, which you can configure by [switching the PayloadContent Style to **MCX**](https://github.com/erikberglund/ProfileCreator/wiki/Switch-Profile-Payload-Styles).
+Note that this is *not* required for third-party payloads, as this would fall under the "Custom Settings" payload, which you can configure by [switching the PayloadContent Style to **MCX**](https://github.com/erikberglund/ProfileCreator/wiki/Switch-Profile-Payload-Styles).
 
 ### 1) Get a Certificate
 
