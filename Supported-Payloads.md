@@ -107,6 +107,7 @@ Payload | iOS | macOS | tvOS
 [Crypt](https://github.com/grahamgilbert/crypt) | | :ballot_box_with_check: |
 ![DTXS](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.sqwarq.DetectX-Swift.png)[DetectX Swift](https://sqwarq.com/detectx/) | | :ballot_box_with_check: |
 ![Enterprise Connect](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.apple.Enterprise-Connect.png)Enterprise Connect | | :ballot_box_with_check: |
+![FCPX](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.apple.FinalCut.png)[Final Cut Pro](https://itunes.apple.com/us/app/final-cut-pro/id424389933?mt=12) | | :ballot_box_with_check: |
 ![Firefox](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/org.mozilla.firefox.png)[Firefox](https://www.mozilla.org/en-US/firefox/) | | :ballot_box_with_check: |
 ![GarageBand](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.apple.garageband10.png)[GarageBand](https://itunes.apple.com/us/app/garageband/id682658836?mt=12) | | :ballot_box_with_check: |
 ![Google Chrome](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.google.Chrome.png)[Google Chrome](https://www.google.com/chrome/) | | :ballot_box_with_check: |
