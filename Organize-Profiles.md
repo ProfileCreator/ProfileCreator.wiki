@@ -1,5 +1,7 @@
-* [All Profiles]()
-* [Library Groups]()
+* [All Profiles](https://github.com/erikberglund/ProfileCreator/wiki/Organize-Profiles#all-profiles)
+* [Library Groups](https://github.com/erikberglund/ProfileCreator/wiki/Organize-Profiles#library-groups)
+  * [Create a Library Group](https://github.com/erikberglund/ProfileCreator/wiki/Organize-Profiles#create-a-library-group)
+  * [Organize Profiles in Library Groups](https://github.com/erikberglund/ProfileCreator/wiki/Organize-Profiles#organize-profiles-in-library-groups)
 
 ## All Profiles
 
