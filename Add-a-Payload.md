@@ -3,7 +3,7 @@
 
 ### Add a Payload
 
-To add a payload to a profile, choose a desired payload from the list of all payloads and click the **Add** button.  This will move the payload to the list of active payloads.
+To add a payload to a profile, choose a desired payload from the list of all payloads in the [Profile Builder](https://github.com/erikberglund/ProfileCreator/wiki/ProfileCreator-Interface#profile-builder) and click the **Add** button.  This will move the payload to the list of active payloads.
 
 ![Add Payload](https://github.com/erikberglund/ProfileCreator/blob/master/resources/wiki/Builder_PayloadAdd_Highlighted.png)
 
