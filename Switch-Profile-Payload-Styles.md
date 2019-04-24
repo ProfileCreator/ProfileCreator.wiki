@@ -1,5 +1,5 @@
-* [Profile & Managed Preference (MCX) Options]()
-  * [Switch Styles]()
+* [Profile & Managed Preference (MCX) Options](https://github.com/erikberglund/ProfileCreator/wiki/Switch-Profile-Payload-Styles#profile--managed-preference-mcx-options)
+  * [Switch Styles](https://github.com/erikberglund/ProfileCreator/wiki/Switch-Profile-Payload-Styles#switch-styles)
   * [Profile vs. MCX Formatting]()
 
 ## Profile & Managed Preference (MCX) Options
