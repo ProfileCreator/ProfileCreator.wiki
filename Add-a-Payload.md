@@ -15,7 +15,7 @@ Alternatively, to remove a payload, select the payload from the list of active p
 
 Some payloads allow configuring multiple payloads of the same type within a profile.  This is useful, for example, when you wish to configure credentials for more than Wi-Fi network.
 
-To add more than one payload of a particular type, with the payload added, click the + plus button at the top left of the Profile Builder window or below the Remove payload button.
+To add more than one payload of a particular type, with the payload added, click the + plus button at the top left of the [Profile Builder](https://github.com/erikberglund/ProfileCreator/wiki/ProfileCreator-Interface#profile-builder) window or below the Remove payload button.
 
 ![Add Duplicate Payload](https://github.com/erikberglund/ProfileCreator/blob/master/resources/wiki/Builder_PayloadAdd_Duplicate.png)
 
