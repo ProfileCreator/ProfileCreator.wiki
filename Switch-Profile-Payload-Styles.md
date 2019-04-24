@@ -1,3 +1,7 @@
+* [Profile & Managed Preference (MCX) Options]()
+  * [Switch Styles]()
+  * [Profile vs. MCX Formatting]()
+
 ## Profile & Managed Preference (MCX) Options
 
 By default, all added preference keys are formatted in **Profile** style.  This style is required for all Apple Domain payloads.
