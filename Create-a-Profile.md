@@ -4,7 +4,7 @@ From the [ProfileCreator Library](https://github.com/erikberglund/ProfileCreator
 
 ![Library Buttons](https://github.com/erikberglund/ProfileCreator/blob/master/resources/wiki/Library_Buttons.png)
 
-A new Profile Builder window will appear.
+A new [Profile Builder](https://github.com/erikberglund/ProfileCreator/wiki/ProfileCreator-Interface#profile-builder) window will appear.
 
 ![New Profile Builder Window](https://github.com/erikberglund/ProfileCreator/blob/master/resources/wiki/Builder_General_New1.png)
 
