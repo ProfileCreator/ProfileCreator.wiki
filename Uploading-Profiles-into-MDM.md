@@ -27,7 +27,7 @@ If you choose to sign your profiles made with ProfileCreator, this makes the pro
 
 ### Con 2: Apple Domain Read-Only Profiles Can Be Removed by Users
 
-Navigating to the Profiles System Preferences pane, any profiles deployed by your MDM cannot be removed via the GUI.  Read-only profiles deployed by your MDM *can* be removed (so long as they have admin rights).  However, once your MDM detects the profile is missing, it will automatically redeploy it.
+Navigating to the Profiles System Preferences pane, any profiles deployed by your MDM cannot be removed via the GUI.  Read-only profiles deployed by your MDM *can* be removed by users (so long as they have admin rights).  However, once your MDM detects the profile is missing, it will automatically redeploy it.
 
 If you happen to restrict users from accessing the Profiles pane, this is a non-issue.
 
