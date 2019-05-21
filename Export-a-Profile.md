@@ -1,3 +1,6 @@
+- [Export](https://github.com/erikberglund/ProfileCreator/wiki/Export-a-Profile#export)
+  - [Export Options](https://github.com/erikberglund/ProfileCreator/wiki/Export-a-Profile#export-options)
+
 ## Export
 
 To export a profile, select 'Export' from the File menu (⌘E).
