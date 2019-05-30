@@ -1,4 +1,4 @@
-If you wish to export your configured preference keys and preferences into a .plist, rather than a profile, click the 'Share' button from the Editor window and select Export Plist.
+If you wish to export your configured preference keys and preferences into a .plist, rather than a profile, click and hold the 'Share' button from the Editor window and select Export Plist.
 
 This makes it easier to import your desired preferences into the 'Custom Settings' payload in an MDM.
 
