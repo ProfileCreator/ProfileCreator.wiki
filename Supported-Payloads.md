@@ -93,6 +93,9 @@ Payload | iOS | macOS | tvOS
 ![AirDrop](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApple/com.apple.NetworkBrowser.png)AirDrop | | :ballot_box_with_check: |
 Desktop Services | | :ballot_box_with_check: |
 Global Preferences | | :ballot_box_with_check: |
+![Keynote](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApple/com.apple.iWork.Keynote.png)[Keynote](https://apps.apple.com/us/app/keynote/id409183694) | | :ballot_box_with_check: |
+![Numbers](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApple/com.apple.iWork.Numbers.png)[Numbers](https://itunes.apple.com/us/app/numbers/id409203825) | | :ballot_box_with_check: |
+![Pages](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApple/com.apple.iWork.Pages.png)[Pages](https://itunes.apple.com/us/app/pages/id409201541) | | :ballot_box_with_check: |
 ![Safari](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApple/com.apple.Safari.png)[Safari](https://www.apple.com/safari/) | | :ballot_box_with_check: |
 ![Spotlight](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApple/com.apple.Spotlight.png)Spotlight | | :ballot_box_with_check: |
 
