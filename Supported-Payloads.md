@@ -141,7 +141,7 @@ Payload | iOS | macOS | tvOS
 ![NoMAD Shares](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/menu.nomad.shares.png)[NoMAD Shares](https://nomad.menu/help/nomad-shares-menu/) | | :ballot_box_with_check: |
 ![Platypus](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/org.sveinbjorn.Platypus.png)[Platypus](https://sveinbjorn.org/platypus) | | :ballot_box_with_check: |
 [Sal](https://github.com/salopensource/sal) | | :ballot_box_with_check: |
-![Santa](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.google.santa.png)[Santa](https://github.com/google/santa) | | :negative_squared_cross_mark: |
+![Santa](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.google.santa.png)[Santa](https://github.com/google/santa) | | :ballot_box_with_check: |
 ![Skype](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.skype.skype.png)[Skype](https://www.skype.com/en/) | | :ballot_box_with_check: |
 ![Skype for Business](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.microsoft.SkypeForBusiness.png)[Skype for Business](https://www.skype.com/en/business/) | | :ballot_box_with_check: |
 ![TextEdit](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.apple.TextEdit.png)TextEdit | | :ballot_box_with_check: |
