@@ -132,6 +132,7 @@ Payload | iOS | macOS | tvOS
 ![MS Remote Desktop](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.microsoft.rdc.macos.png)[Microsoft Remote Desktop](https://itunes.apple.com/us/app/microsoft-remote-desktop-10/id1295203466) | | :ballot_box_with_check: |
 ![MS Word](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.microsoft.Word.png)[Microsoft Word](https://itunes.apple.com/us/app/microsoft-word/id462054704?mt=12) | | :ballot_box_with_check: |
 ![Munki](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/ManagedInstalls.png)[Munki](https://github.com/munki/munki/) | | :ballot_box_with_check: |
+![MunkiAdmin](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.hjuutilainen.MunkiAdmin.png)[MunkiAdmin](https://github.com/hjuutilainen/munkiadmin) | | :negative_squared_cross_mark: |
 ![MunkiReport](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/MunkiReport.png)[MunkiReport](https://github.com/munkireport/munkireport-php) | | :ballot_box_with_check: |
 ![NoMAD](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.trusourcelabs.NoMAD.png)[NoMAD](https://nomad.menu/) | | :ballot_box_with_check: |
 ![NoMAD Login](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/menu.nomad.login.ad.png)[NoMAD Login](https://gitlab.com/orchardandgrove-oss/NoMADLogin-AD) | | :ballot_box_with_check: |
@@ -140,6 +141,7 @@ Payload | iOS | macOS | tvOS
 ![NoMAD Shares](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/menu.nomad.shares.png)[NoMAD Shares](https://nomad.menu/help/nomad-shares-menu/) | | :ballot_box_with_check: |
 ![Platypus](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/org.sveinbjorn.Platypus.png)[Platypus](https://sveinbjorn.org/platypus) | | :ballot_box_with_check: |
 [Sal](https://github.com/salopensource/sal) | | :ballot_box_with_check: |
+![Santa](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.google.santa.png)[Santa](https://github.com/google/santa) | | :negative_squared_cross_mark: |
 ![Skype](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.skype.skype.png)[Skype](https://www.skype.com/en/) | | :ballot_box_with_check: |
 ![Skype for Business](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.microsoft.SkypeForBusiness.png)[Skype for Business](https://www.skype.com/en/business/) | | :ballot_box_with_check: |
 ![TextEdit](https://github.com/erikberglund/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.apple.TextEdit.png)TextEdit | | :ballot_box_with_check: |
