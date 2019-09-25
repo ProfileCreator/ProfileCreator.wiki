@@ -26,6 +26,7 @@ Payload | iOS | macOS | tvOS
 ![Autonomous Single App Mode](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.asam.png)Autonomous Single App Mode | | :ballot_box_with_check: |
 ![Calendar](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.caldav.account.png)Calendar | :ballot_box_with_check: | :ballot_box_with_check: |
 ![Cellular](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.cellular.png)Cellular | :ballot_box_with_check: | |
+![PEM](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.security.pkcs1.png)Certificate PEM | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check:
 ![PKCS1](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.security.pkcs1.png)Certificate PKCS1 | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check:
 ![PKCS12](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.security.pkcs12.png)Certificate PKCS12 | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check:
 ![Cert Transparency](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.security.certificatetransparency.png)Certificate Transparency | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check:
