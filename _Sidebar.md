@@ -16,6 +16,7 @@
 * [[Organize Profiles]]
 * [[Export a Profile]]
 * [[Export a .plist]]
+* [[Merging Profiles]]
 
 ### Profile Options
 * [[Switch Profile Payload Views]]
