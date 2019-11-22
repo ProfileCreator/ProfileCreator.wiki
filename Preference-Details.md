@@ -15,29 +15,34 @@ There are a number of details that can be associated with preferences within a p
 
 Displayed adjacent to the preference name when either the app or OS has deprecated a particular preference. Wherever possible, additional details are provided about the preference(s) to use instead.
 
-![https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preference_Details_Deprecated.png]
+![Deprecation](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preference_Details_Deprecated.png)
 
 ### Documentation
 [`pfm_documentation_url`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format):
 
+![Documentation](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preference_Details_Documentation.png)
 
+### Minimum App Version
+[`pfm_app_min`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format):
+
+![App min](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preference_Details_MinApp.png)
 
 ### Minimum OS Version
-
+[`pfm_ios_min`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format), [`pfm_macos_min`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format), [`pfm_tvos_min`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format):
 
 ### Note
 [`pfm_note`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format): 
 
+![Note](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preference_Details_Note.png)
 
 ### Preference Key Name
+[`pfm_name`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format):
 
+![Key Name](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preference_Details_KeyName.png)
+
+The actual name of the preference.  By default, a friendly preference name is displayed if present.  You can show the actual preference name by clicking the friendly preference name, hovering your mouse cursor over the preference name, or changing your settings to reveal 
 
 ### Preference Friendly Name
+[`pfm_title`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format):
 
-
-
-
-
-
-
-
+![Key Name Friendly](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preference_Details_KeyNameFriendly.png)
