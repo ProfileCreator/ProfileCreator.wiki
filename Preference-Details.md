@@ -55,4 +55,6 @@ The actual name of the preference.  By default, a friendly preference name is di
 ### Preference Default Value
 [`pfm_default`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format):
 
+![Preference Default Value](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preference_Details_ValueDefault.png)
+
 Where applicable, preferences have a defined default value based on the available documentation.  If not defined, this is usually enabled (checked) or in the case of a text field is blank.
