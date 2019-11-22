@@ -8,10 +8,12 @@ There are a number of details that can be associated with preferences within a p
 * [Note](https://github.com/ProfileCreator/ProfileCreator/wiki/Preference-Details#note)
 * [Preference Key Name](https://github.com/ProfileCreator/ProfileCreator/wiki/Preference-Details#preference-key-name)
 * [Preference Key Friendly Name](https://github.com/ProfileCreator/ProfileCreator/wiki/Preference-Details#preference-key-friendly-name)
+* [Preference Default Value](https://github.com/ProfileCreator/ProfileCreator/wiki/Preference-Details#preference-default-value)
 
 ### Description
 [`description`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format): 
 
+Brief description about what the preference manages.
 
 ### Deprecation
 [`pfm_app_deprecated`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format), [`pfm_ios_deprecated`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format), [`pfm_macos_deprecated`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format), [`pfm_tvos_deprecated `](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format)
@@ -49,3 +51,8 @@ The actual name of the preference.  By default, a friendly preference name is di
 [`pfm_title`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format):
 
 ![Key Name Friendly](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preference_Details_KeyNameFriendly.png)
+
+### Preference Default Value
+[`pfm_default`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format):
+
+Where applicable, preferences have a defined default value based on the available documentation.  If not defined, this is usually enabled (checked) or in the case of a text field is blank.
