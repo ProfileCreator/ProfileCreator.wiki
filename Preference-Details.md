@@ -9,6 +9,8 @@ There are a number of details that can be associated with preferences within a p
 * [Preference Key Name](https://github.com/ProfileCreator/ProfileCreator/wiki/Preference-Details#preference-key-name)
 * [Preference Key Friendly Name](https://github.com/ProfileCreator/ProfileCreator/wiki/Preference-Details#preference-key-friendly-name)
 * [Preference Default Value](https://github.com/ProfileCreator/ProfileCreator/wiki/Preference-Details#preference-default-value)
+* [Preference Value Range](https://github.com/ProfileCreator/ProfileCreator/wiki/Preference-Details#preference-value-range)
+* [Preference Value Units](https://github.com/ProfileCreator/ProfileCreator/wiki/Preference-Details#preference-value-units)
 
 ### Description
 [`description`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format): 
@@ -74,3 +76,14 @@ A friendly preference name. When configured, this is displayed for preferences r
 Where applicable, preferences have a defined default value based on the available documentation.  If not defined, this is usually enabled (checked) or in the case of a text field is blank.
 
 ![Preference Default Value](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preference_Details_ValueDefault.png)
+
+### Preference Value Range
+[`pfm_range_min`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format), [`pfm_range_max`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format):
+
+For numeric preference values, defines the available value range.
+
+### Preference Value Units
+
+[`pfm_value_unit`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format):
+
+Supplies additional information about the preference value format (ex. milliseconds, days, etc.)
