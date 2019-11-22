@@ -27,6 +27,8 @@ Displayed adjacent to the preference name when either the app or OS has deprecat
 
 ![Documentation](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preference_Details_Documentation.png)
 
+A small book icon that when clicked navigates to the configured documentation URL for the preference or payload.
+
 ### Minimum App Version
 [`pfm_app_min`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format):
 
@@ -39,6 +41,8 @@ Displayed adjacent to the preference name when either the app or OS has deprecat
 [`pfm_note`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format): 
 
 ![Note](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preference_Details_Note.png)
+
+Provides additional information and/or anecdotes regarding the preference.
 
 ### Preference Key Name
 [`pfm_name`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format):
