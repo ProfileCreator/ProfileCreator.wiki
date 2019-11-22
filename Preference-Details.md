@@ -3,8 +3,11 @@ There are a number of details that can be associated with preferences within a p
 * [Description](https://github.com/ProfileCreator/ProfileCreator/wiki/Preference-Details#description)
 * [Deprecation](https://github.com/ProfileCreator/ProfileCreator/wiki/Preference-Details#deprecation)
 * [Documentation](https://github.com/ProfileCreator/ProfileCreator/wiki/Preference-Details#documentation)
+* [Minimum App Version](https://github.com/ProfileCreator/ProfileCreator/wiki/Preference-Details#minimum-app-version)
 * [Minimum OS Version](https://github.com/ProfileCreator/ProfileCreator/wiki/Preference-Details#minimum-os-version)
 * [Note](https://github.com/ProfileCreator/ProfileCreator/wiki/Preference-Details#note)
+* [Preference Key Name](https://github.com/ProfileCreator/ProfileCreator/wiki/Preference-Details#preference-key-name)
+* [Preference Key Friendly Name](https://github.com/ProfileCreator/ProfileCreator/wiki/Preference-Details#preference-key-friendly-name)
 
 ### Description
 [`description`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format): 
@@ -42,7 +45,7 @@ Displayed adjacent to the preference name when either the app or OS has deprecat
 
 The actual name of the preference.  By default, a friendly preference name is displayed if present.  You can show the actual preference name by clicking the friendly preference name, hovering your mouse cursor over the preference name, or changing your settings to reveal 
 
-### Preference Friendly Name
+### Preference Key Friendly Name
 [`pfm_title`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format):
 
 ![Key Name Friendly](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preference_Details_KeyNameFriendly.png)
