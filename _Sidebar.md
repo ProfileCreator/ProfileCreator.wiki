@@ -12,6 +12,7 @@
 ### Creating Profiles
 * [[Create a Profile]]
 * [[Add a Payload]]
+  * [[Preference Documentation]]
 * [[Save a Profile]]
 * [[Organize Profiles]]
 * [[Export a Profile]]
