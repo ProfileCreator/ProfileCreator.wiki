@@ -82,8 +82,12 @@ Where applicable, preferences have a defined default value based on the availabl
 
 For numeric preference values, defines the available value range.
 
+![Preference Value Range](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preference_Details_ValueRange.png)
+
 ### Preference Value Units
 
 [`pfm_value_unit`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format):
 
 Supplies additional information about the preference value format (ex. milliseconds, days, etc.)
+
+![Preference Value Units](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preference_Details_ValueUnit.png)
