@@ -29,9 +29,10 @@ Displayed adjacent to a preference name when either the app or OS has deprecated
 ### Documentation
 [`pfm_documentation_url`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format):
 
-A small book icon that when clicked navigates to the configured documentation URL for the preference or payload. In some cases, the only documentation URL that exists is at the root level of the payload, which is not accessible from the GUI at this time.
+A small book icon that when clicked navigates to the configured documentation URL for the preference or payload. In some cases, the only documentation URL that exists is at the root level of the payload, which is not accessible from the GUI at this time.  [Enable the Developer menu](https://github.com/ProfileCreator/ProfileCreator/wiki/Preferences:-Advanced#show-developer-menu-in-menu-bar) to quickly access manifest files for more documentation info.
 
 ![Documentation](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preference_Details_Documentation.png)
+![Root Documentation URL](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preference_Details_DocumentationRoot.png)
 
 ### Minimum App Version
 [`pfm_app_min`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format):
@@ -51,9 +52,9 @@ The minimum OS version that supports a given preference.
 ### Note
 [`pfm_note`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format): 
 
-![Note](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preference_Details_Note.png)
-
 Provides additional information and/or anecdotes regarding the preference.
+
+![Note](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preference_Details_Note.png)
 
 ### Preference Key Name
 [`pfm_name`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format):
