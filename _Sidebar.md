@@ -25,11 +25,12 @@
 
 ### For MDM
 * [[Uploading Profiles into MDM]]
+* [[Uploading Plists into MDM]]
 
 ### Preferences
-* [General](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-General)
-* [Library](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Library)
-* [Editor](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Editor)
-* [Profile Defaults](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Profile-Defaults)
-* [Payloads](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Payloads)
-* [Advanced](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Advanced)
+* [General](https://github.com/ProfileCreator/ProfileCreator/wiki/Preferences:-General)
+* [Library](https://github.com/ProfileCreator/ProfileCreator/wiki/Preferences:-Library)
+* [Editor](https://github.com/ProfileCreator/ProfileCreator/wiki/Preferences:-Editor)
+* [Profile Defaults](https://github.com/ProfileCreator/ProfileCreator/wiki/Preferences:-Profile-Defaults)
+* [Payloads](https://github.com/ProfileCreator/ProfileCreator/wiki/Preferences:-Payloads)
+* [Advanced](https://github.com/ProfileCreator/ProfileCreator/wiki/Preferences:-Advanced)
