@@ -11,7 +11,7 @@ By default, any saved profiles live in **All Profiles**.  If you make many profi
 
 ## Library Groups
 
-Library Groups are just folders that profiles can be organized into.
+Library Groups are just folders that saved profiles can be organized into.
 
 ### Create a Library Group
 
@@ -22,6 +22,10 @@ From the ProfileCreator Library (main window), move your cursor over the Library
 Enter a name for the Library Group and click 'OK'.
 
 ![Create Library Group](https://github.com/erikberglund/ProfileCreator/blob/master/resources/wiki/Library_GroupCreation.png)
+
+Created Library Groups are stored in `~/Library/Application Support/ProfileCreator/Groups/Library` as a .pcgrp file (which is just .plist).
+
+![Library Group in Finder]()
 
 ### Organize Profiles in Library Groups
 
