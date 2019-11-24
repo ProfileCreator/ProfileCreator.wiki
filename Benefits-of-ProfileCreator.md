@@ -15,7 +15,7 @@ At the heart of ProfileCreator is a user-friendly interface which makes it easy 
 
 Additionally, you can seamlessly switch between the graphical interface and the resulting XML code.  For admins, this a very useful tool for quickly seeing what a profile will look like before it's created.  For those less familiar with configuration profiles, this provides a window into what's actually happening behind the scenes when configuring profile preferences.
 
-See how to [switch between graphical and XML views, here](https://github.com/erikberglund/ProfileCreator/wiki/Switch-Profile-Payload-Views).
+See how to [switch between graphical and XML views, here](https://github.com/ProfileCreator/ProfileCreator/wiki/Switch-Profile-Payload-Views).
 
 ### Manage Individual Preferences 
 
@@ -28,7 +28,7 @@ If you've used either Profile Manager, Apple Configurator 2, or an MDM to build 
 
 In ProfileCreator, simply click the + button next to each preference you want to manage in your configuration profile.
 
-See how to [add & configure preferences, here.](https://github.com/erikberglund/ProfileCreator/wiki/Add-%26amp%3B-Configure-Preferences)
+See how to [add & configure preferences, here.](https://github.com/ProfileCreator/ProfileCreator/wiki/Add-%26amp%3B-Configure-Preferences)
 
 ### Manage Third-Party App Preferences w/o the Sleuthing
 
@@ -40,15 +40,15 @@ ProfileCreator supports third-party apps and services so that anyone can quickly
 
 ### Open-source ProfileManifests Framework based on Apple's Manifest Format
 
-Powering ProfileCreator is the [ProfileManifests framework](https://github.com/erikberglund/ProfileManifests), which supplies all the payloads and preferences within the app.  These manifests are based on [Apple's documented manifest format](https://developer.apple.com/library/archive/documentation/MacOSXServer/Conceptual/Preference_Manifest_Files), however ProfileCreator expands on this.
+Powering ProfileCreator is the [ProfileManifests framework](https://github.com/ProfileCreator/ProfileManifests), which supplies all the payloads and preferences within the app.  These manifests are based on [Apple's documented manifest format](https://developer.apple.com/library/archive/documentation/MacOSXServer/Conceptual/Preference_Manifest_Files), however ProfileCreator expands on this.
 
-Anyone who wishes to contribute to the project can fork the [ProfileManifests repo](https://github.com/erikberglund/ProfileManifests) and submit a pull request.
+Anyone who wishes to contribute to the project can fork the [ProfileManifests repo](https://github.com/ProfileCreator/ProfileManifests) and submit a pull request.
 
 ### Export Configuration Profiles in Both Profile and MCX Styles
 
 ProfileCreator supports exporting profiles in both Apple's standard profile style, as well as MCX.  If your intention is to import a profile without Apple payloads, you'll want to use MCX, as this is the format used for the 'Custom Settings' payload.
 
-See how to [switch profile payload styles, here](https://github.com/erikberglund/ProfileCreator/wiki/Switch-Profile-Payload-Styles).
+See how to [switch profile payload styles, here](https://github.com/ProfileCreator/ProfileCreator/wiki/Switch-Profile-Payload-Styles).
 
 For how to [import MCX-style profiles into an MDM, click here]().
 
