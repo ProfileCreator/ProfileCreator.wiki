@@ -25,8 +25,6 @@ Enter a name for the Library Group and click 'OK'.
 
 Created Library Groups are stored in `~/Library/Application Support/ProfileCreator/Groups/Library` as a .pcgrp file (which is just .plist).
 
-![Library Group in Finder]()
-
 ### Organize Profiles in Library Groups
 
 With one or more Library Groups created, from All Profiles, drag and drop the desired profile(s) into each group.
