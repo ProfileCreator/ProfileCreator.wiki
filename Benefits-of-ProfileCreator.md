@@ -1,13 +1,13 @@
 ## Benefits
 
-* [An Easy-to-Use GUI with an XML View](https://github.com/erikberglund/ProfileCreator/wiki/Benefits-of-ProfileCreator#an-easy-to-use-gui-with-an-xml-view)
-* [Manage Individual Preferences](https://github.com/erikberglund/ProfileCreator/wiki/Benefits-of-ProfileCreator#manage-individual-preferences)
-* [Manage Third-Party App Preferences w/o the Sleuthing](https://github.com/erikberglund/ProfileCreator/wiki/Benefits-of-ProfileCreator#manage-third-party-app-preferences-wo-the-sleuthing)
-* [Open-source ProfileManifests Framework based on Apple's Manifest Format](https://github.com/erikberglund/ProfileCreator/wiki/Benefits-of-ProfileCreator#open-source-profilemanifests-framework-based-on-apples-manifest-format)
-* [Export Configuration Profiles in Both Profile & MCX Styles](https://github.com/erikberglund/ProfileCreator/wiki/Benefits-of-ProfileCreator#export-configuration-profiles-in-both-profile-and-mcx-styles)
-* [Preference Dependencies](https://github.com/erikberglund/ProfileCreator/wiki/Benefits-of-ProfileCreator#preference-dependencies)
-* [Profile Code Signing](https://github.com/erikberglund/ProfileCreator/wiki/Benefits-of-ProfileCreator#profile-code-signing)
-* [Import Profiles into MDM](https://github.com/erikberglund/ProfileCreator/wiki/Benefits-of-ProfileCreator#import-profiles-into-mdm)
+* [An Easy-to-Use GUI with an XML View](https://github.com/ProfileCreator/ProfileCreator/wiki/Benefits-of-ProfileCreator#an-easy-to-use-gui-with-an-xml-view)
+* [Manage Individual Preferences](https://github.com/ProfileCreator/ProfileCreator/wiki/Benefits-of-ProfileCreator#manage-individual-preferences)
+* [Manage Third-Party App Preferences w/o the Sleuthing](https://github.com/ProfileCreator/ProfileCreator/wiki/Benefits-of-ProfileCreator#manage-third-party-app-preferences-wo-the-sleuthing)
+* [Open-source ProfileManifests Framework based on Apple's Manifest Format](https://github.com/ProfileCreator/ProfileCreator/wiki/Benefits-of-ProfileCreator#open-source-profilemanifests-framework-based-on-apples-manifest-format)
+* [Export Configuration Profiles in Both Profile & MCX Styles](https://github.com/ProfileCreator/ProfileCreator/wiki/Benefits-of-ProfileCreator#export-configuration-profiles-in-both-profile-and-mcx-styles)
+* [Preference Dependencies](https://github.com/ProfileCreator/ProfileCreator/wiki/Benefits-of-ProfileCreator#preference-dependencies)
+* [Profile Code Signing](https://github.com/ProfileCreator/ProfileCreator/wiki/Benefits-of-ProfileCreator#profile-code-signing)
+* [Import Profiles into MDM](https://github.com/ProfileCreator/ProfileCreator/wiki/Benefits-of-ProfileCreator#import-profiles-into-mdm)
 
 ### An Easy-to-Use GUI with an XML View
 
@@ -64,7 +64,8 @@ ProfileCreator can be configured to sign exported profiles with certificates fro
 
 ### Import Profiles into MDM 
 
+See [how to create read-only profiles](https://github.com/ProfileCreator/ProfileCreator/wiki/Uploading-Profiles-into-MDM#create-read-only-profiles) for uploading into your MDM.
 
+For third-party preferences (not Apple supported payloads, like Restrictions and Login Window), you can choose to instead [export to a .plist](https://github.com/ProfileCreator/ProfileCreator/wiki/Export-a-.plist) (one for each configured payload) to more easily import preferences into your MDM's 'Custom Settings' payload.
 
-If you prefer, you can choose to instead export to a .plist file (one for each payload) to more easily import preferences into your MDM's 'Custom Settings' payload.  See [export to plist]() for more information.
-
+See [export a .plist](https://github.com/ProfileCreator/ProfileCreator/wiki/Export-a-.plist) for more information.
