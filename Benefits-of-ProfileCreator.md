@@ -50,8 +50,6 @@ ProfileCreator supports exporting profiles in both Apple's standard profile styl
 
 See how to [switch profile payload styles, here](https://github.com/ProfileCreator/ProfileCreator/wiki/Switch-Profile-Payload-Styles).
 
-For how to [import MCX-style profiles into an MDM, click here]().
-
 ### Preference Dependencies
 
 In some cases, preferences require other preferences in order to behave correctly.  ProfileCreator will inform you in the GUI if and when a preference requires one or more preferences to also be present and/or have a particular value.
