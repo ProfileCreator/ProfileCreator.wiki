@@ -27,7 +27,7 @@
 * [[Uploading Profiles into MDM]]
 * [[Uploading Plists into MDM]]
 
-### Preferences
+### App Preferences
 * [General](https://github.com/ProfileCreator/ProfileCreator/wiki/Preferences:-General)
 * [Library](https://github.com/ProfileCreator/ProfileCreator/wiki/Preferences:-Library)
 * [Editor](https://github.com/ProfileCreator/ProfileCreator/wiki/Preferences:-Editor)
