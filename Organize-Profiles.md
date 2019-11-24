@@ -23,7 +23,7 @@ Enter a name for the Library Group and click 'OK'.
 
 ![Create Library Group](https://github.com/erikberglund/ProfileCreator/blob/master/resources/wiki/Library_GroupCreation.png)
 
-Created Library Groups are stored in `~/Library/Application Support/ProfileCreator/Groups/Library` as a .pcgrp file (which is just .plist).
+Created Library Groups are stored in `~/Library/Application Support/ProfileCreator/Groups/Library` as a .pcgrp file (which is just a .plist).
 
 ### Organize Profiles in Library Groups
 
