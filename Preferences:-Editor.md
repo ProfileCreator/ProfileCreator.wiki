@@ -1,10 +1,10 @@
-* [Editor](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Editor#Editor)
-  * [Show Disabled Keys Separator](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Editor#show-disabled-keys-separator)
-  * [Show Segmented Controls](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Editor#show-segmented-controls)
-  * [Show Payload Key as Title](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Editor#show-payload-key-as-title)
-* [XML](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Editor#XML)
-  * [Syntax Highlight Theme](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Editor#syntax-highlight-theme)
-  * [Background Color](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Editor#background-color)
+* [Editor](#Editor)
+  * [Show Disabled Keys Separator](#show-disabled-keys-separator)
+  * [Show Segmented Controls](#show-segmented-controls)
+  * [Show Payload Key as Title](#show-payload-key-as-title)
+* [XML](#XML)
+  * [Syntax Highlight Theme](#syntax-highlight-theme)
+  * [Background Color](#background-color)
 
 # Editor
 
