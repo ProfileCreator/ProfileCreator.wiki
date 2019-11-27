@@ -1,10 +1,10 @@
-* [Developer](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Advanced#developer)
-  * [Show Developer menu in menu bar](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Advanced#show-developer-menu-in-menu-bar)
-* [Payload Identifier](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Advanced#payload-identifier)
-  * [ProfileIdentifier Format](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Advanced#profileidentifier-format)
-  * [PayloadIdentifier Format](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Advanced#payloadidentifier-format)
+* [Developer](#developer)
+  * [Show Developer menu in menu bar](#show-developer-menu-in-menu-bar)
+* [Payload Identifier](#payload-identifier)
+  * [ProfileIdentifier Format](#profileidentifier-format)
+  * [PayloadIdentifier Format](#payloadidentifier-format)
 
-![Advanced](https://github.com/erikberglund/ProfileCreator/blob/master/resources/wiki/Preferences_Advanced.png)
+![Advanced](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preferences_Advanced.png)
 
 # Developer
 
@@ -14,7 +14,7 @@ Default Setting: Disabled
 
 If you wish to contribute to the project, enable this preference.  This will allow you build new or update existing manifests, which you can then display in ProfileCreator by reloading them from the menu.
 
-![Developer Menu](https://github.com/erikberglund/ProfileCreator/blob/master/resources/wiki/Menu_Developer.png)
+![Developer Menu](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Menu_Developer.png)
 
 # Payload Identifier
 
