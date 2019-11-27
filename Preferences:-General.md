@@ -1,6 +1,6 @@
 * [Sidebar](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-General#sidebar)
-  * [Show Profile Count](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-General#show-profile-count)
-  * [Show Group Icons](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-General#show-group-icons)
+  * [Show Profile Count](https://github.com/ProfileCreator/ProfileCreator/wiki/Preferences:-General#show-profile-count)
+  * [Show Group Icons](https://github.com/ProfileCreator/ProfileCreator/wiki/Preferences:-General#show-group-icons)
 
 # Sidebar
 
