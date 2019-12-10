@@ -37,3 +37,4 @@
 
 ### Other Resources
 * [Manage macOS Catalina Notifications with a Profile](https://mrmacintosh.com/how-to-manage-catalinas-new-application-notifications-with-a-profile/) - [Mr. Macintosh](https://mrmacintosh.com/)
+* [Encrypting Profile Payloads](https://derflounder.wordpress.com/2019/09/16/creating-macos-configuration-profiles-with-encrypted-payloads/) - [Der Flounder](https://derflounder.wordpress.com/)
