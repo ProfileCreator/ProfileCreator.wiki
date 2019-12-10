@@ -34,3 +34,6 @@
 * [Profile Defaults](https://github.com/ProfileCreator/ProfileCreator/wiki/Preferences:-Profile-Defaults)
 * [Payloads](https://github.com/ProfileCreator/ProfileCreator/wiki/Preferences:-Payloads)
 * [Advanced](https://github.com/ProfileCreator/ProfileCreator/wiki/Preferences:-Advanced)
+
+### Other Resources
+* [Manage macOS Catalina Notifications with a Profile](https://mrmacintosh.com/how-to-manage-catalinas-new-application-notifications-with-a-profile/) - [Mr. Macintosh](https://mrmacintosh.com/)
