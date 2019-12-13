@@ -12,7 +12,7 @@ For those new to configuration profiles on macOS, or preference management in ge
 * [New to Profiles? Click me for a great introductory video!](https://youtu.be/gTw3U-vxung) - [PSU MacAdmins Conference](https://macadmins.psu.edu/)
 * [ProfileCreator in Depth: U of Utah MacAdmins Presentation video](https://stream.lib.utah.edu/index.php?c=details&id=13210) - [Presentation Slides](https://www.scl.utah.edu/pdf/mac_mgrs/20190320_mm/profilecreatorslides.pdf)
 
-### Apple Docs
+### Apple Profile Documentation
 * [Apple Device Management](https://developer.apple.com/documentation/devicemanagement)
   * [Using Configuration Profiles](https://developer.apple.com/documentation/devicemanagement/using_configuration_profiles)
   * [Profile Commands & Queries](https://developer.apple.com/documentation/devicemanagement/commands_and_queries)
