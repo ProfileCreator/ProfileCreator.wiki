@@ -9,7 +9,7 @@ Any information related to using ProfileCreator can be found from one of the pag
 For those new to configuration profiles on macOS, or preference management in general, as well as long-standing MacAdmins, there are a number of helpful resources below.
 
 ### For Profile & ProfileCreator Newbies
-* [New to Profiles? Click me for a great introductory video!](https://youtu.be/gTw3U-vxung) - [PSU MacAdmins Conference](https://macadmins.psu.edu/)
+* [New to Profiles? Click here for a great introductory video!](https://youtu.be/gTw3U-vxung) - [PSU MacAdmins Conference](https://macadmins.psu.edu/)
 * [ProfileCreator in Depth: U of Utah MacAdmins Presentation video](https://stream.lib.utah.edu/index.php?c=details&id=13210) - [Presentation Slides](https://www.scl.utah.edu/pdf/mac_mgrs/20190320_mm/profilecreatorslides.pdf)
 
 ### Apple Profile Documentation
