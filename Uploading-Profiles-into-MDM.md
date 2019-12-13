@@ -1,21 +1,21 @@
 You may be wondering, "why would I want to upload profiles created with ProfileCreator into an MDM?  My MDM already has a profile builder."
 
-* [Pros & Cons](https://github.com/erikberglund/ProfileCreator/wiki/Uploading-Profiles-into-MDM#pros--cons)
-* [Create Read-Only Profiles](https://github.com/erikberglund/ProfileCreator/wiki/Uploading-Profiles-into-MDM#create-read-only-profiles)
+* [Pros & Cons](M#pros--cons)
+* [Create Read-Only Profiles](#create-read-only-profiles)
 
 ## Pros & Cons
 
 ### Pro 1: Manage Individual Apple Domain Preferences 
 
-[Click here](https://github.com/erikberglund/ProfileCreator/wiki/Benefits-of-ProfileCreator#manage-individual-preferences) for more info.
+[Click here](https://github.com/ProfileCreator/ProfileCreator/wiki/Benefits-of-ProfileCreator#manage-individual-preferences) for more info.
 
 ### Pro 2: Easily Create Third-Party Application Profiles via the Custom Settings Payload
 
 Because ProfileCreator supports a number of third-party application preferences, rather than having to refer to documentation or do a bit of sleuthing to determine the preferences and values you need to manage, you can simply use the **MCX** profile style and upload the profile directly to your MDM.
 
-Any MCX-formatted profiles will automatically be populated in the Custom Settings payload.  [Click here for how to switch profile styles in Profile Creator](https://github.com/erikberglund/ProfileCreator/wiki/Switch-Profile-Payload-Styles#profile--managed-preference-mcx-options).
+Any MCX-formatted profiles will automatically be populated in the Custom Settings payload.  [Click here for how to switch profile styles in ProfileCreator](https://github.com/erikberglund/ProfileCreator/wiki/Switch-Profile-Payload-Styles#profile--managed-preference-mcx-options).
 
-Alternatively, you can choose to export preferences as a plist.  See [this page](https://github.com/erikberglund/ProfileCreator/wiki/Export-a-.plist) for more info.
+Alternatively, you can choose to export preferences as a plist.  See [this page](https://github.com/ProfileCreator/ProfileCreator/wiki/Export-a-.plist) for more info.
 
 ### Pro 3: Add Version Control to Your Profiles
 
