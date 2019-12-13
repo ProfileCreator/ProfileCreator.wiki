@@ -36,6 +36,7 @@
 * [Advanced](https://github.com/ProfileCreator/ProfileCreator/wiki/Preferences:-Advanced)
 
 ### Other Resources
+* [New to Profiles? Click me for a great introductory video!](https://youtu.be/gTw3U-vxung) - [PSU MacAdmins Conference](https://macadmins.psu.edu/)
 * [ProfileCreator in Depth: U of Utah MacAdmins Presentation](https://stream.lib.utah.edu/index.php?c=details&id=13210) - [Slides](https://www.scl.utah.edu/pdf/mac_mgrs/20190320_mm/profilecreatorslides.pdf)
 * [Manage macOS Catalina Notifications with a Profile](https://mrmacintosh.com/how-to-manage-catalinas-new-application-notifications-with-a-profile/) - [Mr. Macintosh](https://mrmacintosh.com/)
 * [Encrypting Profile Payloads](https://derflounder.wordpress.com/2019/09/16/creating-macos-configuration-profiles-with-encrypted-payloads/) - [Der Flounder](https://derflounder.wordpress.com/)
