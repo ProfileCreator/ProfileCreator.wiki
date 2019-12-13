@@ -3,6 +3,8 @@
 
 ## Export
 
+Note: Before exporting your profile, make sure you have the correct Payload style configured. [Click here for more info](https://github.com/ProfileCreator/ProfileCreator/wiki/Switch-Profile-Payload-Styles#profile--managed-preference-mcx-options).
+
 To export a profile, select 'Export' from the File menu (⌘E).
 
 ![Export File Menu](https://github.com/erikberglund/ProfileCreator/blob/master/resources/wiki/Export_Profile_Highlighted.png)
@@ -10,8 +12,6 @@ To export a profile, select 'Export' from the File menu (⌘E).
 You can also click & hold the 'Share' button from the profile Editor window and select Export Profile.
 
 ![Export Share Button](https://github.com/erikberglund/ProfileCreator/blob/master/resources/wiki/Export_Share_Button.png)
-
-Before exporting your profile, make sure you have the correct Payload style configured. [Click here for more info](https://github.com/ProfileCreator/ProfileCreator/wiki/Switch-Profile-Payload-Styles#profile--managed-preference-mcx-options).
 
 ### Export Options
 
