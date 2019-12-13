@@ -11,6 +11,8 @@ You can also click & hold the 'Share' button from the profile Editor window and 
 
 ![Export Share Button](https://github.com/erikberglund/ProfileCreator/blob/master/resources/wiki/Export_Share_Button.png)
 
+Before exporting your profile, make sure you have the correct Payload style configured. [Click here for more info](https://github.com/ProfileCreator/ProfileCreator/wiki/Switch-Profile-Payload-Styles#profile--managed-preference-mcx-options).
+
 ### Export Options
 
 When exporting a profile, there are a number of additional options available.  By default, all of your configured [Profile Defaults settings](https://github.com/erikberglund/ProfileCreator/wiki/Preferences:-Profile-Defaults#sign-profile) as well as the payload-specific settings (ex. System or User scope) will be selected.
