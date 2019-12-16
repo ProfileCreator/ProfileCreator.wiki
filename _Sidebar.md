@@ -14,6 +14,7 @@
 * [[Add a Payload]]
   * [[Preference Details]]
 * [[Save a Profile]]
+  * [[Duplicate Profiles]]
 * [[Organize Profiles]]
 * [[Export a Profile]]
 * [[Export a .plist]]
