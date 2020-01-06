@@ -43,8 +43,12 @@ Note that this is *not* required for third-party payloads, as this would fall un
 
 In order to ensure your MDM deploys only the desired preference(s) within your ProfileCreator-built profile, you'll need to make the profile read-only.
 
-### 2) Export a Signed Profile
+### 2) Prevent Users from Removing the Profile
+
+By default, profiles distributed via your MDM will not allow your users to remove them. If you wish to do the same for externally created and signed profiles, you will need to add and enable an additional preference in the 'General' payload: `Prevent users from removing the profile (Supervised)`.
+
+### 3) Export a Signed Profile
 
 Do as you normally would when exporting a profile with ProfileCreator.  Before clicking "Save", select the **Sign Profile** checkbox and choose the desired certificate from the list.
 
-### 3) Upload to MDM
+### 4) Upload to MDM
