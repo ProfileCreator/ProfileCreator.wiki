@@ -13,7 +13,7 @@ You may be wondering, "why would I want to upload profiles created with ProfileC
 
 Because ProfileCreator supports a number of third-party application preferences, rather than having to refer to documentation or do a bit of sleuthing to determine the preferences and values you need to manage, you can simply use the **MCX** profile style and upload the profile directly to your MDM.
 
-Any MCX-formatted profiles will automatically be populated in the Custom Settings payload.  [Click here for how to switch profile styles in ProfileCreator](https://github.com/erikberglund/ProfileCreator/wiki/Switch-Profile-Payload-Styles#profile--managed-preference-mcx-options).
+Any MCX-formatted profiles will automatically be populated in the Custom Settings payload.  [Click here for how to switch profile styles in ProfileCreator](https://github.com/ProfileCreator/ProfileCreator/wiki/Switch-Profile-Payload-Styles#profile--managed-preference-mcx-options).
 
 Alternatively, you can choose to export preferences as a plist.  See [this page](https://github.com/ProfileCreator/ProfileCreator/wiki/Export-a-.plist) for more info.
 
@@ -37,7 +37,7 @@ If you are trying to manage Apple payloads, then you will need to create read-on
 
 To do this, it's recommended that you use an Apple Developer ID certificate.  This will need to be installed into Keychain Access on the machine running ProfileCreator.
 
-Note that this is *not* required for third-party payloads, as this would fall under the "Custom Settings" payload, which you can configure by [switching the PayloadContent Style to **MCX**](https://github.com/erikberglund/ProfileCreator/wiki/Switch-Profile-Payload-Styles).
+Note that this is *not* required for third-party payloads, as this would fall under the "Custom Settings" payload, which you can configure by [switching the PayloadContent Style to **MCX**](https://github.com/ProfileCreator/ProfileCreator/wiki/Switch-Profile-Payload-Styles).
 
 ### 1) Get a Certificate
 
@@ -46,6 +46,9 @@ In order to ensure your MDM deploys only the desired preference(s) within your P
 ### 2) Prevent Users from Removing the Profile
 
 By default, profiles distributed via your MDM will not allow your users to remove them. If you wish to do the same for externally created and signed profiles, you will need to add and enable an additional preference in the 'General' payload: `Prevent users from removing the profile (Supervised)`.
+
+![Removal 1](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Builder_MDM_PreventRemoval1.png)
+![Removal 2](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Builder_MDM_PreventRemoval2.png)
 
 ### 3) Export a Signed Profile
 
