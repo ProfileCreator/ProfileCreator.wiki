@@ -36,4 +36,8 @@
 * [Payloads](https://github.com/ProfileCreator/ProfileCreator/wiki/Preferences:-Payloads)
 * [Advanced](https://github.com/ProfileCreator/ProfileCreator/wiki/Preferences:-Advanced)
 
+### Workarounds for Payloads & Special Situations
+
+[[Login Items]]
+
 ### Other Resources
