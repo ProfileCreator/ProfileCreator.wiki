@@ -2,7 +2,11 @@ Apple's documentation on the [Login Items payload](https://developer.apple.com/d
 
 Additionally, there are two additional keys - `URL` and `AuthenticateAsLoginUserShortName` - which are available and only applicable for automatically connecting to remote resources. The possible connection schemes are `afp://`, `nfs://`, and `smb://`.
 
-Due to current limitations with ProfileCreator, it's not possible to automatically include only the applicable keys when specifying multiple items in the same Login Items payload. As such, once you have exported a profile you will need to manually edit it after the fact to remove the extraneous preference keys. See below:
+Due to current limitations with ProfileCreator, it's not possible to automatically include only the applicable keys when specifying multiple items in the same Login Items payload. As such, once you have [exported a profile](https://github.com/ProfileCreator/ProfileCreator/wiki/Export-a-Profile) you will need to manually edit it after the fact to remove the extraneous preference keys. This also means that if you are signing your profiles you will have to do this after you've made these removals.
+
+This is obviously not ideal, so you might consider using a LaunchAgent or something like [outset](https://github.com/chilcote/outset) to accomplish the task of automatically launching items on user login.
+
+Review the examples below:
 
 ### Keys When Using `Path`
 
