@@ -1,4 +1,5 @@
 ## Introduction
+* [Home](https://github.com/ProfileCreator/ProfileCreator/wiki)
 * [[Getting Started]]
 * [[Benefits of ProfileCreator]]
 * [[Supported Payloads]]
