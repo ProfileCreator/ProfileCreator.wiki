@@ -38,6 +38,6 @@
 
 ### Workarounds for Payloads & Special Situations
 
-[[Login Items]]
+* [[Login Items]]
 
 ### Other Resources
