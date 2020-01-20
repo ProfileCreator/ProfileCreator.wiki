@@ -10,8 +10,8 @@ There are a number of details that can be associated with preferences within a p
 * [Preference Key Friendly Name](#preference-key-friendly-name)
 * [Preference Default Value](#preference-default-value)
 * [Preference Value Range](#preference-value-range)
-* [Preference Value Units](#preference-value-units)
 * [Preference Value Placeholder](#preference-value-placeholder)
+* [Preference Value Units](#preference-value-units)
 
 ### Description
 [`description`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format): 
@@ -92,7 +92,7 @@ For numeric preference values, defines the available value range.
 
 Placeholder value for the key. Placeholder value is never included in the exported payload, it's only used to show an example value.
 
-[Preference Value Placeholder](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preference_Details_ValuePlaceholder.png)
+![Preference Value Placeholder](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preference_Details_ValuePlaceholder.png)
 
 ### Preference Value Units
 
