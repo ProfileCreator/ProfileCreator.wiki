@@ -1,16 +1,17 @@
 There are a number of details that can be associated with preferences within a payload.  Many of these are displayed in the graphical interface, while others are only available by reviewing the payload manifest.
 
-* [Description](https://github.com/ProfileCreator/ProfileCreator/wiki/Preference-Details#description)
-* [Deprecation](https://github.com/ProfileCreator/ProfileCreator/wiki/Preference-Details#deprecation)
-* [Documentation](https://github.com/ProfileCreator/ProfileCreator/wiki/Preference-Details#documentation)
-* [Minimum App Version](https://github.com/ProfileCreator/ProfileCreator/wiki/Preference-Details#minimum-app-version)
-* [Minimum OS Version](https://github.com/ProfileCreator/ProfileCreator/wiki/Preference-Details#minimum-os-version)
-* [Note](https://github.com/ProfileCreator/ProfileCreator/wiki/Preference-Details#note)
-* [Preference Key Name](https://github.com/ProfileCreator/ProfileCreator/wiki/Preference-Details#preference-key-name)
-* [Preference Key Friendly Name](https://github.com/ProfileCreator/ProfileCreator/wiki/Preference-Details#preference-key-friendly-name)
-* [Preference Default Value](https://github.com/ProfileCreator/ProfileCreator/wiki/Preference-Details#preference-default-value)
-* [Preference Value Range](https://github.com/ProfileCreator/ProfileCreator/wiki/Preference-Details#preference-value-range)
-* [Preference Value Units](https://github.com/ProfileCreator/ProfileCreator/wiki/Preference-Details#preference-value-units)
+* [Description](#description)
+* [Deprecation](#deprecation)
+* [Documentation](#documentation)
+* [Minimum App Version](#minimum-app-version)
+* [Minimum OS Version](#minimum-os-version)
+* [Note](#note)
+* [Preference Key Name](#preference-key-name)
+* [Preference Key Friendly Name](#preference-key-friendly-name)
+* [Preference Default Value](#preference-default-value)
+* [Preference Value Range](#preference-value-range)
+* [Preference Value Units](#preference-value-units)
+* [Preference Value Placeholder](#preference-value-placeholder)
 
 ### Description
 [`description`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format): 
@@ -84,6 +85,14 @@ Where applicable, preferences have a defined default value based on the availabl
 For numeric preference values, defines the available value range.
 
 ![Preference Value Range](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preference_Details_ValueRange.png)
+
+### Preference Value Placeholder
+
+[`pfm_value_placeholder`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format):
+
+Placeholder value for the key. Placeholder value is never included in the exported payload, it's only used to show an example value.
+
+[Preference Value Placeholder](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preference_Details_ValuePlaceholder.png)
 
 ### Preference Value Units
 
