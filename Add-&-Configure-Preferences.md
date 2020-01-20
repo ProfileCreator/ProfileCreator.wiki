@@ -45,8 +45,8 @@ This is also reflected in the [XML view](https://github.com/ProfileCreator/Profi
 
 By resolving the exclusion rule - in this case, setting the 'Enable ADCreateMobileAccountAtLogin Flag' value to `true` - the added preference is no longer greyed out ...
 
-![Resolved GUI](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preferences_AddPreference_GUIResolved.png)
+![Resolved GUI](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preferences_AddPreferences_GUIResolved.png)
 
 ... and is listed in the [XML view](https://github.com/ProfileCreator/ProfileCreator/wiki/Switch-Profile-Payload-Views).
 
-![Resolved XML](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preferences_AddPreference_XMLResolved.png)
+![Resolved XML](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preferences_AddPreferences_XMLResolved.png)
