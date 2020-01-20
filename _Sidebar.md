@@ -13,6 +13,7 @@
 ### Creating Profiles
 * [[Create a Profile]]
 * [[Add a Payload]]
+  * [[Add Preferences]]
   * [[Preference Details]]
 * [[Save a Profile]]
   * [[Duplicate Profiles]]
