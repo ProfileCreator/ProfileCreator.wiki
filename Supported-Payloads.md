@@ -93,12 +93,22 @@ Payload | iOS | macOS | tvOS
 ------------ | ------------- | ------------- | -------------
 ![AirDrop](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApple/com.apple.NetworkBrowser.png)AirDrop | | :ballot_box_with_check: |
 Desktop Services | | :ballot_box_with_check: |
+![Bonjour](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApple/com.apple.mDNSResponder.png)Bonjour | | :ballot_box_with_check: |
+CoreSevices UIAgent | | :ballot_box_with_check: |
 Global Preferences | | :ballot_box_with_check: |
+![Books](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApple/com.apple.iBooksX.png)[Books](https://www.apple.com/apple-books/) | | :ballot_box_with_check: |
+![iCloud Find My](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApple/com.apple.icloud.managed.png)iCloud Find My | | :ballot_box_with_check: |
+![iTunes](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApple/com.apple.iTunes.png)[iTunes](https://www.apple.com/itunes/) | | :ballot_box_with_check: |
 ![Keynote](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApple/com.apple.iWork.Keynote.png)[Keynote](https://apps.apple.com/us/app/keynote/id409183694) | | :ballot_box_with_check: |
 ![Numbers](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApple/com.apple.iWork.Numbers.png)[Numbers](https://itunes.apple.com/us/app/numbers/id409203825) | | :ballot_box_with_check: |
 ![Pages](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApple/com.apple.iWork.Pages.png)[Pages](https://itunes.apple.com/us/app/pages/id409201541) | | :ballot_box_with_check: |
 ![Safari](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApple/com.apple.Safari.png)[Safari](https://www.apple.com/safari/) | | :ballot_box_with_check: |
+![Screen Capture](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApple/com.apple.screencapture.png)Screen Capture | | :ballot_box_with_check: |
+![Security / Gatekeeper](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.preference.security.png)Security / Gatekeeper | | :ballot_box_with_check: |
+![Siri / Assistant](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApple/com.apple.Siri.png)Siri / Assistant | | :ballot_box_with_check: |
 ![Spotlight](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApple/com.apple.Spotlight.png)Spotlight | | :ballot_box_with_check: |
+SystemUI Server | | :ballot_box_with_check: |
+Touristd (New to Mac) | | :ballot_box_with_check: |
 
 ## Application Managed Preferences
 
