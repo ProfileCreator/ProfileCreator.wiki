@@ -24,6 +24,7 @@ For those new to configuration profiles on macOS, or preference management in ge
 * [Older Apple Config Profile Reference PDF](https://developer.apple.com/business/documentation/Configuration-Profile-Reference.pdf)
 
 ### Blog posts
+* [Signing Configuration Profiles](https://www.macblog.org/post/signing-configuration-profiles/) - [MacBlog](https://macblog.org)
 * [Manage macOS Catalina Notifications with a Profile](https://mrmacintosh.com/how-to-manage-catalinas-new-application-notifications-with-a-profile/) - [Mr. Macintosh](https://mrmacintosh.com/)
 * [Encrypting Profile Payloads](https://derflounder.wordpress.com/2019/09/16/creating-macos-configuration-profiles-with-encrypted-payloads/) - [Der Flounder](https://derflounder.wordpress.com/)
 * [Suppress the macOS Software Update Alert Icon](https://aporlebeke.wordpress.com/2019/12/04/suppressing-the-macos-software-update-alert-icon/) - [AP Orlebeke](https://aporlebeke.wordpress.com)
