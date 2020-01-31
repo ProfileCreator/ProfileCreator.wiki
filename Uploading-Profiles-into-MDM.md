@@ -52,6 +52,8 @@ By default, profiles distributed via your MDM will not allow your users to remov
 
 ### 3) Export a Signed Profile
 
-Do as you normally would when exporting a profile with ProfileCreator.  Before clicking "Save", select the **Sign Profile** checkbox and choose the desired certificate from the list.
+If you have not created a certificate or need help signing profiles, refer to [this blog post](https://www.macblog.org/post/signing-configuration-profiles/).
+
+Do as you normally would when [exporting a profile](https://github.com/ProfileCreator/ProfileCreator/wiki/Export-a-Profile) with ProfileCreator.  Before clicking "Save", select the **Sign Profile** checkbox and choose the desired certificate from the list.
 
 ### 4) Upload to MDM
