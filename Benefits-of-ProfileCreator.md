@@ -21,7 +21,7 @@ See how to [switch between graphical and XML views, here](https://github.com/Pro
 
 With ProfileCreator, you can selectively choose only the individual preferences you want to manage!
 
-If you've used either Profile Manager, Apple Configurator 2, or an MDM to build profiles, whenever you enable a preference payload (ex. Login Window) there are many preferences automatically enabled which cannot be removed or left unmanaged.  This poses several challenges:
+If you've used either Profile Manager, Apple Configurator 2, or an MDM to build profiles, whenever you enable a preference payload (ex. Login Window) there are many preferences automatically enabled which frequently cannot be removed or left unmanaged.  This poses several challenges:
 1. You can't choose just the preferences you wish to manage.
     * For example, it's not possible to enable the preference that allows you to view the hostname, macOS version, and IP address at the loginwindow when the menubar is clicked (`AdminHostInfo`).
 2. As a result, you must make decisions for *every* preference in each Apple payload.
