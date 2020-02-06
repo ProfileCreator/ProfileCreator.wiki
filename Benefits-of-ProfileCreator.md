@@ -34,7 +34,7 @@ See how to [add & configure preferences, here.](https://github.com/ProfileCreato
 
 While many third-party applications can be managed with profiles, Profile Manager, Apple Configurator 2, and MDMs via the 'Custom Settings' payload, third-party preferences aren't natively supported.  As a result, it's up to admins to determine the preference keys and values for the apps and services to be managed.
 
-While a number of companies and developers have well-documented preferences (like for [Google Chrome](https://www.chromium.org/administrators/policy-list-3)), it can be challenging to weed through the documentation to determine what preferences to manage.  And for those that aren't documented, it is a time-consuming process to figure out what preference keys and values correspond to each graphical setting.  
+While a number of companies and developers have well-documented preferences (like for [Google Chrome](https://cloud.google.com/docs/chrome-enterprise/policies/)), it can be challenging to weed through the documentation to determine what preferences to manage.  And for those that aren't documented, it is a time-consuming process to figure out what preference keys and values correspond to each graphical setting.  
 
 ProfileCreator supports third-party apps and services so that anyone can quickly create a profile to manage these supported preferences.
 
