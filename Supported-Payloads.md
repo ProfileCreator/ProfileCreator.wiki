@@ -132,7 +132,9 @@ Payload | iOS | macOS | tvOS
 ![Logic Pro X](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.apple.logic10.png)[Logic Pro X](https://itunes.apple.com/us/app/logic-pro-x/id634148309?mt=12) | | :ballot_box_with_check: |
 ![MS AutoUpdate](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.microsoft.autoupdate2.png)Microsoft AutoUpdate | | :ballot_box_with_check: |
 ![MS AutoUpdate FBA](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.microsoft.autoupdate.fba.png)Microsoft AutoUpdate FBA | | :ballot_box_with_check: |
-![MS Edge](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.microsoft.Edge.png)[Microsoft Edge](https://www.microsoft.com/en-us/edge) | | :ballot_box_with_check: |
+![MS Defender ATP](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.microsoft.wdav.png)Microsoft Defender ATP | | :ballot_box_with_check: |
+![MS Edge]
+(https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.microsoft.Edge.png)[Microsoft Edge](https://www.microsoft.com/en-us/edge) | | :ballot_box_with_check: |
 ![MS Error Reporting](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.microsoft.errorreporting.png)Microsoft Error Reporting | | :ballot_box_with_check: |
 ![MS Excel](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.microsoft.Excel.png)[Microsoft Excel](https://itunes.apple.com/us/app/microsoft-excel/id462058435?mt=12) | | :ballot_box_with_check: |
 ![MS Office](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.microsoft.office.png)Microsoft Office | | :ballot_box_with_check: |
