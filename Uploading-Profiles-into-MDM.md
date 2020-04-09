@@ -1,7 +1,8 @@
 You may be wondering, "why would I want to upload profiles created with ProfileCreator into an MDM?  My MDM already has a profile builder."
 
-* [Pros & Cons](M#pros--cons)
+* [Pros & Cons](#pros--cons)
 * [Create Read-Only Profiles](#create-read-only-profiles)
+* [Jamf Behavior](#jamf-behavior)
 
 ## Pros & Cons
 
@@ -57,3 +58,11 @@ If you have not created a certificate or need help signing profiles, refer to [t
 Do as you normally would when [exporting a profile](https://github.com/ProfileCreator/ProfileCreator/wiki/Export-a-Profile) with ProfileCreator.  Before clicking "Save", select the **Sign Profile** checkbox and choose the desired certificate from the list.
 
 ### 4) Upload to MDM
+
+## Jamf Behavior
+
+When importing profiles into Jamf, there are a number of things to note:
+
+**There will likely be no payloads listed in the profile**.  This is normal behavior.
+
+**Making a profile read-only by signing it outside of Jamf does not mean Jamf can't deploy the profile**.  Jamf can push it, it just can't modify its contents. For example, if you don't [mark the profile as non-removable](#2-prevent-users-from-removing-the-profile) in ProfileCreator, Jamf won't change this for you.
