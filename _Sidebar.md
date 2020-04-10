@@ -42,5 +42,6 @@
 ### Workarounds for Payloads & Special Situations
 
 * [[Login Items]]
+* [[Profile Signing with Certs on 10.15 Catalina]]
 
 ### Other Resources
