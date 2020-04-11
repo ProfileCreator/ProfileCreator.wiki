@@ -15,6 +15,7 @@ Payload not supported by OS | (blank)
 
 Payload | iOS | macOS | tvOS
 ------------ | ------------- | ------------- | -------------
+![802.11x](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.globalethernet.managed.png)802.11x Ethernet | | :ballot_box_with_check: |
 ![Accessibility](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.universalaccess.png)Accessibility | | :ballot_box_with_check: |
 ![Active Directory](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.DirectoryService.managed.png)Active Directory | | :ballot_box_with_check: |
 ![AD Cert](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.ADCertificate.managed.png)AD Certificate | | :ballot_box_with_check: |
@@ -83,6 +84,7 @@ Payload | iOS | macOS | tvOS
 ![Time Machine](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.MCX.TimeMachine.png)Time Machine | | :ballot_box_with_check: |
 ![Time Server](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.MCX-TimeServer.png)Time Server | | :ballot_box_with_check: |
 ![TV Remote](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.tvremote.png)TV Remote | :ballot_box_with_check: | | :ballot_box_with_check:
+VPN | | :negative_squared_cross_mark: |
 ![Web Clips](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.webClip.managed.png)Web Clips | :ballot_box_with_check: | :ballot_box_with_check: |
 ![Wi-Fi](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.wifi.managed.png)Wi-Fi | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check:
 ![Xsan](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.xsan.png)Xsan | | :ballot_box_with_check: |
