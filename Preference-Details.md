@@ -1,3 +1,5 @@
+## Index
+
 There are a number of details that can be associated with preferences within a payload.  Many of these are displayed in the graphical interface, while others are only available by reviewing the payload manifest.
 
 * [Description](#description)
@@ -20,12 +22,16 @@ Brief description to provide basic information about what a preference manages.
 
 ![Description](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preference_Details_Description.png)
 
+[Back to top](#index)
+
 ### Deprecation
 [`pfm_app_deprecated`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format), [`pfm_ios_deprecated`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format), [`pfm_macos_deprecated`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format), [`pfm_tvos_deprecated `](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format)
 
 Displayed adjacent to a preference name when either the app or OS has deprecated it. Wherever possible, additional details are provided about the preference(s) to use instead.
 
 ![Deprecation](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preference_Details_Deprecated.png)
+
+[Back to top](#index)
 
 ### Documentation
 [`pfm_documentation_url`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format):
@@ -35,12 +41,16 @@ A small book icon that when clicked navigates to the configured documentation UR
 ![Documentation](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preference_Details_Documentation.png)
 ![Root Documentation URL](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preference_Details_DocumentationRoot.png)
 
+[Back to top](#index)
+
 ### Minimum App Version
 [`pfm_app_min`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format):
 
 The minimum version of the app that supports a given preference.
 
 ![App min](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preference_Details_MinApp.png)
+
+[Back to top](#index)
 
 ### Minimum OS Version
 [`pfm_ios_min`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format), [`pfm_macos_min`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format), [`pfm_tvos_min`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format):
@@ -50,12 +60,16 @@ The minimum OS version that supports a given preference.
 ![Min iOS](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preference_Details_MiniOS.png)
 ![Min macOS](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preference_Details_MinmacOS.png)
 
+[Back to top](#index)
+
 ### Note
 [`pfm_note`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format): 
 
 Provides additional information and/or anecdotes regarding the preference.
 
 ![Note](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preference_Details_Note.png)
+
+[Back to top](#index)
 
 ### Preference Key Name
 [`pfm_name`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format):
@@ -65,12 +79,16 @@ The actual name of the preference.  By default, a friendly preference name is di
 ![Key Name](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preference_Details_KeyName.png)
 ![Key Name Hover](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preference_Details_KeyNameHover.png)
 
+[Back to top](#index)
+
 ### Preference Key Friendly Name
 [`pfm_title`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format):
 
 A friendly preference name. When configured, this is displayed for preferences rather than the actual preference key name used to manage it.
 
 ![Key Name Friendly](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preference_Details_KeyNameFriendly.png)
+
+[Back to top](#index)
 
 ### Preference Default Value
 [`pfm_default`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format):
@@ -79,12 +97,16 @@ Where applicable, preferences have a defined default value based on the availabl
 
 ![Preference Default Value](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preference_Details_ValueDefault.png)
 
+[Back to top](#index)
+
 ### Preference Value Range
 [`pfm_range_min`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format), [`pfm_range_max`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format):
 
 For numeric preference values, defines the available value range.
 
 ![Preference Value Range](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preference_Details_ValueRange.png)
+
+[Back to top](#index)
 
 ### Preference Value Placeholder
 
@@ -94,6 +116,8 @@ Placeholder value for the key. Placeholder value is never included in the export
 
 ![Preference Value Placeholder](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preference_Details_ValuePlaceholder.png)
 
+[Back to top](#index)
+
 ### Preference Value Units
 
 [`pfm_value_unit`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format):
@@ -101,3 +125,5 @@ Placeholder value for the key. Placeholder value is never included in the export
 Supplies additional information about the preference value format (ex. milliseconds, days, etc.)
 
 ![Preference Value Units](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preference_Details_ValueUnit.png)
+
+[Back to top](#index)
