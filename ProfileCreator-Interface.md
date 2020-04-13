@@ -90,7 +90,7 @@ All available profile payloads are located at the bottom left of the Profile Bui
 
 ![Apple Domains Payloads](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Payloads_AppleDomains.png)
 
-This category contains payloads which are defined and well documented by Apple for use on macOS, iOS, tvOS, or a combination of these.  This includes AirPlay, Energy Settings, Wifi, among many others.
+This category contains payloads which are defined and well documented by Apple for use on macOS, iOS, tvOS, or a combination of these.  This includes AirPlay, Energy Settings, Wi-Fi, among many others.
 
 All payloads in Apple Domains are organized further based on the devices that support them, whether all three Apple OSs, two of the three, and each individual OS.
 
