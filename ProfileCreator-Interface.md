@@ -12,6 +12,7 @@
     * [Application Managed Preferences](#application-managed-preferences)
     * [Custom](#custom)
   * [Active Payloads](#active-payloads)
+  * [Preferences](#preferences)
 
 ## ProfileCreator Library
 
@@ -129,5 +130,11 @@ All active (added) payloads are located at the top left of the Profile Builder. 
 To add a payload to the active payloads, select the desired payload from category list of available payloads and click the **Add** button located at the top right corner.
 
 ![Add Payload](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Builder_PayloadAdd_Highlighted.png)
+
+[Back to top](#interface)
+
+### Preferences
+
+For more information on the various preference details, please see this [wiki page](https://github.com/ProfileCreator/ProfileCreator/wiki/Preference-Details).
 
 [Back to top](#interface)
