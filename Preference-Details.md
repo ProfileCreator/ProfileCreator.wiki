@@ -5,6 +5,7 @@ There are a number of details that can be associated with preferences within a p
 * [Description](#description)
 * [Deprecation](#deprecation)
 * [Documentation](#documentation)
+* [Domain](#domain)
 * [Minimum App Version](#minimum-app-version)
 * [Minimum OS Version](#minimum-os-version)
 * [Note](#note)
@@ -40,6 +41,16 @@ A small book icon that when clicked navigates to the configured documentation UR
 
 ![Documentation](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preference_Details_Documentation.png)
 ![Root Documentation URL](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preference_Details_DocumentationRoot.png)
+
+[Back to top](#index)
+
+### Domain
+
+Identical to the PayloadIdentifier, the reverse-DNS-style identifier for the payload.  For example, the domain of the Wi-Fi payload is `com.apple.wifi.managed`. This can be quickly accessed by clicking the name of the payload at the top of the Profile Builder.
+
+![Domain 1](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Builder_Payload_Domain1.png)
+
+![Domain 2](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Builder_Payload_Domain2.png)
 
 [Back to top](#index)
 
