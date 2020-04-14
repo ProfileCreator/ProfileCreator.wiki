@@ -16,9 +16,9 @@ There are a number of details that can be associated with preferences within a p
 * [Preference Value Units](#preference-value-units)
 
 ### Description
-[`description`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format): 
+[`pfm_description`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format), [`pfm_description_reference`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format): 
 
-Brief description to provide basic information about what a preference manages.
+Brief description to provide basic information about what a preference manages. In the absence of a configured `pfm_description`, `pfm_description_reference` is shown instead, which is typically more detailed and taken directly from the official documentation.
 
 ![Description](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preference_Details_Description.png)
 
