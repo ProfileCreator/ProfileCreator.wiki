@@ -6,6 +6,7 @@ There are a number of details that can be associated with preferences within a p
 * [Deprecation](#deprecation)
 * [Documentation](#documentation)
 * [Domain](#domain)
+* [Drag-and-Drop Preferences](#drag-and-drop-preferences)
 * [Minimum App Version](#minimum-app-version)
 * [Minimum OS Version](#minimum-os-version)
 * [Note](#note)
@@ -51,6 +52,18 @@ Identical to the PayloadIdentifier, the reverse-DNS-style identifier for the pay
 ![Domain 1](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Builder_Payload_Domain1.png)
 
 ![Domain 2](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Builder_Payload_Domain2.png)
+
+[Back to top](#index)
+
+### Drag-and-Drop Preferences
+
+Some of preferences have a drag-and-drop interface. This can be identified by the icon to the bottom right. Alternatively, you can use the 'Add' or 'Import' button to navigate the file menu to the appropriate file type.
+
+![Drag and Drop 1](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Builder_Payload_Import1.png)
+
+![Drag and Drop 2](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Builder_Payload_Import2.png)
+
+![Drag and Drop 3](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Builder_Payload_Import3.png)
 
 [Back to top](#index)
 
