@@ -13,6 +13,7 @@
     * [Custom](#custom)
   * [Active Payloads](#active-payloads)
   * [Preferences](#preferences)
+  * [Segments](#segments)
 
 ## ProfileCreator Library
 
@@ -136,5 +137,15 @@ To add a payload to the active payloads, select the desired payload from categor
 ### Preferences
 
 For more information on the various preference details, please see this [wiki page](https://github.com/ProfileCreator/ProfileCreator/wiki/Preference-Details).
+
+[Back to top](#interface)
+
+### Segments
+
+Within the [Profile Builder](#profile-builder), there may be one or more segments or menu structures to organize and separate preferences. These menus typically reflect the structure as displayed within the application's own preference menu, or the official documentation. Menus do not tend to go more than 2 levels deep.
+
+![Segments 1](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Builder_Payload_Segments1.png)
+
+![Segments 2](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Builder_Payload_Segments2.png)
 
 [Back to top](#interface)
