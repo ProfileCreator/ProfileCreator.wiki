@@ -136,7 +136,9 @@ To add a payload to the active payloads, select the desired payload from categor
 
 ### Preferences
 
-For more information on the various preference details, please see this [wiki page](https://github.com/ProfileCreator/ProfileCreator/wiki/Preference-Details).
+For more information on adding & configuring preferences, please see this [wiki page](https://github.com/ProfileCreator/ProfileCreator/wiki/Add-&-Configure-Preferences).
+
+For more information on the various preference options & details, please see this [wiki page](https://github.com/ProfileCreator/ProfileCreator/wiki/Preference-Details).
 
 [Back to top](#interface)
 
