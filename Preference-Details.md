@@ -27,7 +27,7 @@ Brief description to provide basic information about what a preference manages.
 ### Deprecation
 [`pfm_app_deprecated`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format), [`pfm_ios_deprecated`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format), [`pfm_macos_deprecated`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format), [`pfm_tvos_deprecated `](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format)
 
-Displayed adjacent to a preference name when either the app or OS has deprecated it. Wherever possible, additional details are provided about the preference(s) to use instead.
+Displayed adjacent to a preference name when either the app or OS has deprecated it. Some preferences listed as deprecated have a known future deprecation date and are not *yet* deprecated. Wherever possible, additional details are provided about the preference(s) to use instead and/or when the preference is to be officially deprecated.
 
 ![Deprecation](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Preference_Details_Deprecated.png)
 
