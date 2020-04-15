@@ -44,6 +44,7 @@ Payload | iOS | macOS | tvOS
 ![Exchange](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.eas.account.png)Exchange | :ballot_box_with_check: | :ballot_box_with_check: |
 ![Extensions](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.NSExtension.png)Extensions | | :ballot_box_with_check: |
 ![FileVault 2](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.MCX.FileVault2.png)FileVault 2 | | :ballot_box_with_check: |
+![FileVault Options](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.MCX-FileVaultOptions.png)FileVault Options | | :ballot_box_with_check: |
 ![FV2 Escrow](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.MCX.FileVault2.png)FileVault 2 Recovery Key Escrow | | :ballot_box_with_check: |
 ![FV2 Redirection](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.MCX.FileVault2.png)FileVault 2 Recovery Key Redirection | | :ballot_box_with_check: |
 ![Finder](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.finder.png)Finder | | :ballot_box_with_check: |
