@@ -94,6 +94,7 @@ VPN | | :negative_squared_cross_mark: |
 
 Payload | iOS | macOS | tvOS
 ------------ | ------------- | ------------- | -------------
+Ad Tracking | | :ballot_box_with_check: |
 ![AirDrop](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApple/com.apple.NetworkBrowser.png)AirDrop | | :ballot_box_with_check: |
 Desktop Services | | :ballot_box_with_check: |
 ![Bonjour](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApple/com.apple.mDNSResponder.png)Bonjour | | :ballot_box_with_check: |
