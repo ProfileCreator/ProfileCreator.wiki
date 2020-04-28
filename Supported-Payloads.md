@@ -3,7 +3,7 @@ Refer to the supported payloads below.  In some payloads, not all OSs which are 
 Payload Status | Emoji
 ------------ | -------------
 Implemented | :ballot_box_with_check:
-Implemented, with limitations | :warning:
+Implemented, with limitations | :warning: (click emoji for details)
 Not yet implemented | :negative_squared_cross_mark:
 Payload not supported by OS | (blank)
 
@@ -57,7 +57,7 @@ Payload | iOS | macOS | tvOS
 ![Kernel Extension Policy](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.syspolicy.kernel-extension-policy.png)[Kernel Extension Policy](https://developer.apple.com/documentation/devicemanagement/systempolicykernelextensions) | | :ballot_box_with_check: |
 ![LDAP](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.ldap.account.png)[LDAP](https://developer.apple.com/documentation/devicemanagement/ldap) | :ballot_box_with_check: | :ballot_box_with_check: |
 ![Lock Screen](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.shareddeviceconfiguration.png)[Lock Screen](https://developer.apple.com/documentation/devicemanagement/lockscreenmessage) | :ballot_box_with_check: | |
-![Login Items](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.loginitems.managed.png)[Login Items](https://developer.apple.com/documentation/devicemanagement/loginitemsmanageditems) | | :ballot_box_with_check: |
+![Login Items](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.loginitems.managed.png)[Login Items](https://developer.apple.com/documentation/devicemanagement/loginitemsmanageditems) | | [:warning:](https://github.com/ProfileCreator/ProfileCreator/wiki/Login-Items) |
 ![Login Window](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.loginwindow.png)[Login Window](https://developer.apple.com/documentation/devicemanagement/loginwindow) | | :ballot_box_with_check: |
 ![macOS Server](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.osxserver.account.png)[macOS Server](https://developer.apple.com/documentation/devicemanagement/macosserveraccount) | :ballot_box_with_check: | |
 ![Mail](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.mail.managed.png)[Mail](https://developer.apple.com/documentation/devicemanagement/mail) | :ballot_box_with_check: | :ballot_box_with_check: |
