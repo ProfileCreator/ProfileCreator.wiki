@@ -3,7 +3,7 @@ Refer to the supported payloads below.  In some payloads, not all OSs which are 
 Payload Status | Emoji
 ------------ | -------------
 Implemented | :ballot_box_with_check:
-Implemented, with limitations | :warning: (click emoji for details)
+Implemented, with limitations or known issues | :warning: (click emoji for details)
 Not yet implemented | :negative_squared_cross_mark:
 Payload not supported by OS | (blank)
 
