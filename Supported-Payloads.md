@@ -91,7 +91,7 @@ Payload | iOS | macOS | tvOS
 ![Web Clips](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.webClip.managed.png)[Web Clips](https://developer.apple.com/documentation/devicemanagement/webclip) | :ballot_box_with_check: | :ballot_box_with_check: |
 ![Wi-Fi](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.wifi.managed.png)[Wi-Fi](https://developer.apple.com/documentation/devicemanagement/wifi) | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check:
 ![Xsan](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.xsan.png)[Xsan](https://developer.apple.com/documentation/devicemanagement/xsan) | | :ballot_box_with_check: |
-![Xsan Preferences](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.xsan.png)[Xsan Preferences](https://developer.apple.com/documentation/devicemanagement/xsanpreferences) | | :negative_squared_cross_mark: |
+![Xsan Preferences](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManifestsApple/com.apple.xsan.png)[Xsan Preferences](https://developer.apple.com/documentation/devicemanagement/xsanpreferences) | | :ballot_box_with_check: |
 
 ## Apple Managed Preferences
 
