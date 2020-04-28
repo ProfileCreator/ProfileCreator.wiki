@@ -41,6 +41,8 @@
 
 ### Workarounds for Payloads & Special Situations
 
+* [[Google Chrome]]
+* [[Home Screen Layout]]
 * [[Login Items]]
 * [[Profile Signing with Certs on 10.15 Catalina]]
 
