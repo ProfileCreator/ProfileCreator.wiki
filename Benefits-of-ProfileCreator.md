@@ -60,6 +60,8 @@ To avoid potential issues, any preferences that have unresolved dependencies wil
 
 ProfileCreator can be configured to sign exported profiles with certificates from the Keychain.  By signing a profile, this makes the profile read-only.  This is most useful when you wish to import a profile into an MDM to avoid having the profile altered.
 
+There is a known issue with profile code signing with ProfileCreator on macOS Catalina (10.15). [More info here](https://github.com/ProfileCreator/ProfileCreator/wiki/Profile-Signing-with-Certs-on-10.15-Catalina).
+
 ### Import Profiles into MDM 
 
 See [how to create read-only profiles](https://github.com/ProfileCreator/ProfileCreator/wiki/Uploading-Profiles-into-MDM#create-read-only-profiles) for uploading into your MDM.
