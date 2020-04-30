@@ -149,7 +149,7 @@ For each page you want on the Home Screen, add an opening and closing array tag:
 ```xml
 <key>Pages</key>
 <array>
-	<!-- Added array for 1 page -->
+	<!-- Added array for Page 1 -->
 	<array>
 	</array>
 	<dict>
