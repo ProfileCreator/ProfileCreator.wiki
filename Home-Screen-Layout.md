@@ -1,3 +1,6 @@
+- [About the Payload](#about-the-payload)
+- [How to Use in ProfileCreator](#how-to-use-in-profilecreator)
+
 ## About the Payload
 
 Unique to Apple's Home Screen Layout payload is how Apple differentiates between different pages. To accomplish this, Apple uses an array of `array of dictionaries`.
