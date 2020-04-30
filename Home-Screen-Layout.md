@@ -256,7 +256,7 @@ If you wish to move any apps or webclips into folders, you will need to replace 
 <array>
 	<!-- Home Screen Page 1 -->
 	<array>
-		<!-- Moved App 1 on Page 1 -->
+		<!-- App 1 on Page 1 -->
 		<dict>
 			<key>BundleID</key>
 			<string>com.someorg.someapp</string>
@@ -269,7 +269,7 @@ If you wish to move any apps or webclips into folders, you will need to replace 
 			<key>URL</key>
 			<string></string>
 		</dict>
-		<!-- Moved Folder 1 on Page 1 -->
+		<!-- Folder 1 on Page 1 -->
 		<dict>
 			<key>BundleID</key>
 			<string></string>
@@ -300,7 +300,7 @@ If you wish to move any apps or webclips into folders, you will need to replace 
 			<string>A Folder</string>
 			<key>Pages</key>
 			<array>
-				<!-- Added array to create Page in Folder -->
+				<!-- Added array to create Page 1 in Folder 1 -->
 				<array>
 					<!-- Moved App 1 to Page 1 in Folder 1 -->
 					<dict>
@@ -342,9 +342,9 @@ Lastly, remove any of the keys with blank / unused values.
 			<string>A Folder</string>
 			<key>Pages</key>
 			<array>
-				<!-- Added array to create Page in Folder -->
+				<!-- Page 1 in Folder 1 -->
 				<array>
-					<!-- Moved App 1 to Page 1 in Folder 1 -->
+					<!-- App 1 on Page 1 in Folder 1 -->
 					<dict>
 						<key>BundleID</key>
 						<string>com.someorg.someapp</string>
@@ -380,9 +380,9 @@ Lastly, remove any of the keys with blank / unused values.
 			<string>A Folder</string>
 			<key>Pages</key>
 			<array>
-				<!-- Added array to create Page in Folder -->
+				<!-- Page 1 in Folder 1 -->
 				<array>
-					<!-- Moved App 1 to Page 1 in Folder 1 -->
+					<!-- App 1 on Page 1 in Folder 1 -->
 					<dict>
 						<key>BundleID</key>
 						<string>com.someorg.someapp</string>
