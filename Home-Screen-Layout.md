@@ -300,6 +300,7 @@ If you wish to move any apps or webclips into folders, you will need to replace 
 			<string>A Folder</string>
 			<key>Pages</key>
 			<array>
+				<!-- Added array to create Page in Folder -->
 				<array>
 					<!-- Moved App 1 to Page 1 in Folder 1 -->
 					<dict>
