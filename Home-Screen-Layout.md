@@ -101,7 +101,7 @@ This behavior is the same within folders. Below is an example of a folder that l
 
 ## How to Use in ProfileCreator
 
-At the time of this writing, ProfileCreator does not have a way to fully address this XML formatting in a user-friendly way ... but we can get pretty close. As a result, if your MDM supports configuring the Home Screen it will likely be preferable to handle this payload there than with ProfileCreator. Otherwise, read on.
+At the time of this writing, ProfileCreator does not have a way to fully address this XML formatting in a user-friendly way ... but we can get pretty close. As a result, if your MDM supports configuring the Home Screen it will likely be preferable to handle this payload there than with ProfileCreator. Otherwise, read on for instructions on how to properly manipulate the XML formatting.
 
 Use the + button to add items and define each as desired: either as an app, folder, or webclip. If specifying an app, include the app's Bundle Identifier; for a folder, include a folder name; for a webclip, provide the URL. Do this for either the home page(s) and/or the Dock.
 
@@ -248,7 +248,7 @@ With the arrays added for each desired page, cut the entire dictionary for the d
 </array>
 ```
 
-If you wish to move any apps or webclips into folders, you will need to replace the empty array tag (`<array/>`) with opening and closing array tags and a contained array tags for each desired page in the folder. In the example below, the app is moved into the folder.
+If you wish to move any apps or webclips into folders, you will need to replace the empty array tag (`<array/>`) with opening and closing array tags and a contained array tags for each desired page in the folder. In the example below, the app is moved into the folder onto a page.
 
 **Before**
 ```xml
@@ -321,6 +321,78 @@ If you wish to move any apps or webclips into folders, you will need to replace 
 			<string>Folder</string>
 			<key>URL</key>
 			<string></string>
+		</dict>
+	</array>
+</array>
+```
+
+Lastly, remove any of the keys with blank / unused values.
+
+**Before**
+```xml
+<key>Pages</key>
+<array>
+	<!-- Home Screen Page 1 -->
+	<array>
+		<!-- Folder 1 on Page 1 -->
+		<dict>
+			<key>BundleID</key>
+			<string></string>
+			<key>DisplayName</key>
+			<string>A Folder</string>
+			<key>Pages</key>
+			<array>
+				<!-- Added array to create Page in Folder -->
+				<array>
+					<!-- Moved App 1 to Page 1 in Folder 1 -->
+					<dict>
+						<key>BundleID</key>
+						<string>com.someorg.someapp</string>
+						<key>DisplayName</key>
+						<string></string>
+						<key>Pages</key>
+						<array/>
+						<key>Type</key>
+						<string>App</string>
+						<key>URL</key>
+						<string></string>
+					</dict>
+				</array>
+			</array>
+			<key>Type</key>
+			<string>Folder</string>
+			<key>URL</key>
+			<string></string>
+		</dict>
+	</array>
+</array>
+```
+
+**After**
+```xml
+<key>Pages</key>
+<array>
+	<!-- Home Screen Page 1 -->
+	<array>
+		<!-- Folder 1 on Page 1 -->
+		<dict>
+			<key>DisplayName</key>
+			<string>A Folder</string>
+			<key>Pages</key>
+			<array>
+				<!-- Added array to create Page in Folder -->
+				<array>
+					<!-- Moved App 1 to Page 1 in Folder 1 -->
+					<dict>
+						<key>BundleID</key>
+						<string>com.someorg.someapp</string>
+						<key>Type</key>
+						<string>App</string>
+					</dict>
+				</array>
+			</array>
+			<key>Type</key>
+			<string>Folder</string>
 		</dict>
 	</array>
 </array>
