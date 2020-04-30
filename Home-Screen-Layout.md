@@ -185,7 +185,7 @@ With the arrays added for each desired page, cut the entire dictionary for the d
 ```xml
 <key>Pages</key>
 <array>
-	<!-- Added array for 1 page -->
+	<!-- Home Screen Page 1 -->
 	<array>
 	</array>
 	<dict>
@@ -219,7 +219,7 @@ With the arrays added for each desired page, cut the entire dictionary for the d
 ```xml
 <key>Pages</key>
 <array>
-	<!-- Added array for 1 page -->
+	<!-- Home Screen Page 1 -->
 	<array>
 		<!-- Moved App 1 on Page 1 -->
 		<dict>
