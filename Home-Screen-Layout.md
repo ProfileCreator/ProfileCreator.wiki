@@ -400,3 +400,5 @@ Lastly, remove any of the keys with blank / unused values.
 	</array>
 </array>
 ```
+
+Save your profile. Now the .mobileconfig file should have the correct formatting to configure and organize the desired apps, folders, and webclips.
