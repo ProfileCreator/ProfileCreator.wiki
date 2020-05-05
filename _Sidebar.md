@@ -41,6 +41,7 @@
 
 ### Workarounds for Payloads & Special Situations
 
+* [[AirPrint]]
 * [[Google Chrome]]
 * [[Home Screen Layout]]
 * [[Login Items]]
