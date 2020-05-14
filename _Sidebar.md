@@ -9,6 +9,7 @@
 ### Getting Started
 * [[ProfileCreator Interface]]
 * [[ProfileCreator Options]]
+* [[Finding Preferences]]
 
 ### Creating Profiles
 * [[Create a Profile]]
