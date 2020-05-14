@@ -46,5 +46,6 @@
 * [[Home Screen Layout]]
 * [[Login Items]]
 * [[Profile Signing with Certs on 10.15 Catalina]]
+* [[Zoom]]
 
 ### Other Resources
