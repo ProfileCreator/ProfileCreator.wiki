@@ -4,4 +4,6 @@ Because the 0.3.2 beta version of ProfileCreator has the now old, incorrect doma
 
 To determine the correct payload to use - `com.apple.security.SmartCard` -, select the payload from the list and click 'SmartCard' at the very top of the Payload Builder to reveal the payload domain.
 
+The correct payload domain should be listed on top.
+
 ![SmartCard Duplicates](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Payloads_SmartCardDuplicates.png)
