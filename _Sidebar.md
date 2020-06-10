@@ -48,6 +48,7 @@
 * [[Kernel Extension Policy]]
 * [[Login Items]]
 * [[Profile Signing with Certs on 10.15 Catalina]]
+* [[SmartCard]]
 * [[Zoom]]
 
 ### Other Resources
