@@ -40,6 +40,10 @@
 * [Payloads](https://github.com/ProfileCreator/ProfileCreator/wiki/Preferences:-Payloads)
 * [Advanced](https://github.com/ProfileCreator/ProfileCreator/wiki/Preferences:-Advanced)
 
+### Advanced Options
+
+* [[Putting ProfileCreator in Version Control]]
+
 ### Workarounds for Payloads & Special Situations
 
 * [[AirPrint]]
