@@ -1,6 +1,11 @@
+### Index
+
+- [About ProfileCreator Files](#about-profilecreator-files)
+- [Configure ProfileCreator to use Version Control](#configure-profileCreator-to-use-version-control)
+
 ### About ProfileCreator Files
 
-Any [saved profiles](https://github.com/ProfileCreator/ProfileCreator/wiki/Save-a-Profile) with ProfileCreator get stored in a `.pfcconf` file in `~/Library/Application Support/ProfileCreator/Profiles` named after the profile's UUID. This file contains both the view settings as well as the payloads and preference values you configure.
+Any [saved profiles](https://github.com/ProfileCreator/ProfileCreator/wiki/Save-a-Profile) with ProfileCreator are stored in a `.pfcconf` file in `~/Library/Application Support/ProfileCreator/Profiles` named after the profile's UUID. This file contains both the view settings as well as the payloads and preference values you configure.
 
 Similarly, any [saved profiles](https://github.com/ProfileCreator/ProfileCreator/wiki/Save-a-Profile) which you [organize into Library Groups](https://github.com/ProfileCreator/ProfileCreator/wiki/Organize-Profiles) are stored in a `.pfcgrp` file in `~/Library/Application Support/ProfileCreator/Groups`. This file contains the Library Group name and each saved profile's UUID associated with it.
 
