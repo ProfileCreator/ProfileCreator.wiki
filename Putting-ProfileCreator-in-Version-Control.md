@@ -5,9 +5,9 @@
 
 ### About ProfileCreator Files
 
-Any [saved profiles](https://github.com/ProfileCreator/ProfileCreator/wiki/Save-a-Profile) with ProfileCreator are stored in a `.pfcconf` file in `~/Library/Application Support/ProfileCreator/Profiles` named after the profile's UUID. This file contains both the view settings as well as the payloads and preference values you configure.
+Any [saved profiles](https://github.com/ProfileCreator/ProfileCreator/wiki/Save-a-Profile) with ProfileCreator are stored in `.pfcconf` files in `~/Library/Application Support/ProfileCreator/Profiles` named after the profile's UUID. These files contain both the view settings as well as the payloads and preference values you configure.
 
-Similarly, any [saved profiles](https://github.com/ProfileCreator/ProfileCreator/wiki/Save-a-Profile) which you [organize into Library Groups](https://github.com/ProfileCreator/ProfileCreator/wiki/Organize-Profiles) are stored in a `.pfcgrp` file in `~/Library/Application Support/ProfileCreator/Groups`. This file contains the Library Group name and each saved profile's UUID associated with it.
+Similarly, any [saved profiles](https://github.com/ProfileCreator/ProfileCreator/wiki/Save-a-Profile) which you [organize into Library Groups](https://github.com/ProfileCreator/ProfileCreator/wiki/Organize-Profiles) are stored in `.pfcgrp` files in `~/Library/Application Support/ProfileCreator/Groups`. These files contain the Library Group name and each saved profile's UUID associated with it.
 
 If you share the responsibility of creating profiles with a larger team, without a shared repository of these files each team member who did not originally create a profile would have to remake it from scratch, as ProfileCreator does not support importing existing profiles. Without much work however, you can bring these `.pfcconf` and `.pfcgrp` files into your version control system to centrally share and distribute these settings.
 
@@ -23,5 +23,4 @@ ln -s /path/to/ProfileCreator-Resources ~/Library/Application\ Support/ProfileCr
 ```
 4. Open ProfileCreator and verify your profiles and groups are still displayed. Try creating and saving a new profile and verify its stored in your repo.
 5. Once verified, commit your changes and distribute the repo with your team members.
-6. For team members who have created their own profiles, have them copy their `.pfcconf` files to the Profiles folder in your repo. Any groups that these need to be included in can be added by copying the `.pfcconf` filename (the UUID) as an item in the applicable `.pfcgrp` file's `Identifiers` array.
-
+6. For team members who have created their own profiles, have them copy their `.pfcconf` files to the Profiles folder in your repo. Any groups that these need to be included in can be added by copying the `.pfcconf` filename (the UUID) and adding it in the applicable `.pfcgrp` file's `Identifiers` array.
