@@ -21,6 +21,6 @@ While your team may have a more formalized change control process, below are the
 ```
 ln -s /path/to/ProfileCreator-Resources ~/Library/Application\ Support/ProfileCreator
 ```
-4. Open ProfileCreator and verify your profiles and groups are still displayed. Try creating and saving a new profile and verify its stored in your repo.
+4. Open ProfileCreator and verify your profiles and groups are still displayed. You can right-click one of your saved profiles from the [ProfileCreator Library window](https://github.com/ProfileCreator/ProfileCreator/wiki/ProfileCreator-Interface#profilecreator-library) and select 'Show "<saved_profile_name" in Finder'. This should point to your repo.
 5. Once verified, commit your changes and distribute the repo with your team members.
 6. For team members who have created their own profiles, have them copy their `.pfcconf` files to the Profiles folder in your repo. Any groups that these need to be included in can be added by copying the `.pfcconf` filename (the UUID) and adding it in the applicable `.pfcgrp` file's `Identifiers` array. Once added, have them delete their own ProfileCreator folder and create a symbolic link to the repo.
