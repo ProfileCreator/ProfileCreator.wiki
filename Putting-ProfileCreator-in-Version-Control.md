@@ -23,4 +23,4 @@ ln -s /path/to/ProfileCreator-Resources ~/Library/Application\ Support/ProfileCr
 ```
 4. Open ProfileCreator and verify your profiles and groups are still displayed. Try creating and saving a new profile and verify its stored in your repo.
 5. Once verified, commit your changes and distribute the repo with your team members.
-6. For team members who have created their own profiles, have them copy their `.pfcconf` files to the Profiles folder in your repo. Any groups that these need to be included in can be added by copying the `.pfcconf` filename (the UUID) and adding it in the applicable `.pfcgrp` file's `Identifiers` array.
+6. For team members who have created their own profiles, have them copy their `.pfcconf` files to the Profiles folder in your repo. Any groups that these need to be included in can be added by copying the `.pfcconf` filename (the UUID) and adding it in the applicable `.pfcgrp` file's `Identifiers` array. Once added, have them delete their own ProfileCreator and create a symbolic link to the repo.
