@@ -18,6 +18,8 @@
   * [[Preference Details]]
 * [[Save a Profile]]
   * [[Manage Profiles]]
+  * [Duplicate Profiles](https://github.com/ProfileCreator/ProfileCreator/wiki/Manage-Profiles)
+  * [Delete Profiles](https://github.com/ProfileCreator/ProfileCreator/wiki/Manage-Profiles)
 * [[Organize Profiles]]
 * [[Export a Profile]]
 * [[Export a .plist]]
