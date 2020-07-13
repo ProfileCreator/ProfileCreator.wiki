@@ -17,10 +17,11 @@
   * [Add & Configure Preferences](https://github.com/ProfileCreator/ProfileCreator/wiki/Add-&-Configure-Preferences)
   * [[Preference Details]]
 * [[Save a Profile]]
-  * [[Manage Profiles]]
-  * [Duplicate Profiles](https://github.com/ProfileCreator/ProfileCreator/wiki/Manage-Profiles)
+* [[Manage Profiles]]
+  * [Duplicate Profiles](https://github.com/ProfileCreator/ProfileCreator/wiki/Manage-Profiles#duplicate-profiles)
   * [Delete Profiles](https://github.com/ProfileCreator/ProfileCreator/wiki/Manage-Profiles)
-* [[Organize Profiles]]
+  * [[Organize Profiles]]
+  * [Rename Profiles](https://github.com/ProfileCreator/ProfileCreator/wiki/Manage-Profiles#rename-profiles)
 * [[Export a Profile]]
 * [[Export a .plist]]
 * [[Merging Profiles]]
