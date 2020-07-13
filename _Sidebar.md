@@ -17,7 +17,7 @@
   * [Add & Configure Preferences](https://github.com/ProfileCreator/ProfileCreator/wiki/Add-&-Configure-Preferences)
   * [[Preference Details]]
 * [[Save a Profile]]
-  * [[Duplicate Profiles]]
+  * [[Manage Profiles]]
 * [[Organize Profiles]]
 * [[Export a Profile]]
 * [[Export a .plist]]
