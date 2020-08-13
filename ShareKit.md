@@ -6,7 +6,7 @@
 
 ### About Sharing
 
-Apple's [ShareKit payload](https://developer.apple.com/documentation/devicemanagement/sharekit) was officially deprecated after macOS 10.12. You can find the Share menu in apps like Safari and Finder, and if you click 'More' this will take you into the 'Extensions' System Preferences pane where these options can enabled or disabled by the user. Several cannot be disabled.
+Apple's [ShareKit payload](https://developer.apple.com/documentation/devicemanagement/sharekit) was officially deprecated after macOS 10.12. You can find the Share menu in apps like Safari and Finder, and if you click 'More' this will take you into the 'Extensions' System Preferences pane where these options can be enabled or disabled by the user. Several cannot be disabled.
 
 **Share Menu**
 
