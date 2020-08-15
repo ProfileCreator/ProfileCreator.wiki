@@ -111,6 +111,7 @@ ShareKit (Share Menu) | | :ballot_box_with_check::no_entry:[:information_source:
 Payload | iOS | macOS | tvOS | Category
 ------------ | ------------- | ------------- | ------------- | -------------
 Ad Tracking | | :ballot_box_with_check: |
+![Add Printer](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApple/com.apple.print.add.png) Add Printer | | :ballot_box_with_check: |
 ![AirDrop](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApple/com.apple.NetworkBrowser.png)AirDrop | | :ballot_box_with_check: |
 Desktop Services | | :ballot_box_with_check: |
 ![Bonjour](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApple/com.apple.mDNSResponder.png)Bonjour | | :ballot_box_with_check: |
