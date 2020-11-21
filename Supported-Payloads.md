@@ -135,7 +135,7 @@ Touristd (New to Mac) | | :ballot_box_with_check: |
 
 Payload | iOS | macOS | tvOS
 ------------ | ------------- | ------------- | -------------
-![1Password](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.agilebits.onepassword7.png)[1Password](https://1password.com) | | :ballot_box_with_check: |
+![1Password](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.agilebits.onepassword7.png)[1Password](https://1password.com) | :ballot_box_with_check: | :ballot_box_with_check: |
 ![AirServer](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.pratikkumar.airserver-mac.png)[AirServer](https://www.airserver.com/) | | :ballot_box_with_check: |
 ![ANTS](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.github.ants-framework.png)[ANTS Framework](https://github.com/ANTS-Framework/ants) | | :ballot_box_with_check: |
 ![BBEdit](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.barebones.bbedit.png)[BBEdit](https://www.barebones.com/products/bbedit/index.html) | | :ballot_box_with_check: |
