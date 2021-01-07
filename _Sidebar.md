@@ -33,7 +33,6 @@
 ### For MDM
 * [[Uploading Profiles into MDM]]
   * [Jamf Behavior](https://github.com/ProfileCreator/ProfileCreator/wiki/Uploading-Profiles-into-MDM#jamf-behavior)
-* [[Uploading Plists into MDM]]
 
 ### App Preferences
 * [General](https://github.com/ProfileCreator/ProfileCreator/wiki/Preferences:-General)
