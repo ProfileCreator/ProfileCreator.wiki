@@ -186,6 +186,7 @@ Payload | iOS | macOS | tvOS
 ![Santa](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.google.santa.png)[Santa](https://github.com/google/santa) | | :ballot_box_with_check: |
 ![Skype](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.skype.skype.png)[Skype](https://www.skype.com/en/) | | :ballot_box_with_check: |
 ![Skype for Business](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.microsoft.SkypeForBusiness.png)[Skype for Business](https://www.skype.com/en/business/) | | :ballot_box_with_check: |
+![SupportApp by Root3](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/nl.root3.support.png)[SupportApp by Root3](https://github.com/root3nl/SupportApp/) | | :ballot_box_with_check: |
 ![TextEdit](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.apple.TextEdit.png)TextEdit | | :ballot_box_with_check: |
 ![The Unarchiver](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/cx.c3.thunarchiver.png)[The Unarchiver](https://theunarchiver.com/) | | :ballot_box_with_check: |
 ![Unity](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.unity3d.UnityEditor5.x.png)[Unity Editor](https://unity.com) | | :ballot_box_with_check: |
