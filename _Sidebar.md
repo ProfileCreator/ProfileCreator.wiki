@@ -59,3 +59,5 @@
 * [[Zoom]]
 
 ### Other Resources
+
+* [[Single-Sign On Extensions]] (SSOE)
