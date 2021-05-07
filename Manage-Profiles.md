@@ -12,7 +12,7 @@ For any saved profile, you have several management options from the main [Profil
 
 ### Duplicate Profiles
 
-In addition to duplicating profiles from the main [ProfileCreator Library window](https://github.com/ProfileCreator/ProfileCreator/wiki/ProfileCreator-Interface#profilecreator-library), you also duplicate profiles you have open by selecting File > Duplicate from the menu options.
+In addition to duplicating profiles from the main [ProfileCreator Library window](https://github.com/ProfileCreator/ProfileCreator/wiki/ProfileCreator-Interface#profilecreator-library), you also duplicate profiles you have open by selecting File > Duplicate from the menu options. While the contents of the duplicated profiles will be the same, both the PayloadUUID(s) and the PayloadIdentifier(s) will be different.
 
 ![Duplicate Profile](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Export_Profile.png)
 
