@@ -116,6 +116,7 @@ Payload | iOS | macOS | tvOS | Category
 Ad Tracking | | :ballot_box_with_check: |
 ![Add Printer Toolbar](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApple/com.apple.print.add.png) Add Printer Toolbar | | :ballot_box_with_check: |
 ![AirDrop](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApple/com.apple.NetworkBrowser.png)AirDrop | | :ballot_box_with_check: |
+![AirDrop Discoverability](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApple/com.apple.NetworkBrowser.png)AirDrop Discoverability | | :ballot_box_with_check: |
 Desktop Services | | :ballot_box_with_check: |
 ![Bonjour](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApple/com.apple.mDNSResponder.png)Bonjour | | :ballot_box_with_check: |
 CoreSevices UIAgent | | :ballot_box_with_check: |
