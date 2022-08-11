@@ -146,6 +146,7 @@ Payload | iOS | macOS | tvOS
 ![Big Sur Blocker](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.hjuutilainen.bigsurblocker.png)[Big Sur Blocker](https://github.com/hjuutilainen/bigsurblocker) | | :ballot_box_with_check: |
 ![Citrix](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.citrix.receiver.nomas.png)[Citrix Receiver](https://www.citrix.com/products/receiver.html) | | :ballot_box_with_check: |
 ![Compressor](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.apple.Compressor.png)[Compressor](https://apps.apple.com/us/app/compressor/id424390742?mt=12) | | :ballot_box_with_check: |
+![CrowdStrike Falcon](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.crowdstrike.falcon.png)[CrowdStrike Falcon](https://www.crowdstrike.com/falcon-platform/) | | :ballot_box_with_check: |
 [Crypt](https://github.com/grahamgilbert/crypt) | | :ballot_box_with_check: |
 ![DTXS](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.sqwarq.DetectX-Swift.png)[DetectX Swift](https://sqwarq.com/detectx/) | | :ballot_box_with_check: |
 ![Enterprise Connect](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.apple.Enterprise-Connect.png)Enterprise Connect | | :ballot_box_with_check: |
