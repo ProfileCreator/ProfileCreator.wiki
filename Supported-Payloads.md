@@ -200,4 +200,5 @@ Payload | iOS | macOS | tvOS
 ![The Unarchiver](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/cx.c3.thunarchiver.png)[The Unarchiver](https://theunarchiver.com/) | | :ballot_box_with_check: |
 ![Unity](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.unity3d.UnityEditor5.x.png)[Unity Editor](https://unity.com) | | :ballot_box_with_check: |
 ![VLC](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/org.videolan.vlc.png)[VLC](https://www.videolan.org/vlc/index.html) | | :ballot_box_with_check: |
+![XCreds](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.twocanoes.xcreds.png)[XCreds](https://github.com/twocanoes/xcreds) | | :ballot_box_with_check: |
 ![Zoom](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/us.zoom.config.png)[Zoom](https://zoom.us/) | | :ballot_box_with_check: [:information_source:](https://github.com/ProfileCreator/ProfileCreator/wiki/Zoom) |
