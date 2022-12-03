@@ -1,3 +1,5 @@
+**_THIS MANIFEST IS DEPRECATED IN MACOS 13.0+_**
+
 While not officially documented, the System Preferences payload can be configured to enable, disable, and/or hide third-party preference panes.
 
 The only requirement is to include the applicable preference pane's `CFBundleIdentifier` in the desired enabled, disabled, or hidden preference key.
