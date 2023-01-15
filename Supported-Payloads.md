@@ -200,6 +200,7 @@ Payload | iOS | macOS | tvOS
 ![SupportApp by Root3](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/nl.root3.support.png)[SupportApp by Root3](https://github.com/root3nl/SupportApp/) | | :ballot_box_with_check: |
 ![TextEdit](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.apple.TextEdit.png)TextEdit | | :ballot_box_with_check: |
 ![The Unarchiver](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/cx.c3.thunarchiver.png)[The Unarchiver](https://theunarchiver.com/) | | :ballot_box_with_check: |
+![Twingate](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.twingate.macos.png)[Twingate](https://www.twingate.com) | | :ballot_box_with_check: |
 ![Unity](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.unity3d.UnityEditor5.x.png)[Unity Editor](https://unity.com) | | :ballot_box_with_check: |
 ![VLC](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/org.videolan.vlc.png)[VLC](https://www.videolan.org/vlc/index.html) | | :ballot_box_with_check: |
 ![XCreds](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.twocanoes.xcreds.png)[XCreds](https://github.com/twocanoes/xcreds) | | :ballot_box_with_check: |
