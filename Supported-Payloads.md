@@ -124,6 +124,7 @@ Global Preferences | | :ballot_box_with_check: | | Preferences |
 ![Books](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApple/com.apple.iBooksX.png)[Books](https://www.apple.com/apple-books/) | | :ballot_box_with_check: |
 ![iCloud Find My](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApple/com.apple.icloud.managed.png)iCloud Find My | | :ballot_box_with_check: |
 ![iTunes](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApple/com.apple.iTunes.png)[iTunes](https://www.apple.com/itunes/) | | :ballot_box_with_check: |
+![Freeform](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApple/com.apple.freeform.png)[Freeform](https://support.apple.com/guide/freeform/welcome/mac) | | :ballot_box_with_check: |
 ![Keynote](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApple/com.apple.iWork.Keynote.png)[Keynote](https://apps.apple.com/us/app/keynote/id409183694) | | :ballot_box_with_check: |
 ![Numbers](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApple/com.apple.iWork.Numbers.png)[Numbers](https://itunes.apple.com/us/app/numbers/id409203825) | | :ballot_box_with_check: |
 ![Pages](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApple/com.apple.iWork.Pages.png)[Pages](https://itunes.apple.com/us/app/pages/id409201541) | | :ballot_box_with_check: |
