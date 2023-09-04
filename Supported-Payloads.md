@@ -142,6 +142,7 @@ Payload | iOS | macOS | tvOS
 ------------ | ------------- | ------------- | -------------
 ![1Password](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.agilebits.onepassword7.png)[1Password](https://1password.com) | :ballot_box_with_check: | :ballot_box_with_check: |
 ![AirServer](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.pratikkumar.airserver-mac.png)[AirServer](https://www.airserver.com/) | | :ballot_box_with_check: |
+![Alectrona Patch](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.alectrona.patch.png)[Alectrona Patch](https://www.alectrona.com/patch) | | :ballot_box_with_check: |
 ![ANTS](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.github.ants-framework.png)[ANTS Framework](https://github.com/ANTS-Framework/ants) | | :ballot_box_with_check: |
 ![BBEdit](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.barebones.bbedit.png)[BBEdit](https://www.barebones.com/products/bbedit/index.html) | | :ballot_box_with_check: |
 ![Big Sur Blocker](https://github.com/ProfileCreator/ProfileManifests/blob/master/Icons/ManagedPreferencesApplications/com.hjuutilainen.bigsurblocker.png)[Big Sur Blocker](https://github.com/hjuutilainen/bigsurblocker) | | :ballot_box_with_check: |
